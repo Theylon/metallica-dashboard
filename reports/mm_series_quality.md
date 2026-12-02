@@ -71,11 +71,11 @@ Counts: {"rejected": 43, "level_only": 67, "tradable": 59, "tradable_public": 21
 | 1044 | aluminum (non ferrous metals, korea, 3003 coil premium over 1050, kilo | 815 | 8 | 270 |
 | 1248 | steel (steel, china, crc, metric ton) | 401 | 1 | 1872 |
 | 613 | yttria (rare earth metals, china, 99.99-99.999% avg ref price, metric  | 395 | 15.0 | 175 |
-| 94902 | ruthenium (precious metals, united states, granules min. 99.90%, kilog | 347 | 2 | 1532 |
+| 94902 | ruthenium (precious metals, united states, granules min. 99.90%, kilog | 347 | 2.0 | 1533 |
 | 414 | steel (steel, china, hdg coil, metric ton) | 316 | 5 | 462 |
 | 199342 | lanthanum-cerium mixed metal (rare earth metals, china, trem>99%;ce/tr | 316 | 7 | 230 |
-| 982 | steel (steel, china, slab, metric ton) | 314 | 2.0 | 1545 |
-| 539 | aluminum (non ferrous metals, china, aluminum billet, metric ton) | 302 | 1 | 1780 |
+| 982 | steel (steel, china, slab, metric ton) | 314 | 2 | 1546 |
+| 539 | aluminum (non ferrous metals, china, aluminum billet, metric ton) | 302 | 1.0 | 1781 |
 | 1477 | rare earths mmi (mmi index values, global, na, index) | 243 | 1 | 1998 |
 | 1478 | raw steels mmi (mmi index values, global, na, index) | 125 | 1.0 | 2015 |
 | 1479 | renewables mmi (mmi index values, global, na, index) | 124 | 1 | 1980 |
@@ -107,8 +107,8 @@ Counts: {"rejected": 43, "level_only": 67, "tradable": 59, "tradable_public": 21
 | id | series | obs | start | recentObs | staleDays |
 |---|---|---|---|---|---|
 | 187 | platinum (precious metals, united states, sponge 99.95% purity, troy o | 3439 | 2012-01-03 | 710 | 0 |
-| 457 | nickel (non ferrous metals, china, primary, metric ton) | 3154 | 2011-12-30 | 613 | 1 |
-| 821 | zinc (non ferrous metals, china, primary cash, metric ton) | 3069 | 2011-12-30 | 612 | 1 |
+| 457 | nickel (non ferrous metals, china, primary, metric ton) | 3155 | 2011-12-30 | 614 | 0 |
+| 821 | zinc (non ferrous metals, china, primary cash, metric ton) | 3070 | 2011-12-30 | 613 | 0 |
 | 1072 | aluminum (non ferrous metals, india, primary cash, kilogram) | 3476 | 2011-12-30 | 638 | 1 |
 | 1337 | zinc (non ferrous metals, india, primary cash, kilogram) | 3490 | 2011-12-31 | 643 | 1 |
 | 270581 | dysprosium oxide (rare earth metals, china, 99.5%min fob, kilogram) | 3082 | 2013-03-21 | 670 | 0 |
