@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-01T07:30:24+00:00",
-  "asOf": "2026-12-01",
-  "dumpDate": "2026-12-01",
+  "updatedAt": "2026-12-02T11:59:32+00:00",
+  "asOf": "2026-12-02",
+  "dumpDate": "2026-12-02",
   "counts": {
-    "rejected": 40,
-    "level_only": 70,
+    "rejected": 43,
+    "level_only": 67,
     "tradable": 59,
     "tradable_public": 21,
     "tradable_proprietary": 38
@@ -21,13 +21,13 @@
         "frozen: 73% of steps unchanged"
       ],
       "stats": {
-        "obs": 1852,
+        "obs": 1853,
         "start": "2012-04-29",
-        "end": "2026-12-01",
+        "end": "2026-12-02",
         "staleDays": 0,
-        "medianGapDays": 1,
+        "medianGapDays": 1.0,
         "maxGapDays": 34,
-        "flatShare": 0.7277,
+        "flatShare": 0.7279,
         "longestFlatRun": 22,
         "bigJumps": 0,
         "recentObs": 898,
@@ -49,7 +49,7 @@
         "obs": 175,
         "start": "2011-12-30",
         "end": "2026-11-23",
-        "staleDays": 8,
+        "staleDays": 9,
         "medianGapDays": 31.0,
         "maxGapDays": 63,
         "flatShare": 0.0,
@@ -68,19 +68,19 @@
       "public": false,
       "reasons": [
         "cadence: median gap 28d",
-        "only 35 obs in last 3y"
+        "only 36 obs in last 3y"
       ],
       "stats": {
-        "obs": 222,
+        "obs": 223,
         "start": "2011-12-26",
-        "end": "2026-11-02",
-        "staleDays": 29,
-        "medianGapDays": 28,
+        "end": "2026-11-28",
+        "staleDays": 4,
+        "medianGapDays": 28.0,
         "maxGapDays": 102,
         "flatShare": 0.0,
         "longestFlatRun": 0,
         "bigJumps": 0,
-        "recentObs": 35,
+        "recentObs": 36,
         "nonPositive": 0
       }
     },
@@ -99,7 +99,7 @@
         "obs": 180,
         "start": "2011-12-30",
         "end": "2026-11-23",
-        "staleDays": 8,
+        "staleDays": 9,
         "medianGapDays": 31,
         "maxGapDays": 92,
         "flatShare": 0.0,
@@ -118,16 +118,16 @@
       "public": true,
       "reasons": [],
       "stats": {
-        "obs": 2022,
+        "obs": 2023,
         "start": "2011-12-30",
-        "end": "2026-11-30",
+        "end": "2026-12-01",
         "staleDays": 1,
-        "medianGapDays": 1,
+        "medianGapDays": 1.0,
         "maxGapDays": 33,
         "flatShare": 0.001,
         "longestFlatRun": 1,
         "bigJumps": 0,
-        "recentObs": 739,
+        "recentObs": 740,
         "nonPositive": 0
       }
     },
@@ -146,7 +146,7 @@
         "obs": 754,
         "start": "2011-12-28",
         "end": "2026-11-27",
-        "staleDays": 4,
+        "staleDays": 5,
         "medianGapDays": 7,
         "maxGapDays": 29,
         "flatShare": 0.0,
@@ -171,7 +171,7 @@
         "obs": 179,
         "start": "2011-12-30",
         "end": "2026-11-23",
-        "staleDays": 8,
+        "staleDays": 9,
         "medianGapDays": 30.5,
         "maxGapDays": 63,
         "flatShare": 0.0,
@@ -192,16 +192,16 @@
         "1 >50% jump(s) \u2014 check before use"
       ],
       "stats": {
-        "obs": 3324,
+        "obs": 3326,
         "start": "2012-01-03",
-        "end": "2026-11-30",
-        "staleDays": 1,
+        "end": "2026-12-02",
+        "staleDays": 0,
         "medianGapDays": 1,
         "maxGapDays": 92,
         "flatShare": 0.0,
         "longestFlatRun": 0,
         "bigJumps": 1,
-        "recentObs": 699,
+        "recentObs": 701,
         "nonPositive": 0
       }
     },
@@ -214,16 +214,16 @@
       "public": false,
       "reasons": [],
       "stats": {
-        "obs": 3437,
+        "obs": 3439,
         "start": "2012-01-03",
-        "end": "2026-11-30",
-        "staleDays": 1,
+        "end": "2026-12-02",
+        "staleDays": 0,
         "medianGapDays": 1.0,
         "maxGapDays": 10,
         "flatShare": 0.0,
         "longestFlatRun": 0,
         "bigJumps": 0,
-        "recentObs": 708,
+        "recentObs": 710,
         "nonPositive": 0
       }
     },
@@ -241,7 +241,7 @@
         "obs": 407,
         "start": "2020-01-01",
         "end": "2026-11-27",
-        "staleDays": 4,
+        "staleDays": 5,
         "medianGapDays": 1.0,
         "maxGapDays": 90,
         "flatShare": 0.7488,
@@ -266,7 +266,7 @@
         "obs": 175,
         "start": "2011-12-30",
         "end": "2026-11-23",
-        "staleDays": 8,
+        "staleDays": 9,
         "medianGapDays": 31.0,
         "maxGapDays": 63,
         "flatShare": 0.0,
@@ -290,7 +290,7 @@
         "obs": 246,
         "start": "2020-01-01",
         "end": "2026-11-27",
-        "staleDays": 4,
+        "staleDays": 5,
         "medianGapDays": 1,
         "maxGapDays": 91,
         "flatShare": 0.6122,
@@ -314,7 +314,7 @@
         "obs": 1751,
         "start": "2012-01-03",
         "end": "2026-11-26",
-        "staleDays": 5,
+        "staleDays": 6,
         "medianGapDays": 1.0,
         "maxGapDays": 78,
         "flatShare": 0.0,
@@ -333,16 +333,16 @@
       "public": true,
       "reasons": [],
       "stats": {
-        "obs": 2041,
+        "obs": 2042,
         "start": "2011-12-01",
-        "end": "2026-11-30",
+        "end": "2026-12-01",
         "staleDays": 1,
-        "medianGapDays": 1.0,
+        "medianGapDays": 1,
         "maxGapDays": 61,
         "flatShare": 0.0,
         "longestFlatRun": 0,
         "bigJumps": 0,
-        "recentObs": 744,
+        "recentObs": 745,
         "nonPositive": 0
       }
     },
@@ -361,7 +361,7 @@
         "obs": 818,
         "start": "2011-12-28",
         "end": "2026-11-27",
-        "staleDays": 4,
+        "staleDays": 5,
         "medianGapDays": 7,
         "maxGapDays": 18,
         "flatShare": 0.0,
@@ -382,16 +382,16 @@
         "20% of steps unchanged"
       ],
       "stats": {
-        "obs": 2184,
+        "obs": 2186,
         "start": "2011-12-30",
-        "end": "2026-11-30",
-        "staleDays": 1,
+        "end": "2026-12-02",
+        "staleDays": 0,
         "medianGapDays": 1,
         "maxGapDays": 66,
-        "flatShare": 0.1965,
+        "flatShare": 0.1963,
         "longestFlatRun": 91,
         "bigJumps": 0,
-        "recentObs": 994,
+        "recentObs": 996,
         "nonPositive": 0
       }
     },
@@ -410,7 +410,7 @@
         "obs": 179,
         "start": "2011-12-30",
         "end": "2026-11-23",
-        "staleDays": 8,
+        "staleDays": 9,
         "medianGapDays": 31.0,
         "maxGapDays": 63,
         "flatShare": 0.0,
@@ -429,19 +429,19 @@
       "public": false,
       "reasons": [
         "cadence: median gap 31d",
-        "only 32 obs in last 3y"
+        "only 33 obs in last 3y"
       ],
       "stats": {
-        "obs": 174,
+        "obs": 175,
         "start": "2011-11-16",
-        "end": "2026-11-02",
-        "staleDays": 29,
-        "medianGapDays": 31,
+        "end": "2026-11-28",
+        "staleDays": 4,
+        "medianGapDays": 31.0,
         "maxGapDays": 141,
         "flatShare": 0.0,
         "longestFlatRun": 0,
         "bigJumps": 0,
-        "recentObs": 32,
+        "recentObs": 33,
         "nonPositive": 0
       }
     },
@@ -454,16 +454,16 @@
       "public": true,
       "reasons": [],
       "stats": {
-        "obs": 2039,
+        "obs": 2040,
         "start": "2011-12-01",
-        "end": "2026-11-30",
+        "end": "2026-12-01",
         "staleDays": 1,
-        "medianGapDays": 1.0,
+        "medianGapDays": 1,
         "maxGapDays": 32,
         "flatShare": 0.0,
         "longestFlatRun": 0,
         "bigJumps": 0,
-        "recentObs": 745,
+        "recentObs": 746,
         "nonPositive": 0
       }
     },
@@ -476,16 +476,16 @@
       "public": true,
       "reasons": [],
       "stats": {
-        "obs": 2027,
+        "obs": 2028,
         "start": "2011-12-30",
-        "end": "2026-11-30",
+        "end": "2026-12-01",
         "staleDays": 1,
-        "medianGapDays": 1.0,
+        "medianGapDays": 1,
         "maxGapDays": 33,
         "flatShare": 0.0005,
         "longestFlatRun": 1,
         "bigJumps": 0,
-        "recentObs": 738,
+        "recentObs": 739,
         "nonPositive": 0
       }
     },
@@ -498,19 +498,19 @@
       "public": false,
       "reasons": [
         "cadence: median gap 7d",
-        "only 131 obs in last 3y"
+        "only 130 obs in last 3y"
       ],
       "stats": {
         "obs": 289,
         "start": "2020-01-01",
         "end": "2026-11-28",
-        "staleDays": 3,
+        "staleDays": 4,
         "medianGapDays": 7.0,
         "maxGapDays": 26,
         "flatShare": 0.0,
         "longestFlatRun": 0,
         "bigJumps": 0,
-        "recentObs": 131,
+        "recentObs": 130,
         "nonPositive": 0
       }
     },
@@ -522,13 +522,13 @@
       "unit": "kilogram",
       "public": false,
       "reasons": [
-        "stale 376d (last 2025-11-20)"
+        "stale 377d (last 2025-11-20)"
       ],
       "stats": {
         "obs": 265,
         "start": "2011-10-31",
         "end": "2025-11-20",
-        "staleDays": 376,
+        "staleDays": 377,
         "medianGapDays": 8.0,
         "maxGapDays": 815,
         "flatShare": 0.0,
@@ -546,19 +546,19 @@
       "unit": "pound",
       "public": true,
       "reasons": [
-        "only 527 obs in last 3y"
+        "only 528 obs in last 3y"
       ],
       "stats": {
-        "obs": 1646,
+        "obs": 1647,
         "start": "2013-04-12",
-        "end": "2026-11-26",
-        "staleDays": 5,
-        "medianGapDays": 2,
+        "end": "2026-12-02",
+        "staleDays": 0,
+        "medianGapDays": 2.0,
         "maxGapDays": 84,
         "flatShare": 0.0,
         "longestFlatRun": 0,
         "bigJumps": 0,
-        "recentObs": 527,
+        "recentObs": 528,
         "nonPositive": 0
       }
     },
@@ -573,16 +573,16 @@
         "20% of steps unchanged"
       ],
       "stats": {
-        "obs": 2107,
+        "obs": 2109,
         "start": "2011-12-30",
-        "end": "2026-11-30",
-        "staleDays": 1,
+        "end": "2026-12-02",
+        "staleDays": 0,
         "medianGapDays": 1.0,
         "maxGapDays": 73,
-        "flatShare": 0.2037,
+        "flatShare": 0.2035,
         "longestFlatRun": 91,
         "bigJumps": 0,
-        "recentObs": 993,
+        "recentObs": 995,
         "nonPositive": 0
       }
     },
@@ -595,19 +595,19 @@
       "public": false,
       "reasons": [
         "cadence: median gap 31d",
-        "only 32 obs in last 3y"
+        "only 33 obs in last 3y"
       ],
       "stats": {
-        "obs": 178,
+        "obs": 179,
         "start": "2011-11-16",
-        "end": "2026-11-02",
-        "staleDays": 29,
-        "medianGapDays": 31,
+        "end": "2026-11-28",
+        "staleDays": 4,
+        "medianGapDays": 31.0,
         "maxGapDays": 91,
         "flatShare": 0.0,
         "longestFlatRun": 0,
         "bigJumps": 0,
-        "recentObs": 32,
+        "recentObs": 33,
         "nonPositive": 0
       }
     },
@@ -626,7 +626,7 @@
         "obs": 462,
         "start": "2011-12-26",
         "end": "2026-11-30",
-        "staleDays": 1,
+        "staleDays": 2,
         "medianGapDays": 5,
         "maxGapDays": 316,
         "flatShare": 0.0,
@@ -645,19 +645,19 @@
       "public": false,
       "reasons": [
         "cadence: median gap 31d",
-        "only 32 obs in last 3y"
+        "only 33 obs in last 3y"
       ],
       "stats": {
-        "obs": 172,
+        "obs": 173,
         "start": "2011-11-16",
-        "end": "2026-11-02",
-        "staleDays": 29,
-        "medianGapDays": 31,
+        "end": "2026-11-28",
+        "staleDays": 4,
+        "medianGapDays": 31.0,
         "maxGapDays": 91,
         "flatShare": 0.0,
         "longestFlatRun": 0,
         "bigJumps": 0,
-        "recentObs": 32,
+        "recentObs": 33,
         "nonPositive": 0
       }
     },
@@ -675,7 +675,7 @@
         "obs": 351,
         "start": "2020-01-01",
         "end": "2026-11-27",
-        "staleDays": 4,
+        "staleDays": 5,
         "medianGapDays": 1.0,
         "maxGapDays": 90,
         "flatShare": 0.7057,
@@ -694,16 +694,16 @@
       "public": false,
       "reasons": [],
       "stats": {
-        "obs": 3153,
+        "obs": 3154,
         "start": "2011-12-30",
-        "end": "2026-11-30",
+        "end": "2026-12-01",
         "staleDays": 1,
-        "medianGapDays": 1.0,
+        "medianGapDays": 1,
         "maxGapDays": 99,
         "flatShare": 0.0,
         "longestFlatRun": 0,
         "bigJumps": 0,
-        "recentObs": 612,
+        "recentObs": 613,
         "nonPositive": 0
       }
     },
@@ -718,16 +718,16 @@
         "frozen: 84% of steps unchanged"
       ],
       "stats": {
-        "obs": 540,
+        "obs": 541,
         "start": "2020-01-01",
-        "end": "2026-12-01",
+        "end": "2026-12-02",
         "staleDays": 0,
-        "medianGapDays": 1,
+        "medianGapDays": 1.0,
         "maxGapDays": 91,
-        "flatShare": 0.8386,
+        "flatShare": 0.8389,
         "longestFlatRun": 32,
         "bigJumps": 1,
-        "recentObs": 396,
+        "recentObs": 397,
         "nonPositive": 0
       }
     },
@@ -746,7 +746,7 @@
         "obs": 178,
         "start": "2011-12-30",
         "end": "2026-11-23",
-        "staleDays": 8,
+        "staleDays": 9,
         "medianGapDays": 31,
         "maxGapDays": 92,
         "flatShare": 0.0,
@@ -767,13 +767,13 @@
         "frozen: 45% of steps unchanged"
       ],
       "stats": {
-        "obs": 1979,
+        "obs": 1980,
         "start": "2020-01-01",
-        "end": "2026-12-01",
+        "end": "2026-12-02",
         "staleDays": 0,
-        "medianGapDays": 1.0,
+        "medianGapDays": 1,
         "maxGapDays": 21,
-        "flatShare": 0.4489,
+        "flatShare": 0.4492,
         "longestFlatRun": 13,
         "bigJumps": 0,
         "recentObs": 996,
@@ -794,13 +794,13 @@
         "obs": 730,
         "start": "2020-01-01",
         "end": "2026-11-28",
-        "staleDays": 3,
+        "staleDays": 4,
         "medianGapDays": 1,
         "maxGapDays": 23,
         "flatShare": 0.513,
         "longestFlatRun": 17,
         "bigJumps": 0,
-        "recentObs": 339,
+        "recentObs": 338,
         "nonPositive": 0
       }
     },
@@ -815,16 +815,16 @@
         "frozen: 72% of steps unchanged"
       ],
       "stats": {
-        "obs": 341,
+        "obs": 342,
         "start": "2020-01-01",
-        "end": "2026-12-01",
+        "end": "2026-12-02",
         "staleDays": 0,
-        "medianGapDays": 1.0,
+        "medianGapDays": 1,
         "maxGapDays": 90,
-        "flatShare": 0.7176,
+        "flatShare": 0.7185,
         "longestFlatRun": 34,
         "bigJumps": 0,
-        "recentObs": 127,
+        "recentObs": 128,
         "nonPositive": 0
       }
     },
@@ -836,19 +836,19 @@
       "unit": "metric ton",
       "public": false,
       "reasons": [
-        "only 475 obs in last 3y"
+        "only 476 obs in last 3y"
       ],
       "stats": {
-        "obs": 1779,
+        "obs": 1780,
         "start": "2011-12-23",
-        "end": "2026-11-30",
+        "end": "2026-12-01",
         "staleDays": 1,
-        "medianGapDays": 1.0,
+        "medianGapDays": 1,
         "maxGapDays": 302,
         "flatShare": 0.0,
         "longestFlatRun": 0,
         "bigJumps": 0,
-        "recentObs": 475,
+        "recentObs": 476,
         "nonPositive": 0
       }
     },
@@ -861,19 +861,19 @@
       "public": false,
       "reasons": [
         "cadence: median gap 31d",
-        "only 32 obs in last 3y"
+        "only 33 obs in last 3y"
       ],
       "stats": {
-        "obs": 181,
+        "obs": 182,
         "start": "2011-11-16",
-        "end": "2026-11-02",
-        "staleDays": 29,
-        "medianGapDays": 31.0,
+        "end": "2026-11-28",
+        "staleDays": 4,
+        "medianGapDays": 31,
         "maxGapDays": 91,
         "flatShare": 0.0,
         "longestFlatRun": 0,
         "bigJumps": 0,
-        "recentObs": 32,
+        "recentObs": 33,
         "nonPositive": 0
       }
     },
@@ -892,7 +892,7 @@
         "obs": 163,
         "start": "2012-10-31",
         "end": "2026-11-23",
-        "staleDays": 8,
+        "staleDays": 9,
         "medianGapDays": 31.0,
         "maxGapDays": 92,
         "flatShare": 0.0,
@@ -910,13 +910,13 @@
       "unit": "kilogram",
       "public": false,
       "reasons": [
-        "stale 376d (last 2025-11-20)"
+        "stale 377d (last 2025-11-20)"
       ],
       "stats": {
         "obs": 268,
         "start": "2011-11-14",
         "end": "2025-11-20",
-        "staleDays": 376,
+        "staleDays": 377,
         "medianGapDays": 8,
         "maxGapDays": 815,
         "flatShare": 0.0,
@@ -940,7 +940,7 @@
         "obs": 175,
         "start": "2011-12-15",
         "end": "2026-11-27",
-        "staleDays": 4,
+        "staleDays": 5,
         "medianGapDays": 15.0,
         "maxGapDays": 395,
         "flatShare": 0.0,
@@ -958,13 +958,13 @@
       "unit": "metric ton",
       "public": false,
       "reasons": [
-        "stale 334d (last 2026-01-01)"
+        "stale 335d (last 2026-01-01)"
       ],
       "stats": {
         "obs": 359,
         "start": "2011-12-28",
         "end": "2026-01-01",
-        "staleDays": 334,
+        "staleDays": 335,
         "medianGapDays": 9.0,
         "maxGapDays": 78,
         "flatShare": 0.0,
@@ -983,19 +983,19 @@
       "public": false,
       "reasons": [
         "cadence: median gap 7d",
-        "only 153 obs in last 3y"
+        "only 152 obs in last 3y"
       ],
       "stats": {
         "obs": 349,
         "start": "2020-01-01",
         "end": "2026-11-28",
-        "staleDays": 3,
+        "staleDays": 4,
         "medianGapDays": 7.0,
         "maxGapDays": 26,
         "flatShare": 0.0,
         "longestFlatRun": 0,
         "bigJumps": 0,
-        "recentObs": 153,
+        "recentObs": 152,
         "nonPositive": 0
       }
     },
@@ -1008,16 +1008,16 @@
       "public": true,
       "reasons": [],
       "stats": {
-        "obs": 2043,
+        "obs": 2044,
         "start": "2011-12-31",
-        "end": "2026-11-30",
+        "end": "2026-12-01",
         "staleDays": 1,
-        "medianGapDays": 1.0,
+        "medianGapDays": 1,
         "maxGapDays": 61,
         "flatShare": 0.0,
         "longestFlatRun": 0,
         "bigJumps": 0,
-        "recentObs": 746,
+        "recentObs": 747,
         "nonPositive": 0
       }
     },
@@ -1032,13 +1032,13 @@
         "frozen: 47% of steps unchanged"
       ],
       "stats": {
-        "obs": 1845,
+        "obs": 1846,
         "start": "2020-01-01",
-        "end": "2026-12-01",
+        "end": "2026-12-02",
         "staleDays": 0,
-        "medianGapDays": 1.0,
+        "medianGapDays": 1,
         "maxGapDays": 90,
-        "flatShare": 0.468,
+        "flatShare": 0.4683,
         "longestFlatRun": 13,
         "bigJumps": 0,
         "recentObs": 990,
@@ -1060,7 +1060,7 @@
         "obs": 178,
         "start": "2011-12-30",
         "end": "2026-11-23",
-        "staleDays": 8,
+        "staleDays": 9,
         "medianGapDays": 31,
         "maxGapDays": 63,
         "flatShare": 0.0,
@@ -1079,16 +1079,16 @@
       "public": true,
       "reasons": [],
       "stats": {
-        "obs": 2026,
+        "obs": 2027,
         "start": "2011-12-30",
-        "end": "2026-11-30",
+        "end": "2026-12-01",
         "staleDays": 1,
-        "medianGapDays": 1,
+        "medianGapDays": 1.0,
         "maxGapDays": 33,
         "flatShare": 0.0005,
         "longestFlatRun": 1,
         "bigJumps": 0,
-        "recentObs": 744,
+        "recentObs": 745,
         "nonPositive": 0
       }
     },
@@ -1107,7 +1107,7 @@
         "obs": 175,
         "start": "2011-12-30",
         "end": "2026-11-23",
-        "staleDays": 8,
+        "staleDays": 9,
         "medianGapDays": 31.0,
         "maxGapDays": 91,
         "flatShare": 0.0,
@@ -1128,16 +1128,16 @@
         "19% of steps unchanged"
       ],
       "stats": {
-        "obs": 2262,
+        "obs": 2264,
         "start": "2011-12-28",
-        "end": "2026-11-30",
-        "staleDays": 1,
+        "end": "2026-12-02",
+        "staleDays": 0,
         "medianGapDays": 1,
         "maxGapDays": 98,
-        "flatShare": 0.1893,
+        "flatShare": 0.1891,
         "longestFlatRun": 91,
         "bigJumps": 0,
-        "recentObs": 991,
+        "recentObs": 993,
         "nonPositive": 0
       }
     },
@@ -1150,16 +1150,16 @@
       "public": true,
       "reasons": [],
       "stats": {
-        "obs": 2026,
+        "obs": 2027,
         "start": "2011-12-30",
-        "end": "2026-11-30",
+        "end": "2026-12-01",
         "staleDays": 1,
-        "medianGapDays": 1,
+        "medianGapDays": 1.0,
         "maxGapDays": 33,
         "flatShare": 0.0015,
         "longestFlatRun": 1,
         "bigJumps": 0,
-        "recentObs": 736,
+        "recentObs": 737,
         "nonPositive": 0
       }
     },
@@ -1172,16 +1172,16 @@
       "public": false,
       "reasons": [],
       "stats": {
-        "obs": 3068,
+        "obs": 3069,
         "start": "2011-12-30",
-        "end": "2026-11-30",
+        "end": "2026-12-01",
         "staleDays": 1,
-        "medianGapDays": 1,
+        "medianGapDays": 1.0,
         "maxGapDays": 99,
         "flatShare": 0.0,
         "longestFlatRun": 0,
         "bigJumps": 0,
-        "recentObs": 611,
+        "recentObs": 612,
         "nonPositive": 0
       }
     },
@@ -1199,13 +1199,13 @@
         "obs": 1345,
         "start": "2020-01-01",
         "end": "2026-11-27",
-        "staleDays": 4,
+        "staleDays": 5,
         "medianGapDays": 1.0,
         "maxGapDays": 90,
         "flatShare": 0.9353,
         "longestFlatRun": 34,
         "bigJumps": 0,
-        "recentObs": 907,
+        "recentObs": 906,
         "nonPositive": 0
       }
     },
@@ -1217,19 +1217,19 @@
       "unit": "metric ton",
       "public": false,
       "reasons": [
-        "only 597 obs in last 3y"
+        "only 598 obs in last 3y"
       ],
       "stats": {
-        "obs": 3060,
+        "obs": 3061,
         "start": "2011-12-30",
-        "end": "2026-11-30",
+        "end": "2026-12-01",
         "staleDays": 1,
-        "medianGapDays": 1,
+        "medianGapDays": 1.0,
         "maxGapDays": 100,
         "flatShare": 0.0,
         "longestFlatRun": 0,
         "bigJumps": 0,
-        "recentObs": 597,
+        "recentObs": 598,
         "nonPositive": 0
       }
     },
@@ -1243,19 +1243,19 @@
       "reasons": [
         "cadence: median gap 6d",
         "37% of steps unchanged",
-        "only 153 obs in last 3y"
+        "only 152 obs in last 3y"
       ],
       "stats": {
         "obs": 555,
         "start": "2020-01-01",
         "end": "2026-11-28",
-        "staleDays": 3,
+        "staleDays": 4,
         "medianGapDays": 6.0,
         "maxGapDays": 23,
         "flatShare": 0.37,
         "longestFlatRun": 17,
         "bigJumps": 0,
-        "recentObs": 153,
+        "recentObs": 152,
         "nonPositive": 0
       }
     },
@@ -1270,13 +1270,13 @@
         "frozen: 48% of steps unchanged"
       ],
       "stats": {
-        "obs": 1889,
+        "obs": 1890,
         "start": "2020-01-01",
-        "end": "2026-12-01",
+        "end": "2026-12-02",
         "staleDays": 0,
-        "medianGapDays": 1.0,
+        "medianGapDays": 1,
         "maxGapDays": 90,
-        "flatShare": 0.4809,
+        "flatShare": 0.4812,
         "longestFlatRun": 13,
         "bigJumps": 0,
         "recentObs": 1006,
@@ -1292,19 +1292,19 @@
       "public": false,
       "reasons": [
         "cadence: median gap 7d",
-        "only 155 obs in last 3y"
+        "only 154 obs in last 3y"
       ],
       "stats": {
         "obs": 357,
         "start": "2020-01-01",
         "end": "2026-11-28",
-        "staleDays": 3,
+        "staleDays": 4,
         "medianGapDays": 7.0,
         "maxGapDays": 26,
         "flatShare": 0.0,
         "longestFlatRun": 0,
         "bigJumps": 0,
-        "recentObs": 155,
+        "recentObs": 154,
         "nonPositive": 0
       }
     },
@@ -1323,7 +1323,7 @@
         "obs": 533,
         "start": "2011-12-28",
         "end": "2026-11-27",
-        "staleDays": 4,
+        "staleDays": 5,
         "medianGapDays": 7.0,
         "maxGapDays": 34,
         "flatShare": 0.0,
@@ -1342,16 +1342,16 @@
       "public": true,
       "reasons": [],
       "stats": {
-        "obs": 2048,
+        "obs": 2049,
         "start": "2011-12-31",
-        "end": "2026-11-30",
+        "end": "2026-12-01",
         "staleDays": 1,
-        "medianGapDays": 1,
+        "medianGapDays": 1.0,
         "maxGapDays": 33,
         "flatShare": 0.0005,
         "longestFlatRun": 1,
         "bigJumps": 0,
-        "recentObs": 748,
+        "recentObs": 749,
         "nonPositive": 0
       }
     },
@@ -1369,7 +1369,7 @@
         "obs": 1545,
         "start": "2011-12-27",
         "end": "2026-11-30",
-        "staleDays": 1,
+        "staleDays": 2,
         "medianGapDays": 2.0,
         "maxGapDays": 314,
         "flatShare": 0.0,
@@ -1388,16 +1388,16 @@
       "public": true,
       "reasons": [],
       "stats": {
-        "obs": 2023,
+        "obs": 2024,
         "start": "2011-12-30",
-        "end": "2026-11-30",
+        "end": "2026-12-01",
         "staleDays": 1,
-        "medianGapDays": 1.0,
+        "medianGapDays": 1,
         "maxGapDays": 39,
         "flatShare": 0.002,
         "longestFlatRun": 1,
         "bigJumps": 0,
-        "recentObs": 734,
+        "recentObs": 735,
         "nonPositive": 0
       }
     },
@@ -1412,13 +1412,13 @@
         "frozen: 48% of steps unchanged"
       ],
       "stats": {
-        "obs": 1872,
+        "obs": 1873,
         "start": "2020-01-01",
-        "end": "2026-12-01",
+        "end": "2026-12-02",
         "staleDays": 0,
-        "medianGapDays": 1,
+        "medianGapDays": 1.0,
         "maxGapDays": 90,
-        "flatShare": 0.4762,
+        "flatShare": 0.4765,
         "longestFlatRun": 13,
         "bigJumps": 0,
         "recentObs": 986,
@@ -1433,13 +1433,13 @@
       "unit": "kilogram",
       "public": false,
       "reasons": [
-        "stale 376d (last 2025-11-20)"
+        "stale 377d (last 2025-11-20)"
       ],
       "stats": {
         "obs": 270,
         "start": "2011-11-14",
         "end": "2025-11-20",
-        "staleDays": 376,
+        "staleDays": 377,
         "medianGapDays": 8,
         "maxGapDays": 815,
         "flatShare": 0.0,
@@ -1458,16 +1458,16 @@
       "public": false,
       "reasons": [],
       "stats": {
-        "obs": 3475,
+        "obs": 3476,
         "start": "2011-12-30",
-        "end": "2026-11-30",
+        "end": "2026-12-01",
         "staleDays": 1,
-        "medianGapDays": 1.0,
+        "medianGapDays": 1,
         "maxGapDays": 24,
         "flatShare": 0.0,
         "longestFlatRun": 0,
         "bigJumps": 0,
-        "recentObs": 637,
+        "recentObs": 638,
         "nonPositive": 0
       }
     },
@@ -1479,13 +1479,13 @@
       "unit": "metric ton",
       "public": false,
       "reasons": [
-        "stale 334d (last 2026-01-01)"
+        "stale 335d (last 2026-01-01)"
       ],
       "stats": {
         "obs": 283,
         "start": "2011-12-28",
         "end": "2026-01-01",
-        "staleDays": 334,
+        "staleDays": 335,
         "medianGapDays": 14.0,
         "maxGapDays": 111,
         "flatShare": 0.0,
@@ -1510,7 +1510,7 @@
         "obs": 179,
         "start": "2011-12-30",
         "end": "2026-11-23",
-        "staleDays": 8,
+        "staleDays": 9,
         "medianGapDays": 30.5,
         "maxGapDays": 63,
         "flatShare": 0.0,
@@ -1534,7 +1534,7 @@
         "obs": 160,
         "start": "2011-10-26",
         "end": "2026-11-26",
-        "staleDays": 5,
+        "staleDays": 6,
         "medianGapDays": 31,
         "maxGapDays": 272,
         "flatShare": 0.0063,
@@ -1559,7 +1559,7 @@
         "obs": 179,
         "start": "2011-12-22",
         "end": "2026-11-26",
-        "staleDays": 5,
+        "staleDays": 6,
         "medianGapDays": 30.0,
         "maxGapDays": 57,
         "flatShare": 0.0,
@@ -1580,16 +1580,16 @@
         "2 >50% jump(s) \u2014 check before use"
       ],
       "stats": {
-        "obs": 3371,
+        "obs": 3372,
         "start": "2011-12-30",
-        "end": "2026-11-30",
+        "end": "2026-12-01",
         "staleDays": 1,
-        "medianGapDays": 1.0,
+        "medianGapDays": 1,
         "maxGapDays": 42,
         "flatShare": 0.0,
         "longestFlatRun": 0,
         "bigJumps": 2,
-        "recentObs": 644,
+        "recentObs": 645,
         "nonPositive": 0
       }
     },
@@ -1604,16 +1604,16 @@
         "23% of steps unchanged"
       ],
       "stats": {
-        "obs": 1870,
+        "obs": 1872,
         "start": "2011-12-22",
-        "end": "2026-11-30",
-        "staleDays": 1,
+        "end": "2026-12-02",
+        "staleDays": 0,
         "medianGapDays": 1,
         "maxGapDays": 401,
-        "flatShare": 0.2295,
+        "flatShare": 0.2293,
         "longestFlatRun": 91,
         "bigJumps": 0,
-        "recentObs": 986,
+        "recentObs": 988,
         "nonPositive": 0
       }
     },
@@ -1626,16 +1626,16 @@
       "public": true,
       "reasons": [],
       "stats": {
-        "obs": 2028,
+        "obs": 2029,
         "start": "2011-12-30",
-        "end": "2026-11-30",
+        "end": "2026-12-01",
         "staleDays": 1,
-        "medianGapDays": 1,
+        "medianGapDays": 1.0,
         "maxGapDays": 33,
         "flatShare": 0.0015,
         "longestFlatRun": 1,
         "bigJumps": 0,
-        "recentObs": 744,
+        "recentObs": 745,
         "nonPositive": 0
       }
     },
@@ -1654,7 +1654,7 @@
         "obs": 800,
         "start": "2011-12-28",
         "end": "2026-11-27",
-        "staleDays": 4,
+        "staleDays": 5,
         "medianGapDays": 7,
         "maxGapDays": 26,
         "flatShare": 0.0,
@@ -1675,13 +1675,13 @@
         "frozen: 47% of steps unchanged"
       ],
       "stats": {
-        "obs": 1840,
+        "obs": 1841,
         "start": "2020-01-01",
-        "end": "2026-12-01",
+        "end": "2026-12-02",
         "staleDays": 0,
-        "medianGapDays": 1,
+        "medianGapDays": 1.0,
         "maxGapDays": 90,
-        "flatShare": 0.4671,
+        "flatShare": 0.4674,
         "longestFlatRun": 13,
         "bigJumps": 0,
         "recentObs": 991,
@@ -1697,16 +1697,16 @@
       "public": false,
       "reasons": [],
       "stats": {
-        "obs": 3489,
+        "obs": 3490,
         "start": "2011-12-31",
-        "end": "2026-11-30",
+        "end": "2026-12-01",
         "staleDays": 1,
-        "medianGapDays": 1.0,
+        "medianGapDays": 1,
         "maxGapDays": 14,
         "flatShare": 0.0,
         "longestFlatRun": 0,
         "bigJumps": 0,
-        "recentObs": 642,
+        "recentObs": 643,
         "nonPositive": 0
       }
     },
@@ -1721,13 +1721,13 @@
         "frozen: 48% of steps unchanged"
       ],
       "stats": {
-        "obs": 1893,
+        "obs": 1894,
         "start": "2020-01-01",
-        "end": "2026-12-01",
+        "end": "2026-12-02",
         "staleDays": 0,
-        "medianGapDays": 1.0,
+        "medianGapDays": 1,
         "maxGapDays": 90,
-        "flatShare": 0.4815,
+        "flatShare": 0.4818,
         "longestFlatRun": 13,
         "bigJumps": 0,
         "recentObs": 990,
@@ -1749,7 +1749,7 @@
         "obs": 173,
         "start": "2011-12-30",
         "end": "2026-11-23",
-        "staleDays": 8,
+        "staleDays": 9,
         "medianGapDays": 31.0,
         "maxGapDays": 62,
         "flatShare": 0.0,
@@ -1768,16 +1768,16 @@
       "public": true,
       "reasons": [],
       "stats": {
-        "obs": 2047,
+        "obs": 2048,
         "start": "2011-12-01",
-        "end": "2026-11-30",
+        "end": "2026-12-01",
         "staleDays": 1,
-        "medianGapDays": 1.0,
+        "medianGapDays": 1,
         "maxGapDays": 61,
         "flatShare": 0.0,
         "longestFlatRun": 0,
         "bigJumps": 0,
-        "recentObs": 746,
+        "recentObs": 747,
         "nonPositive": 0
       }
     },
@@ -1790,16 +1790,16 @@
       "public": true,
       "reasons": [],
       "stats": {
-        "obs": 2041,
+        "obs": 2042,
         "start": "2011-12-01",
-        "end": "2026-11-30",
+        "end": "2026-12-01",
         "staleDays": 1,
-        "medianGapDays": 1.0,
+        "medianGapDays": 1,
         "maxGapDays": 32,
         "flatShare": 0.0005,
         "longestFlatRun": 1,
         "bigJumps": 0,
-        "recentObs": 745,
+        "recentObs": 746,
         "nonPositive": 0
       }
     },
@@ -1818,7 +1818,7 @@
         "obs": 165,
         "start": "2011-12-30",
         "end": "2026-11-23",
-        "staleDays": 8,
+        "staleDays": 9,
         "medianGapDays": 31.0,
         "maxGapDays": 63,
         "flatShare": 0.0,
@@ -1839,13 +1839,13 @@
         "composite index, not a price"
       ],
       "stats": {
-        "obs": 1972,
+        "obs": 1973,
         "start": "2012-01-01",
-        "end": "2026-12-01",
+        "end": "2026-12-02",
         "staleDays": 0,
-        "medianGapDays": 1,
+        "medianGapDays": 1.0,
         "maxGapDays": 121,
-        "flatShare": 0.3328,
+        "flatShare": 0.3327,
         "longestFlatRun": 26,
         "bigJumps": 0,
         "recentObs": 1082,
@@ -1863,13 +1863,13 @@
         "composite index, not a price"
       ],
       "stats": {
-        "obs": 2005,
+        "obs": 2006,
         "start": "2012-01-01",
-        "end": "2026-12-01",
+        "end": "2026-12-02",
         "staleDays": 0,
-        "medianGapDays": 1.0,
+        "medianGapDays": 1,
         "maxGapDays": 122,
-        "flatShare": 0.2635,
+        "flatShare": 0.2633,
         "longestFlatRun": 9,
         "bigJumps": 0,
         "recentObs": 1082,
@@ -1887,13 +1887,13 @@
         "composite index, not a price"
       ],
       "stats": {
-        "obs": 2015,
+        "obs": 2016,
         "start": "2012-01-01",
-        "end": "2026-12-01",
+        "end": "2026-12-02",
         "staleDays": 0,
-        "medianGapDays": 1.0,
+        "medianGapDays": 1,
         "maxGapDays": 89,
-        "flatShare": 0.2006,
+        "flatShare": 0.2005,
         "longestFlatRun": 23,
         "bigJumps": 0,
         "recentObs": 1082,
@@ -1911,13 +1911,13 @@
         "composite index, not a price"
       ],
       "stats": {
-        "obs": 1996,
+        "obs": 1997,
         "start": "2012-01-01",
-        "end": "2026-12-01",
+        "end": "2026-12-02",
         "staleDays": 0,
-        "medianGapDays": 1,
+        "medianGapDays": 1.0,
         "maxGapDays": 62,
-        "flatShare": 0.2922,
+        "flatShare": 0.2921,
         "longestFlatRun": 9,
         "bigJumps": 0,
         "recentObs": 1082,
@@ -1935,13 +1935,13 @@
         "composite index, not a price"
       ],
       "stats": {
-        "obs": 2029,
+        "obs": 2030,
         "start": "2012-01-01",
-        "end": "2026-12-01",
+        "end": "2026-12-02",
         "staleDays": 0,
-        "medianGapDays": 1.0,
+        "medianGapDays": 1,
         "maxGapDays": 91,
-        "flatShare": 0.287,
+        "flatShare": 0.2868,
         "longestFlatRun": 9,
         "bigJumps": 0,
         "recentObs": 1082,
@@ -1959,16 +1959,16 @@
         "composite index, not a price"
       ],
       "stats": {
-        "obs": 223,
+        "obs": 224,
         "start": "2012-01-01",
-        "end": "2026-11-02",
-        "staleDays": 29,
-        "medianGapDays": 29.0,
+        "end": "2026-11-28",
+        "staleDays": 4,
+        "medianGapDays": 29,
         "maxGapDays": 61,
         "flatShare": 0.0,
         "longestFlatRun": 0,
         "bigJumps": 0,
-        "recentObs": 36,
+        "recentObs": 37,
         "nonPositive": 0
       }
     },
@@ -1984,13 +1984,13 @@
         "frozen: 46% of steps unchanged"
       ],
       "stats": {
-        "obs": 1997,
+        "obs": 1998,
         "start": "2012-01-01",
-        "end": "2026-12-01",
+        "end": "2026-12-02",
         "staleDays": 0,
-        "medianGapDays": 1.0,
+        "medianGapDays": 1,
         "maxGapDays": 243,
-        "flatShare": 0.4579,
+        "flatShare": 0.4577,
         "longestFlatRun": 34,
         "bigJumps": 0,
         "recentObs": 1082,
@@ -2008,13 +2008,13 @@
         "composite index, not a price"
       ],
       "stats": {
-        "obs": 2014,
+        "obs": 2015,
         "start": "2012-01-01",
-        "end": "2026-12-01",
+        "end": "2026-12-02",
         "staleDays": 0,
-        "medianGapDays": 1,
+        "medianGapDays": 1.0,
         "maxGapDays": 125,
-        "flatShare": 0.1426,
+        "flatShare": 0.1425,
         "longestFlatRun": 8,
         "bigJumps": 0,
         "recentObs": 1082,
@@ -2032,13 +2032,13 @@
         "composite index, not a price"
       ],
       "stats": {
-        "obs": 1979,
+        "obs": 1980,
         "start": "2012-01-01",
-        "end": "2026-12-01",
+        "end": "2026-12-02",
         "staleDays": 0,
-        "medianGapDays": 1.0,
+        "medianGapDays": 1,
         "maxGapDays": 124,
-        "flatShare": 0.2315,
+        "flatShare": 0.2314,
         "longestFlatRun": 10,
         "bigJumps": 0,
         "recentObs": 1057,
@@ -2056,13 +2056,13 @@
         "composite index, not a price"
       ],
       "stats": {
-        "obs": 2024,
+        "obs": 2025,
         "start": "2012-01-01",
-        "end": "2026-12-01",
+        "end": "2026-12-02",
         "staleDays": 0,
-        "medianGapDays": 1,
+        "medianGapDays": 1.0,
         "maxGapDays": 92,
-        "flatShare": 0.3154,
+        "flatShare": 0.3152,
         "longestFlatRun": 21,
         "bigJumps": 0,
         "recentObs": 1082,
@@ -2078,16 +2078,16 @@
       "public": true,
       "reasons": [],
       "stats": {
-        "obs": 1928,
+        "obs": 1929,
         "start": "2019-01-01",
-        "end": "2026-11-27",
-        "staleDays": 4,
-        "medianGapDays": 1,
+        "end": "2026-11-30",
+        "staleDays": 2,
+        "medianGapDays": 1.0,
         "maxGapDays": 8,
         "flatShare": 0.0,
         "longestFlatRun": 0,
         "bigJumps": 0,
-        "recentObs": 709,
+        "recentObs": 710,
         "nonPositive": 0
       }
     },
@@ -2100,16 +2100,16 @@
       "public": true,
       "reasons": [],
       "stats": {
-        "obs": 1929,
+        "obs": 1930,
         "start": "2019-01-01",
-        "end": "2026-11-27",
-        "staleDays": 4,
-        "medianGapDays": 1.0,
+        "end": "2026-11-30",
+        "staleDays": 2,
+        "medianGapDays": 1,
         "maxGapDays": 8,
         "flatShare": 0.0,
         "longestFlatRun": 0,
         "bigJumps": 0,
-        "recentObs": 711,
+        "recentObs": 712,
         "nonPositive": 0
       }
     },
@@ -2124,16 +2124,16 @@
         "frozen: 60% of steps unchanged"
       ],
       "stats": {
-        "obs": 1474,
+        "obs": 1475,
         "start": "2019-01-01",
-        "end": "2026-12-01",
+        "end": "2026-12-02",
         "staleDays": 0,
-        "medianGapDays": 1,
+        "medianGapDays": 1.0,
         "maxGapDays": 34,
-        "flatShare": 0.6042,
+        "flatShare": 0.6038,
         "longestFlatRun": 19,
         "bigJumps": 0,
-        "recentObs": 931,
+        "recentObs": 932,
         "nonPositive": 0
       }
     },
@@ -2148,16 +2148,16 @@
         "frozen: 60% of steps unchanged"
       ],
       "stats": {
-        "obs": 1476,
+        "obs": 1477,
         "start": "2019-01-01",
-        "end": "2026-12-01",
+        "end": "2026-12-02",
         "staleDays": 0,
-        "medianGapDays": 1,
+        "medianGapDays": 1.0,
         "maxGapDays": 34,
-        "flatShare": 0.6047,
+        "flatShare": 0.6043,
         "longestFlatRun": 19,
         "bigJumps": 0,
-        "recentObs": 931,
+        "recentObs": 932,
         "nonPositive": 0
       }
     },
@@ -2176,7 +2176,7 @@
         "obs": 155,
         "start": "2014-01-01",
         "end": "2026-11-06",
-        "staleDays": 25,
+        "staleDays": 26,
         "medianGapDays": 31.0,
         "maxGapDays": 52,
         "flatShare": 0.0,
@@ -2200,7 +2200,7 @@
         "obs": 155,
         "start": "2014-01-01",
         "end": "2026-11-06",
-        "staleDays": 25,
+        "staleDays": 26,
         "medianGapDays": 31.0,
         "maxGapDays": 52,
         "flatShare": 0.0,
@@ -2225,7 +2225,7 @@
         "obs": 155,
         "start": "2014-01-01",
         "end": "2026-11-06",
-        "staleDays": 25,
+        "staleDays": 26,
         "medianGapDays": 31.0,
         "maxGapDays": 52,
         "flatShare": 0.0,
@@ -2250,7 +2250,7 @@
         "obs": 154,
         "start": "2014-01-01",
         "end": "2026-11-06",
-        "staleDays": 25,
+        "staleDays": 26,
         "medianGapDays": 31,
         "maxGapDays": 60,
         "flatShare": 0.0,
@@ -2275,7 +2275,7 @@
         "obs": 154,
         "start": "2014-01-01",
         "end": "2026-11-06",
-        "staleDays": 25,
+        "staleDays": 26,
         "medianGapDays": 31,
         "maxGapDays": 89,
         "flatShare": 0.0,
@@ -2299,7 +2299,7 @@
         "obs": 153,
         "start": "2014-01-01",
         "end": "2026-11-06",
-        "staleDays": 25,
+        "staleDays": 26,
         "medianGapDays": 31.0,
         "maxGapDays": 90,
         "flatShare": 0.0,
@@ -2324,7 +2324,7 @@
         "obs": 155,
         "start": "2014-01-01",
         "end": "2026-11-06",
-        "staleDays": 25,
+        "staleDays": 26,
         "medianGapDays": 31.0,
         "maxGapDays": 59,
         "flatShare": 0.0,
@@ -2348,7 +2348,7 @@
         "obs": 155,
         "start": "2014-01-01",
         "end": "2026-11-06",
-        "staleDays": 25,
+        "staleDays": 26,
         "medianGapDays": 31.0,
         "maxGapDays": 59,
         "flatShare": 0.0,
@@ -2373,7 +2373,7 @@
         "obs": 154,
         "start": "2014-01-01",
         "end": "2026-11-06",
-        "staleDays": 25,
+        "staleDays": 26,
         "medianGapDays": 31,
         "maxGapDays": 84,
         "flatShare": 0.0,
@@ -2394,11 +2394,11 @@
         "17% of steps unchanged"
       ],
       "stats": {
-        "obs": 2578,
+        "obs": 2579,
         "start": "2018-06-30",
-        "end": "2026-12-01",
+        "end": "2026-12-02",
         "staleDays": 0,
-        "medianGapDays": 1,
+        "medianGapDays": 1.0,
         "maxGapDays": 11,
         "flatShare": 0.1715,
         "longestFlatRun": 4,
@@ -2418,11 +2418,11 @@
         "17% of steps unchanged"
       ],
       "stats": {
-        "obs": 2578,
+        "obs": 2579,
         "start": "2018-06-30",
-        "end": "2026-12-01",
+        "end": "2026-12-02",
         "staleDays": 0,
-        "medianGapDays": 1,
+        "medianGapDays": 1.0,
         "maxGapDays": 11,
         "flatShare": 0.1715,
         "longestFlatRun": 4,
@@ -2442,13 +2442,13 @@
         "26% of steps unchanged"
       ],
       "stats": {
-        "obs": 2449,
+        "obs": 2450,
         "start": "2018-06-30",
-        "end": "2026-12-01",
+        "end": "2026-12-02",
         "staleDays": 0,
-        "medianGapDays": 1.0,
+        "medianGapDays": 1,
         "maxGapDays": 18,
-        "flatShare": 0.2574,
+        "flatShare": 0.2572,
         "longestFlatRun": 48,
         "bigJumps": 0,
         "recentObs": 1085,
@@ -2466,13 +2466,13 @@
         "26% of steps unchanged"
       ],
       "stats": {
-        "obs": 2428,
+        "obs": 2429,
         "start": "2018-06-30",
-        "end": "2026-12-01",
+        "end": "2026-12-02",
         "staleDays": 0,
-        "medianGapDays": 1,
+        "medianGapDays": 1.0,
         "maxGapDays": 18,
-        "flatShare": 0.2649,
+        "flatShare": 0.2648,
         "longestFlatRun": 92,
         "bigJumps": 0,
         "recentObs": 1085,
@@ -2490,13 +2490,13 @@
         "24% of steps unchanged"
       ],
       "stats": {
-        "obs": 2468,
+        "obs": 2469,
         "start": "2018-06-30",
-        "end": "2026-12-01",
+        "end": "2026-12-02",
         "staleDays": 0,
-        "medianGapDays": 1,
+        "medianGapDays": 1.0,
         "maxGapDays": 14,
-        "flatShare": 0.2388,
+        "flatShare": 0.2387,
         "longestFlatRun": 30,
         "bigJumps": 0,
         "recentObs": 1085,
@@ -2514,13 +2514,13 @@
         "26% of steps unchanged"
       ],
       "stats": {
-        "obs": 2432,
+        "obs": 2433,
         "start": "2018-06-30",
-        "end": "2026-12-01",
+        "end": "2026-12-02",
         "staleDays": 0,
-        "medianGapDays": 1,
+        "medianGapDays": 1.0,
         "maxGapDays": 18,
-        "flatShare": 0.2633,
+        "flatShare": 0.2632,
         "longestFlatRun": 92,
         "bigJumps": 0,
         "recentObs": 1085,
@@ -2538,13 +2538,13 @@
         "21% of steps unchanged"
       ],
       "stats": {
-        "obs": 2519,
+        "obs": 2520,
         "start": "2018-06-30",
-        "end": "2026-12-01",
+        "end": "2026-12-02",
         "staleDays": 0,
-        "medianGapDays": 1.0,
+        "medianGapDays": 1,
         "maxGapDays": 11,
-        "flatShare": 0.2069,
+        "flatShare": 0.2068,
         "longestFlatRun": 6,
         "bigJumps": 0,
         "recentObs": 1085,
@@ -2565,7 +2565,7 @@
         "obs": 118,
         "start": "2017-01-01",
         "end": "2026-11-06",
-        "staleDays": 25,
+        "staleDays": 26,
         "medianGapDays": 31,
         "maxGapDays": 64,
         "flatShare": 0.0,
@@ -2589,7 +2589,7 @@
         "obs": 117,
         "start": "2017-01-01",
         "end": "2026-11-06",
-        "staleDays": 25,
+        "staleDays": 26,
         "medianGapDays": 31.0,
         "maxGapDays": 64,
         "flatShare": 0.0,
@@ -2608,16 +2608,16 @@
       "public": true,
       "reasons": [],
       "stats": {
-        "obs": 1867,
+        "obs": 1868,
         "start": "2019-01-01",
-        "end": "2026-11-27",
-        "staleDays": 4,
-        "medianGapDays": 1.0,
+        "end": "2026-11-30",
+        "staleDays": 2,
+        "medianGapDays": 1,
         "maxGapDays": 8,
         "flatShare": 0.0,
         "longestFlatRun": 0,
         "bigJumps": 0,
-        "recentObs": 707,
+        "recentObs": 708,
         "nonPositive": 0
       }
     },
@@ -2630,16 +2630,16 @@
       "public": true,
       "reasons": [],
       "stats": {
-        "obs": 1874,
+        "obs": 1875,
         "start": "2019-01-01",
-        "end": "2026-11-27",
-        "staleDays": 4,
-        "medianGapDays": 1,
+        "end": "2026-11-30",
+        "staleDays": 2,
+        "medianGapDays": 1.0,
         "maxGapDays": 9,
         "flatShare": 0.0,
         "longestFlatRun": 0,
         "bigJumps": 0,
-        "recentObs": 711,
+        "recentObs": 712,
         "nonPositive": 0
       }
     },
@@ -2652,16 +2652,16 @@
       "public": true,
       "reasons": [],
       "stats": {
-        "obs": 1923,
+        "obs": 1924,
         "start": "2019-01-01",
-        "end": "2026-11-27",
-        "staleDays": 4,
-        "medianGapDays": 1.0,
+        "end": "2026-11-30",
+        "staleDays": 2,
+        "medianGapDays": 1,
         "maxGapDays": 8,
         "flatShare": 0.0,
         "longestFlatRun": 0,
         "bigJumps": 0,
-        "recentObs": 706,
+        "recentObs": 707,
         "nonPositive": 0
       }
     },
@@ -2674,16 +2674,16 @@
       "public": true,
       "reasons": [],
       "stats": {
-        "obs": 1927,
+        "obs": 1928,
         "start": "2019-01-01",
-        "end": "2026-11-27",
-        "staleDays": 4,
-        "medianGapDays": 1.0,
+        "end": "2026-11-30",
+        "staleDays": 2,
+        "medianGapDays": 1,
         "maxGapDays": 8,
         "flatShare": 0.0,
         "longestFlatRun": 0,
         "bigJumps": 0,
-        "recentObs": 709,
+        "recentObs": 710,
         "nonPositive": 0
       }
     },
@@ -2695,19 +2695,19 @@
       "unit": "short ton",
       "public": true,
       "reasons": [
-        "only 537 obs in last 3y"
+        "only 538 obs in last 3y"
       ],
       "stats": {
-        "obs": 1492,
+        "obs": 1493,
         "start": "2019-01-01",
-        "end": "2026-11-27",
-        "staleDays": 4,
-        "medianGapDays": 1,
+        "end": "2026-11-30",
+        "staleDays": 2,
+        "medianGapDays": 1.0,
         "maxGapDays": 17,
         "flatShare": 0.0,
         "longestFlatRun": 0,
         "bigJumps": 0,
-        "recentObs": 537,
+        "recentObs": 538,
         "nonPositive": 0
       }
     },
@@ -2720,16 +2720,16 @@
       "public": true,
       "reasons": [],
       "stats": {
-        "obs": 1757,
+        "obs": 1758,
         "start": "2019-01-01",
-        "end": "2026-11-27",
-        "staleDays": 4,
-        "medianGapDays": 1.0,
+        "end": "2026-11-30",
+        "staleDays": 2,
+        "medianGapDays": 1,
         "maxGapDays": 28,
         "flatShare": 0.0,
         "longestFlatRun": 0,
         "bigJumps": 0,
-        "recentObs": 651,
+        "recentObs": 652,
         "nonPositive": 0
       }
     },
@@ -2748,7 +2748,7 @@
         "obs": 1202,
         "start": "2019-01-01",
         "end": "2026-11-27",
-        "staleDays": 4,
+        "staleDays": 5,
         "medianGapDays": 1,
         "maxGapDays": 24,
         "flatShare": 0.0,
@@ -2772,7 +2772,7 @@
         "obs": 1342,
         "start": "2019-01-01",
         "end": "2026-11-27",
-        "staleDays": 4,
+        "staleDays": 5,
         "medianGapDays": 1,
         "maxGapDays": 26,
         "flatShare": 0.0,
@@ -2791,16 +2791,16 @@
       "public": true,
       "reasons": [],
       "stats": {
-        "obs": 1032,
+        "obs": 1033,
         "start": "2022-01-25",
-        "end": "2026-11-27",
-        "staleDays": 4,
-        "medianGapDays": 1,
+        "end": "2026-11-30",
+        "staleDays": 2,
+        "medianGapDays": 1.0,
         "maxGapDays": 19,
         "flatShare": 0.0,
         "longestFlatRun": 0,
         "bigJumps": 0,
-        "recentObs": 658,
+        "recentObs": 659,
         "nonPositive": 0
       }
     },
@@ -2813,16 +2813,16 @@
       "public": true,
       "reasons": [],
       "stats": {
-        "obs": 1164,
+        "obs": 1165,
         "start": "2022-01-25",
-        "end": "2026-11-27",
-        "staleDays": 4,
-        "medianGapDays": 1,
+        "end": "2026-11-30",
+        "staleDays": 2,
+        "medianGapDays": 1.0,
         "maxGapDays": 8,
         "flatShare": 0.0,
         "longestFlatRun": 0,
         "bigJumps": 0,
-        "recentObs": 708,
+        "recentObs": 709,
         "nonPositive": 0
       }
     },
@@ -2840,7 +2840,7 @@
         "obs": 79,
         "start": "2020-01-01",
         "end": "2026-11-06",
-        "staleDays": 25,
+        "staleDays": 26,
         "medianGapDays": 31.0,
         "maxGapDays": 121,
         "flatShare": 0.0,
@@ -2865,7 +2865,7 @@
         "obs": 79,
         "start": "2020-01-01",
         "end": "2026-11-06",
-        "staleDays": 25,
+        "staleDays": 26,
         "medianGapDays": 31.0,
         "maxGapDays": 121,
         "flatShare": 0.0,
@@ -2889,7 +2889,7 @@
         "obs": 2545,
         "start": "2013-04-02",
         "end": "2026-11-30",
-        "staleDays": 1,
+        "staleDays": 2,
         "medianGapDays": 1.0,
         "maxGapDays": 10,
         "flatShare": 0.0,
@@ -2913,7 +2913,7 @@
         "obs": 1532,
         "start": "2014-01-02",
         "end": "2026-11-30",
-        "staleDays": 1,
+        "staleDays": 2,
         "medianGapDays": 2,
         "maxGapDays": 347,
         "flatShare": 0.0,
@@ -2932,19 +2932,19 @@
       "public": false,
       "reasons": [
         "cadence: median gap 7d",
-        "only 17 obs in last 3y"
+        "only 18 obs in last 3y"
       ],
       "stats": {
-        "obs": 229,
+        "obs": 230,
         "start": "2012-01-04",
-        "end": "2026-11-03",
-        "staleDays": 28,
-        "medianGapDays": 7.0,
+        "end": "2026-12-01",
+        "staleDays": 1,
+        "medianGapDays": 7,
         "maxGapDays": 316,
         "flatShare": 0.0,
         "longestFlatRun": 0,
         "bigJumps": 0,
-        "recentObs": 17,
+        "recentObs": 18,
         "nonPositive": 0
       }
     },
@@ -2962,7 +2962,7 @@
         "obs": 1187,
         "start": "2012-01-04",
         "end": "2026-11-30",
-        "staleDays": 1,
+        "staleDays": 2,
         "medianGapDays": 2.0,
         "maxGapDays": 122,
         "flatShare": 0.0,
@@ -2976,18 +2976,17 @@
       "id": 229555,
       "category": "rare earth metals",
       "name": "erbium oxide (rare earth metals, northeast asia, , kilogram)",
-      "grade": "level_only",
+      "grade": "rejected",
       "unit": "kilogram",
       "public": false,
       "reasons": [
-        "cadence: median gap 31d",
-        "only 35 obs in last 3y"
+        "stale 31d (last 2026-11-01)"
       ],
       "stats": {
         "obs": 71,
         "start": "2020-12-01",
         "end": "2026-11-01",
-        "staleDays": 30,
+        "staleDays": 31,
         "medianGapDays": 31.0,
         "maxGapDays": 62,
         "flatShare": 0.0,
@@ -3001,18 +3000,17 @@
       "id": 229561,
       "category": "rare earth metals",
       "name": "yttrium oxide (rare earth metals, northeast asia, , kilogram)",
-      "grade": "level_only",
+      "grade": "rejected",
       "unit": "kilogram",
       "public": false,
       "reasons": [
-        "cadence: median gap 31d",
-        "only 35 obs in last 3y"
+        "stale 31d (last 2026-11-01)"
       ],
       "stats": {
         "obs": 71,
         "start": "2020-12-01",
         "end": "2026-11-01",
-        "staleDays": 30,
+        "staleDays": 31,
         "medianGapDays": 31.0,
         "maxGapDays": 62,
         "flatShare": 0.0,
@@ -3026,18 +3024,17 @@
       "id": 229577,
       "category": "rare earth metals",
       "name": "rare earth elements (rare earth metals, northeast asia, , kilogram)",
-      "grade": "level_only",
+      "grade": "rejected",
       "unit": "kilogram",
       "public": false,
       "reasons": [
-        "cadence: median gap 31d",
-        "only 35 obs in last 3y"
+        "stale 31d (last 2026-11-01)"
       ],
       "stats": {
         "obs": 143,
         "start": "2015-01-01",
         "end": "2026-11-01",
-        "staleDays": 30,
+        "staleDays": 31,
         "medianGapDays": 31.0,
         "maxGapDays": 31,
         "flatShare": 0.0,
@@ -3055,13 +3052,14 @@
       "unit": "kilogram",
       "public": false,
       "reasons": [
+        "stale 31d (last 2026-11-01)",
         "1 >50% jump(s) in a 69-obs series"
       ],
       "stats": {
         "obs": 69,
         "start": "2020-12-01",
         "end": "2026-11-01",
-        "staleDays": 30,
+        "staleDays": 31,
         "medianGapDays": 31.0,
         "maxGapDays": 62,
         "flatShare": 0.0,
@@ -3079,19 +3077,19 @@
       "unit": "kilogram",
       "public": false,
       "reasons": [
-        "only 565 obs in last 3y"
+        "only 566 obs in last 3y"
       ],
       "stats": {
-        "obs": 2424,
+        "obs": 2425,
         "start": "2015-01-22",
-        "end": "2026-12-01",
+        "end": "2026-12-02",
         "staleDays": 0,
-        "medianGapDays": 1,
+        "medianGapDays": 1.0,
         "maxGapDays": 18,
         "flatShare": 0.0,
         "longestFlatRun": 0,
         "bigJumps": 0,
-        "recentObs": 565,
+        "recentObs": 566,
         "nonPositive": 0
       }
     },
@@ -3104,16 +3102,16 @@
       "public": false,
       "reasons": [],
       "stats": {
-        "obs": 3081,
+        "obs": 3082,
         "start": "2013-03-21",
-        "end": "2026-12-01",
+        "end": "2026-12-02",
         "staleDays": 0,
-        "medianGapDays": 1.0,
+        "medianGapDays": 1,
         "maxGapDays": 30,
         "flatShare": 0.0006,
         "longestFlatRun": 1,
         "bigJumps": 0,
-        "recentObs": 669,
+        "recentObs": 670,
         "nonPositive": 0
       }
     },
@@ -3126,16 +3124,16 @@
       "public": false,
       "reasons": [],
       "stats": {
-        "obs": 3298,
+        "obs": 3299,
         "start": "2012-06-14",
-        "end": "2026-12-01",
+        "end": "2026-12-02",
         "staleDays": 0,
-        "medianGapDays": 1,
+        "medianGapDays": 1.0,
         "maxGapDays": 18,
         "flatShare": 0.0003,
         "longestFlatRun": 1,
         "bigJumps": 0,
-        "recentObs": 661,
+        "recentObs": 662,
         "nonPositive": 0
       }
     },
@@ -3147,19 +3145,19 @@
       "unit": "kilogram",
       "public": false,
       "reasons": [
-        "only 429 obs in last 3y"
+        "only 430 obs in last 3y"
       ],
       "stats": {
-        "obs": 1895,
+        "obs": 1896,
         "start": "2012-07-12",
-        "end": "2026-12-01",
+        "end": "2026-12-02",
         "staleDays": 0,
-        "medianGapDays": 2.0,
+        "medianGapDays": 2,
         "maxGapDays": 30,
         "flatShare": 0.0053,
         "longestFlatRun": 2,
         "bigJumps": 0,
-        "recentObs": 429,
+        "recentObs": 430,
         "nonPositive": 0
       }
     },
@@ -3172,16 +3170,16 @@
       "public": false,
       "reasons": [],
       "stats": {
-        "obs": 1979,
+        "obs": 1980,
         "start": "2017-12-18",
-        "end": "2026-12-01",
+        "end": "2026-12-02",
         "staleDays": 0,
-        "medianGapDays": 1.0,
+        "medianGapDays": 1,
         "maxGapDays": 18,
         "flatShare": 0.001,
         "longestFlatRun": 1,
         "bigJumps": 0,
-        "recentObs": 660,
+        "recentObs": 661,
         "nonPositive": 0
       }
     },
@@ -3194,16 +3192,16 @@
       "public": false,
       "reasons": [],
       "stats": {
-        "obs": 3182,
+        "obs": 3183,
         "start": "2012-10-29",
-        "end": "2026-12-01",
+        "end": "2026-12-02",
         "staleDays": 0,
-        "medianGapDays": 1,
+        "medianGapDays": 1.0,
         "maxGapDays": 18,
         "flatShare": 0.0006,
         "longestFlatRun": 1,
         "bigJumps": 0,
-        "recentObs": 656,
+        "recentObs": 657,
         "nonPositive": 0
       }
     },
@@ -3216,16 +3214,16 @@
       "public": false,
       "reasons": [],
       "stats": {
-        "obs": 3368,
+        "obs": 3369,
         "start": "2012-03-08",
-        "end": "2026-12-01",
+        "end": "2026-12-02",
         "staleDays": 0,
-        "medianGapDays": 1,
+        "medianGapDays": 1.0,
         "maxGapDays": 18,
         "flatShare": 0.0006,
         "longestFlatRun": 1,
         "bigJumps": 0,
-        "recentObs": 663,
+        "recentObs": 664,
         "nonPositive": 0
       }
     },
@@ -3237,19 +3235,19 @@
       "unit": "metric ton",
       "public": false,
       "reasons": [
-        "only 548 obs in last 3y"
+        "only 549 obs in last 3y"
       ],
       "stats": {
-        "obs": 548,
+        "obs": 549,
         "start": "2024-06-14",
-        "end": "2026-12-01",
+        "end": "2026-12-02",
         "staleDays": 0,
-        "medianGapDays": 1,
+        "medianGapDays": 1.0,
         "maxGapDays": 14,
-        "flatShare": 0.0018,
+        "flatShare": 0.0036,
         "longestFlatRun": 1,
         "bigJumps": 0,
-        "recentObs": 548,
+        "recentObs": 549,
         "nonPositive": 0
       }
     },
@@ -3261,19 +3259,19 @@
       "unit": "kilogram",
       "public": false,
       "reasons": [
-        "only 486 obs in last 3y"
+        "only 487 obs in last 3y"
       ],
       "stats": {
-        "obs": 2568,
+        "obs": 2569,
         "start": "2013-04-09",
-        "end": "2026-12-01",
+        "end": "2026-12-02",
         "staleDays": 0,
-        "medianGapDays": 1,
+        "medianGapDays": 1.0,
         "maxGapDays": 21,
         "flatShare": 0.0027,
         "longestFlatRun": 3,
         "bigJumps": 0,
-        "recentObs": 486,
+        "recentObs": 487,
         "nonPositive": 0
       }
     },
@@ -3285,19 +3283,19 @@
       "unit": "kilogram",
       "public": false,
       "reasons": [
-        "only 571 obs in last 3y"
+        "only 572 obs in last 3y"
       ],
       "stats": {
-        "obs": 2711,
+        "obs": 2712,
         "start": "2013-01-23",
-        "end": "2026-12-01",
+        "end": "2026-12-02",
         "staleDays": 0,
-        "medianGapDays": 1.0,
+        "medianGapDays": 1,
         "maxGapDays": 30,
         "flatShare": 0.0033,
         "longestFlatRun": 1,
         "bigJumps": 0,
-        "recentObs": 571,
+        "recentObs": 572,
         "nonPositive": 0
       }
     },
@@ -3309,19 +3307,19 @@
       "unit": "kilogram",
       "public": false,
       "reasons": [
-        "only 267 obs in last 3y"
+        "only 268 obs in last 3y"
       ],
       "stats": {
-        "obs": 1918,
+        "obs": 1919,
         "start": "2012-12-05",
-        "end": "2026-12-01",
+        "end": "2026-12-02",
         "staleDays": 0,
-        "medianGapDays": 1,
+        "medianGapDays": 1.0,
         "maxGapDays": 55,
         "flatShare": 0.001,
         "longestFlatRun": 1,
         "bigJumps": 0,
-        "recentObs": 267,
+        "recentObs": 268,
         "nonPositive": 0
       }
     },
@@ -3333,19 +3331,19 @@
       "unit": "kilogram",
       "public": false,
       "reasons": [
-        "only 344 obs in last 3y"
+        "only 345 obs in last 3y"
       ],
       "stats": {
-        "obs": 2111,
+        "obs": 2112,
         "start": "2012-11-19",
-        "end": "2026-12-01",
+        "end": "2026-12-02",
         "staleDays": 0,
-        "medianGapDays": 1.0,
+        "medianGapDays": 1,
         "maxGapDays": 30,
         "flatShare": 0.0047,
         "longestFlatRun": 4,
         "bigJumps": 0,
-        "recentObs": 344,
+        "recentObs": 345,
         "nonPositive": 0
       }
     },
@@ -3357,19 +3355,19 @@
       "unit": "kilogram",
       "public": false,
       "reasons": [
-        "only 437 obs in last 3y"
+        "only 438 obs in last 3y"
       ],
       "stats": {
-        "obs": 2728,
+        "obs": 2729,
         "start": "2011-12-30",
-        "end": "2026-12-01",
+        "end": "2026-12-02",
         "staleDays": 0,
-        "medianGapDays": 1,
+        "medianGapDays": 1.0,
         "maxGapDays": 21,
         "flatShare": 0.0018,
         "longestFlatRun": 1,
         "bigJumps": 0,
-        "recentObs": 437,
+        "recentObs": 438,
         "nonPositive": 0
       }
     },
@@ -3382,16 +3380,16 @@
       "public": false,
       "reasons": [],
       "stats": {
-        "obs": 1844,
+        "obs": 1845,
         "start": "2018-01-31",
-        "end": "2026-12-01",
+        "end": "2026-12-02",
         "staleDays": 0,
-        "medianGapDays": 1,
+        "medianGapDays": 1.0,
         "maxGapDays": 30,
         "flatShare": 0.0011,
         "longestFlatRun": 1,
         "bigJumps": 0,
-        "recentObs": 639,
+        "recentObs": 640,
         "nonPositive": 0
       }
     },
@@ -3404,16 +3402,16 @@
       "public": false,
       "reasons": [],
       "stats": {
-        "obs": 2491,
+        "obs": 2492,
         "start": "2015-10-29",
-        "end": "2026-12-01",
+        "end": "2026-12-02",
         "staleDays": 0,
-        "medianGapDays": 1.0,
+        "medianGapDays": 1,
         "maxGapDays": 18,
         "flatShare": 0.0004,
         "longestFlatRun": 1,
         "bigJumps": 0,
-        "recentObs": 662,
+        "recentObs": 663,
         "nonPositive": 0
       }
     },
@@ -3426,16 +3424,16 @@
       "public": false,
       "reasons": [],
       "stats": {
-        "obs": 1517,
+        "obs": 1518,
         "start": "2019-11-21",
-        "end": "2026-12-01",
+        "end": "2026-12-02",
         "staleDays": 0,
-        "medianGapDays": 1.0,
+        "medianGapDays": 1,
         "maxGapDays": 18,
         "flatShare": 0.0007,
         "longestFlatRun": 1,
         "bigJumps": 0,
-        "recentObs": 661,
+        "recentObs": 662,
         "nonPositive": 0
       }
     },
@@ -3448,16 +3446,16 @@
       "public": false,
       "reasons": [],
       "stats": {
-        "obs": 3164,
+        "obs": 3165,
         "start": "2013-01-04",
-        "end": "2026-12-01",
+        "end": "2026-12-02",
         "staleDays": 0,
-        "medianGapDays": 1,
+        "medianGapDays": 1.0,
         "maxGapDays": 18,
         "flatShare": 0.0003,
         "longestFlatRun": 1,
         "bigJumps": 0,
-        "recentObs": 662,
+        "recentObs": 663,
         "nonPositive": 0
       }
     },
@@ -3470,16 +3468,16 @@
       "public": false,
       "reasons": [],
       "stats": {
-        "obs": 1992,
+        "obs": 1993,
         "start": "2017-11-22",
-        "end": "2026-12-01",
+        "end": "2026-12-02",
         "staleDays": 0,
-        "medianGapDays": 1,
+        "medianGapDays": 1.0,
         "maxGapDays": 18,
         "flatShare": 0.0005,
         "longestFlatRun": 1,
         "bigJumps": 0,
-        "recentObs": 662,
+        "recentObs": 663,
         "nonPositive": 0
       }
     },
@@ -3492,16 +3490,16 @@
       "public": false,
       "reasons": [],
       "stats": {
-        "obs": 3358,
+        "obs": 3359,
         "start": "2011-12-30",
-        "end": "2026-12-01",
+        "end": "2026-12-02",
         "staleDays": 0,
-        "medianGapDays": 1,
+        "medianGapDays": 1.0,
         "maxGapDays": 18,
         "flatShare": 0.0003,
         "longestFlatRun": 1,
         "bigJumps": 0,
-        "recentObs": 653,
+        "recentObs": 654,
         "nonPositive": 0
       }
     },
@@ -3514,16 +3512,16 @@
       "public": false,
       "reasons": [],
       "stats": {
-        "obs": 1196,
+        "obs": 1197,
         "start": "2021-02-22",
-        "end": "2026-12-01",
+        "end": "2026-12-02",
         "staleDays": 0,
-        "medianGapDays": 1,
+        "medianGapDays": 1.0,
         "maxGapDays": 18,
         "flatShare": 0.0025,
         "longestFlatRun": 1,
         "bigJumps": 0,
-        "recentObs": 642,
+        "recentObs": 643,
         "nonPositive": 0
       }
     },
@@ -3536,16 +3534,16 @@
       "public": false,
       "reasons": [],
       "stats": {
-        "obs": 1191,
+        "obs": 1192,
         "start": "2021-02-22",
-        "end": "2026-12-01",
+        "end": "2026-12-02",
         "staleDays": 0,
-        "medianGapDays": 1.0,
+        "medianGapDays": 1,
         "maxGapDays": 18,
         "flatShare": 0.0017,
         "longestFlatRun": 1,
         "bigJumps": 0,
-        "recentObs": 642,
+        "recentObs": 643,
         "nonPositive": 0
       }
     },
@@ -3558,16 +3556,16 @@
       "public": false,
       "reasons": [],
       "stats": {
-        "obs": 1201,
+        "obs": 1202,
         "start": "2021-02-22",
-        "end": "2026-12-01",
+        "end": "2026-12-02",
         "staleDays": 0,
-        "medianGapDays": 1.0,
+        "medianGapDays": 1,
         "maxGapDays": 18,
         "flatShare": 0.0017,
         "longestFlatRun": 1,
         "bigJumps": 0,
-        "recentObs": 645,
+        "recentObs": 646,
         "nonPositive": 0
       }
     },
@@ -3580,16 +3578,16 @@
       "public": false,
       "reasons": [],
       "stats": {
-        "obs": 1198,
+        "obs": 1199,
         "start": "2021-02-22",
-        "end": "2026-12-01",
+        "end": "2026-12-02",
         "staleDays": 0,
-        "medianGapDays": 1,
+        "medianGapDays": 1.0,
         "maxGapDays": 18,
         "flatShare": 0.0025,
         "longestFlatRun": 1,
         "bigJumps": 0,
-        "recentObs": 646,
+        "recentObs": 647,
         "nonPositive": 0
       }
     },
@@ -3602,16 +3600,16 @@
       "public": false,
       "reasons": [],
       "stats": {
-        "obs": 1200,
+        "obs": 1201,
         "start": "2021-02-22",
-        "end": "2026-12-01",
+        "end": "2026-12-02",
         "staleDays": 0,
-        "medianGapDays": 1,
+        "medianGapDays": 1.0,
         "maxGapDays": 18,
         "flatShare": 0.0017,
         "longestFlatRun": 1,
         "bigJumps": 0,
-        "recentObs": 646,
+        "recentObs": 647,
         "nonPositive": 0
       }
     },
@@ -3624,16 +3622,16 @@
       "public": false,
       "reasons": [],
       "stats": {
-        "obs": 1200,
+        "obs": 1201,
         "start": "2021-02-22",
-        "end": "2026-12-01",
+        "end": "2026-12-02",
         "staleDays": 0,
-        "medianGapDays": 1,
+        "medianGapDays": 1.0,
         "maxGapDays": 18,
         "flatShare": 0.0017,
         "longestFlatRun": 1,
         "bigJumps": 0,
-        "recentObs": 645,
+        "recentObs": 646,
         "nonPositive": 0
       }
     },
@@ -3646,16 +3644,16 @@
       "public": false,
       "reasons": [],
       "stats": {
-        "obs": 1199,
+        "obs": 1200,
         "start": "2021-02-22",
-        "end": "2026-12-01",
+        "end": "2026-12-02",
         "staleDays": 0,
-        "medianGapDays": 1.0,
+        "medianGapDays": 1,
         "maxGapDays": 18,
         "flatShare": 0.0025,
         "longestFlatRun": 1,
         "bigJumps": 0,
-        "recentObs": 644,
+        "recentObs": 645,
         "nonPositive": 0
       }
     },
@@ -3668,16 +3666,16 @@
       "public": false,
       "reasons": [],
       "stats": {
-        "obs": 3388,
+        "obs": 3389,
         "start": "2011-12-30",
-        "end": "2026-12-01",
+        "end": "2026-12-02",
         "staleDays": 0,
-        "medianGapDays": 1,
+        "medianGapDays": 1.0,
         "maxGapDays": 18,
-        "flatShare": 0.0006,
+        "flatShare": 0.0003,
         "longestFlatRun": 1,
         "bigJumps": 0,
-        "recentObs": 655,
+        "recentObs": 656,
         "nonPositive": 0
       }
     },
@@ -3690,16 +3688,16 @@
       "public": false,
       "reasons": [],
       "stats": {
-        "obs": 3368,
+        "obs": 3369,
         "start": "2011-12-30",
-        "end": "2026-12-01",
+        "end": "2026-12-02",
         "staleDays": 0,
-        "medianGapDays": 1,
+        "medianGapDays": 1.0,
         "maxGapDays": 30,
-        "flatShare": 0.0006,
+        "flatShare": 0.0003,
         "longestFlatRun": 1,
         "bigJumps": 0,
-        "recentObs": 668,
+        "recentObs": 669,
         "nonPositive": 0
       }
     },
@@ -3712,16 +3710,16 @@
       "public": false,
       "reasons": [],
       "stats": {
-        "obs": 3004,
+        "obs": 3005,
         "start": "2013-08-19",
-        "end": "2026-12-01",
+        "end": "2026-12-02",
         "staleDays": 0,
-        "medianGapDays": 1,
+        "medianGapDays": 1.0,
         "maxGapDays": 18,
-        "flatShare": 0.0007,
+        "flatShare": 0.0003,
         "longestFlatRun": 1,
         "bigJumps": 0,
-        "recentObs": 657,
+        "recentObs": 658,
         "nonPositive": 0
       }
     },
@@ -3734,16 +3732,16 @@
       "public": false,
       "reasons": [],
       "stats": {
-        "obs": 3356,
+        "obs": 3357,
         "start": "2011-12-30",
-        "end": "2026-12-01",
+        "end": "2026-12-02",
         "staleDays": 0,
-        "medianGapDays": 1,
+        "medianGapDays": 1.0,
         "maxGapDays": 30,
-        "flatShare": 0.0006,
+        "flatShare": 0.0003,
         "longestFlatRun": 1,
         "bigJumps": 0,
-        "recentObs": 667,
+        "recentObs": 668,
         "nonPositive": 0
       }
     },
@@ -3756,16 +3754,16 @@
       "public": false,
       "reasons": [],
       "stats": {
-        "obs": 3341,
+        "obs": 3342,
         "start": "2012-04-17",
-        "end": "2026-12-01",
+        "end": "2026-12-02",
         "staleDays": 0,
-        "medianGapDays": 1.0,
+        "medianGapDays": 1,
         "maxGapDays": 20,
         "flatShare": 0.0006,
         "longestFlatRun": 1,
         "bigJumps": 0,
-        "recentObs": 664,
+        "recentObs": 665,
         "nonPositive": 0
       }
     },
@@ -3778,16 +3776,16 @@
       "public": false,
       "reasons": [],
       "stats": {
-        "obs": 3359,
+        "obs": 3360,
         "start": "2011-12-30",
-        "end": "2026-12-01",
+        "end": "2026-12-02",
         "staleDays": 0,
-        "medianGapDays": 1.0,
+        "medianGapDays": 1,
         "maxGapDays": 30,
         "flatShare": 0.0006,
         "longestFlatRun": 1,
         "bigJumps": 0,
-        "recentObs": 666,
+        "recentObs": 667,
         "nonPositive": 0
       }
     },
@@ -3800,16 +3798,16 @@
       "public": false,
       "reasons": [],
       "stats": {
-        "obs": 3129,
+        "obs": 3130,
         "start": "2013-01-11",
-        "end": "2026-12-01",
+        "end": "2026-12-02",
         "staleDays": 0,
-        "medianGapDays": 1.0,
+        "medianGapDays": 1,
         "maxGapDays": 18,
-        "flatShare": 0.001,
+        "flatShare": 0.0006,
         "longestFlatRun": 1,
         "bigJumps": 0,
-        "recentObs": 658,
+        "recentObs": 659,
         "nonPositive": 0
       }
     },
@@ -3822,16 +3820,16 @@
       "public": false,
       "reasons": [],
       "stats": {
-        "obs": 3360,
+        "obs": 3361,
         "start": "2011-12-30",
-        "end": "2026-12-01",
+        "end": "2026-12-02",
         "staleDays": 0,
-        "medianGapDays": 1,
+        "medianGapDays": 1.0,
         "maxGapDays": 30,
-        "flatShare": 0.0006,
+        "flatShare": 0.0003,
         "longestFlatRun": 1,
         "bigJumps": 0,
-        "recentObs": 669,
+        "recentObs": 670,
         "nonPositive": 0
       }
     },
@@ -3844,16 +3842,16 @@
       "public": false,
       "reasons": [],
       "stats": {
-        "obs": 3400,
+        "obs": 3401,
         "start": "2011-12-30",
-        "end": "2026-12-01",
+        "end": "2026-12-02",
         "staleDays": 0,
-        "medianGapDays": 1,
+        "medianGapDays": 1.0,
         "maxGapDays": 18,
-        "flatShare": 0.0003,
-        "longestFlatRun": 1,
+        "flatShare": 0.0,
+        "longestFlatRun": 0,
         "bigJumps": 0,
-        "recentObs": 662,
+        "recentObs": 663,
         "nonPositive": 0
       }
     },
@@ -3866,16 +3864,16 @@
       "public": false,
       "reasons": [],
       "stats": {
-        "obs": 3073,
+        "obs": 3074,
         "start": "2013-03-25",
-        "end": "2026-12-01",
+        "end": "2026-12-02",
         "staleDays": 0,
-        "medianGapDays": 1.0,
+        "medianGapDays": 1,
         "maxGapDays": 30,
-        "flatShare": 0.0007,
+        "flatShare": 0.0003,
         "longestFlatRun": 1,
         "bigJumps": 0,
-        "recentObs": 667,
+        "recentObs": 668,
         "nonPositive": 0
       }
     },
@@ -3888,16 +3886,16 @@
       "public": false,
       "reasons": [],
       "stats": {
-        "obs": 3215,
+        "obs": 3216,
         "start": "2012-09-20",
-        "end": "2026-12-01",
+        "end": "2026-12-02",
         "staleDays": 0,
-        "medianGapDays": 1.0,
+        "medianGapDays": 1,
         "maxGapDays": 18,
-        "flatShare": 0.0006,
+        "flatShare": 0.0003,
         "longestFlatRun": 1,
         "bigJumps": 0,
-        "recentObs": 658,
+        "recentObs": 659,
         "nonPositive": 0
       }
     },
@@ -3910,16 +3908,16 @@
       "public": false,
       "reasons": [],
       "stats": {
-        "obs": 1683,
+        "obs": 1684,
         "start": "2019-01-28",
-        "end": "2026-12-01",
+        "end": "2026-12-02",
         "staleDays": 0,
-        "medianGapDays": 1.0,
+        "medianGapDays": 1,
         "maxGapDays": 30,
         "flatShare": 0.0012,
         "longestFlatRun": 1,
         "bigJumps": 0,
-        "recentObs": 669,
+        "recentObs": 670,
         "nonPositive": 0
       }
     },
@@ -3932,16 +3930,16 @@
       "public": false,
       "reasons": [],
       "stats": {
-        "obs": 1694,
+        "obs": 1695,
         "start": "2019-01-16",
-        "end": "2026-12-01",
+        "end": "2026-12-02",
         "staleDays": 0,
-        "medianGapDays": 1,
+        "medianGapDays": 1.0,
         "maxGapDays": 30,
         "flatShare": 0.0012,
         "longestFlatRun": 1,
         "bigJumps": 0,
-        "recentObs": 670,
+        "recentObs": 671,
         "nonPositive": 0
       }
     },
@@ -3954,16 +3952,16 @@
       "public": false,
       "reasons": [],
       "stats": {
-        "obs": 3157,
+        "obs": 3158,
         "start": "2012-04-16",
-        "end": "2026-12-01",
+        "end": "2026-12-02",
         "staleDays": 0,
-        "medianGapDays": 1.0,
+        "medianGapDays": 1,
         "maxGapDays": 18,
         "flatShare": 0.001,
         "longestFlatRun": 1,
         "bigJumps": 0,
-        "recentObs": 615,
+        "recentObs": 616,
         "nonPositive": 0
       }
     },
@@ -3976,16 +3974,16 @@
       "public": false,
       "reasons": [],
       "stats": {
-        "obs": 3272,
+        "obs": 3273,
         "start": "2012-07-24",
-        "end": "2026-12-01",
+        "end": "2026-12-02",
         "staleDays": 0,
-        "medianGapDays": 1,
+        "medianGapDays": 1.0,
         "maxGapDays": 18,
         "flatShare": 0.0003,
         "longestFlatRun": 1,
         "bigJumps": 0,
-        "recentObs": 659,
+        "recentObs": 660,
         "nonPositive": 0
       }
     }

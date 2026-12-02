@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T07:31:58+00:00",
+ "updatedAt": "2026-12-02T11:59:43+00:00",
  "gate": {
   "trustedMinPct": 80
  },
@@ -15,7 +15,7 @@
    "kind": "score",
    "source": "signal_scorecard.json (rank-IC engine)",
    "ticker": null,
-   "n": 80,
+   "n": 81,
    "medAbsErrPct": null,
    "meanAbsErrPct": null,
    "beatConsensusPct": null,
@@ -27,9 +27,9 @@
    "detail": [
     {
      "rankIC": 0.251,
-     "IR": 2.26,
-     "tstat": 20.26,
-     "obs": 8320
+     "IR": 2.28,
+     "tstat": 20.54,
+     "obs": 8424
     }
    ]
   },
@@ -147,7 +147,7 @@
    "kind": "score",
    "source": "signal_scorecard.json (rank-IC engine)",
    "ticker": null,
-   "n": 80,
+   "n": 81,
    "medAbsErrPct": null,
    "meanAbsErrPct": null,
    "beatConsensusPct": null,
@@ -158,10 +158,10 @@
    "note": null,
    "detail": [
     {
-     "rankIC": 0.172,
-     "IR": 2.04,
-     "tstat": 18.2,
-     "obs": 14160
+     "rankIC": 0.173,
+     "IR": 2.05,
+     "tstat": 18.45,
+     "obs": 14337
     }
    ]
   },
@@ -171,21 +171,21 @@
    "kind": "score",
    "source": "signal_scorecard.json (rank-IC engine)",
    "ticker": null,
-   "n": 80,
+   "n": 81,
    "medAbsErrPct": null,
    "meanAbsErrPct": null,
    "beatConsensusPct": null,
-   "hitRatePct": 71.0,
-   "accuracyPct": 71.0,
+   "hitRatePct": 72.0,
+   "accuracyPct": 72.0,
    "status": "probation",
    "gated": true,
    "note": null,
    "detail": [
     {
-     "rankIC": 0.077,
-     "IR": 0.47,
-     "tstat": 4.2,
-     "obs": 16556
+     "rankIC": 0.078,
+     "IR": 0.48,
+     "tstat": 4.31,
+     "obs": 16766
     }
    ]
   },
@@ -195,7 +195,7 @@
    "kind": "score",
    "source": "signal_scorecard.json (rank-IC engine)",
    "ticker": null,
-   "n": 80,
+   "n": 81,
    "medAbsErrPct": null,
    "meanAbsErrPct": null,
    "beatConsensusPct": null,
@@ -206,20 +206,20 @@
    "note": null,
    "detail": [
     {
-     "rankIC": 0.076,
-     "IR": 0.36,
-     "tstat": 3.19,
-     "obs": 15596
+     "rankIC": 0.078,
+     "IR": 0.37,
+     "tstat": 3.31,
+     "obs": 15794
     }
    ]
   },
   {
-   "id": "score.sentiment",
-   "label": "Sentiment score vs forward returns",
+   "id": "score.deep",
+   "label": "Deep score vs forward returns",
    "kind": "score",
    "source": "signal_scorecard.json (rank-IC engine)",
    "ticker": null,
-   "n": 80,
+   "n": 81,
    "medAbsErrPct": null,
    "meanAbsErrPct": null,
    "beatConsensusPct": null,
@@ -230,34 +230,34 @@
    "note": null,
    "detail": [
     {
-     "rankIC": 0.056,
-     "IR": 0.42,
-     "tstat": 3.75,
-     "obs": 3120
+     "rankIC": 0.014,
+     "IR": 0.17,
+     "tstat": 1.54,
+     "obs": 16200
     }
    ]
   },
   {
-   "id": "score.deep",
-   "label": "Deep score vs forward returns",
+   "id": "score.sentiment",
+   "label": "Sentiment score vs forward returns",
    "kind": "score",
    "source": "signal_scorecard.json (rank-IC engine)",
    "ticker": null,
-   "n": 80,
+   "n": 81,
    "medAbsErrPct": null,
    "meanAbsErrPct": null,
    "beatConsensusPct": null,
-   "hitRatePct": 61.0,
-   "accuracyPct": 61.0,
+   "hitRatePct": 62.0,
+   "accuracyPct": 62.0,
    "status": "probation",
    "gated": true,
    "note": null,
    "detail": [
     {
-     "rankIC": 0.013,
-     "IR": 0.16,
-     "tstat": 1.47,
-     "obs": 16000
+     "rankIC": 0.054,
+     "IR": 0.4,
+     "tstat": 3.62,
+     "obs": 3159
     }
    ]
   },
@@ -267,7 +267,7 @@
    "kind": "direction",
    "source": "micro_history.jsonl biasDir vs 20-snapshot-forward return",
    "ticker": null,
-   "n": 8664,
+   "n": 8778,
    "medAbsErrPct": null,
    "meanAbsErrPct": null,
    "beatConsensusPct": null,
@@ -284,7 +284,7 @@
    "kind": "score",
    "source": "signal_scorecard.json (rank-IC engine)",
    "ticker": null,
-   "n": 80,
+   "n": 81,
    "medAbsErrPct": null,
    "meanAbsErrPct": null,
    "beatConsensusPct": null,
@@ -295,10 +295,10 @@
    "note": null,
    "detail": [
     {
-     "rankIC": -0.015,
-     "IR": -0.09,
-     "tstat": -0.82,
-     "obs": 14080
+     "rankIC": -0.017,
+     "IR": -0.1,
+     "tstat": -0.92,
+     "obs": 14256
     }
    ]
   },
@@ -308,7 +308,7 @@
    "kind": "score",
    "source": "signal_scorecard.json (rank-IC engine)",
    "ticker": null,
-   "n": 80,
+   "n": 81,
    "medAbsErrPct": null,
    "meanAbsErrPct": null,
    "beatConsensusPct": null,
@@ -321,8 +321,8 @@
     {
      "rankIC": 0.001,
      "IR": 0.01,
-     "tstat": 0.11,
-     "obs": 5280
+     "tstat": 0.1,
+     "obs": 5346
     }
    ]
   },
@@ -332,7 +332,7 @@
    "kind": "score",
    "source": "signal_scorecard.json (rank-IC engine)",
    "ticker": null,
-   "n": 80,
+   "n": 81,
    "medAbsErrPct": null,
    "meanAbsErrPct": null,
    "beatConsensusPct": null,
@@ -343,10 +343,10 @@
    "note": null,
    "detail": [
     {
-     "rankIC": -0.082,
-     "IR": -0.35,
-     "tstat": -3.17,
-     "obs": 5040
+     "rankIC": -0.079,
+     "IR": -0.34,
+     "tstat": -3.07,
+     "obs": 5103
     }
    ]
   },
@@ -412,15 +412,15 @@
    "meanAbsErrPct": null,
    "beatConsensusPct": null,
    "hitRatePct": null,
-   "accuracyPct": 70.1,
+   "accuracyPct": 68.0,
    "status": "info",
    "gated": false,
    "note": null,
    "detail": [
     {
-     "agree": 138,
-     "mixed": 38,
-     "conflict": 21
+     "agree": 134,
+     "mixed": 40,
+     "conflict": 23
     }
    ]
   }
