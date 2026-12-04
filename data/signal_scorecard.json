@@ -1,90 +1,90 @@
 {
- "updatedAt": "2026-12-03T18:38:39+00:00",
+ "updatedAt": "2026-12-04T21:39:21+00:00",
  "status": "ready",
- "daysCollected": 102,
+ "daysCollected": 103,
  "minDaysNeeded": 25,
  "fwdWindow": 20,
  "signals": [
   {
    "signal": "fundamentals",
    "rankIC": 0.252,
-   "ic_tstat": 20.81,
-   "IR": 2.3,
+   "ic_tstat": 21.08,
+   "IR": 2.31,
    "hitRate": 1.0,
-   "n": 8528,
-   "windows": 82
+   "n": 8632,
+   "windows": 83
   },
   {
    "signal": "quality",
-   "rankIC": 0.171,
-   "ic_tstat": 18.42,
-   "IR": 2.03,
+   "rankIC": 0.17,
+   "ic_tstat": 18.43,
+   "IR": 2.02,
    "hitRate": 0.94,
-   "n": 14514,
-   "windows": 82
+   "n": 14691,
+   "windows": 83
   },
   {
    "signal": "momentum",
-   "rankIC": 0.079,
-   "ic_tstat": 3.38,
-   "IR": 0.37,
+   "rankIC": 0.082,
+   "ic_tstat": 3.53,
+   "IR": 0.39,
    "hitRate": 0.7,
-   "n": 15992,
-   "windows": 82
+   "n": 16190,
+   "windows": 83
   },
   {
    "signal": "composite",
-   "rankIC": 0.078,
-   "ic_tstat": 4.35,
-   "IR": 0.48,
+   "rankIC": 0.079,
+   "ic_tstat": 4.48,
+   "IR": 0.49,
    "hitRate": 0.72,
-   "n": 16976,
-   "windows": 82
+   "n": 17186,
+   "windows": 83
   },
   {
    "signal": "sentiment",
-   "rankIC": 0.052,
-   "ic_tstat": 3.49,
-   "IR": 0.38,
-   "hitRate": 0.61,
-   "n": 3198,
-   "windows": 82
+   "rankIC": 0.049,
+   "ic_tstat": 3.27,
+   "IR": 0.36,
+   "hitRate": 0.6,
+   "n": 3237,
+   "windows": 83
   },
   {
    "signal": "deep",
    "rankIC": 0.014,
-   "ic_tstat": 1.57,
-   "IR": 0.17,
-   "hitRate": 0.62,
-   "n": 16400,
-   "windows": 82
+   "ic_tstat": 1.64,
+   "IR": 0.18,
+   "hitRate": 0.63,
+   "n": 16600,
+   "windows": 83
   },
   {
    "signal": "smart",
    "rankIC": 0.002,
-   "ic_tstat": 0.17,
+   "ic_tstat": 0.14,
    "IR": 0.02,
-   "hitRate": 0.48,
-   "n": 5412,
-   "windows": 82
+   "hitRate": 0.47,
+   "n": 5478,
+   "windows": 83
   },
   {
    "signal": "commodity",
    "rankIC": -0.02,
-   "ic_tstat": -1.06,
+   "ic_tstat": -1.12,
    "IR": -0.12,
    "hitRate": 0.46,
-   "n": 14432,
-   "windows": 82
+   "n": 14608,
+   "windows": 83
   },
   {
    "signal": "analyst",
-   "rankIC": -0.075,
-   "ic_tstat": -2.92,
+   "rankIC": -0.074,
+   "ic_tstat": -2.9,
    "IR": -0.32,
-   "hitRate": 0.34,
-   "n": 5166,
-   "windows": 82
+   "hitRate": 0.35,
+   "n": 5229,
+   "windows": 83
   }
  ],
  "factorTilt": {
@@ -93,7 +93,7 @@
    {
     "factor": "momentum",
     "portZ": -0.05,
-    "longZ": -0.78,
+    "longZ": -0.77,
     "shortZ": null,
     "coverage": 1
    },
@@ -121,7 +121,7 @@
    {
     "factor": "lowVol",
     "portZ": 0.01,
-    "longZ": 0.1,
+    "longZ": 0.09,
     "shortZ": null,
     "coverage": 1
    }
