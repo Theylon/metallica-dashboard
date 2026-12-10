@@ -55,8 +55,8 @@ Counts: {"rejected": 43, "level_only": 66, "tradable": 60, "tradable_public": 21
 | 1281 | aluminum (non ferrous metals, united states, 6061 t6 (0.08 in x 48 in) | 0.467 | 13 | 1849 | 1.0 |
 | 1477 | rare earths mmi (mmi index values, global, na, index) | 0.4564 | 34 | 2006 | 1 |
 | 503 | aluminum (non ferrous metals, united states, 1100 h14 (0.08 in x 48 in | 0.4489 | 13 | 1988 | 1 |
-| 72095 | lmo hydroxide-based (battery prices, global, index, index) | 0.2645 | 92 | 2436 | 1 |
-| 72097 | nmc811 hydroxide-based (battery prices, global, index, index) | 0.2628 | 92 | 2440 | 1 |
+| 72095 | lmo hydroxide-based (battery prices, global, index, index) | 0.2644 | 92 | 2437 | 1.0 |
+| 72097 | nmc811 hydroxide-based (battery prices, global, index, index) | 0.2627 | 92 | 2441 | 1.0 |
 | 1248 | steel (steel, china, crc, metric ton) | 0.229 | 91 | 1879 | 1.0 |
 | 393 | steel (steel, china, plate, metric ton) | 0.2033 | 91 | 2116 | 1 |
 | 258 | steel (steel, china, hrc, short ton) | 0.1962 | 91 | 2193 | 1.0 |
