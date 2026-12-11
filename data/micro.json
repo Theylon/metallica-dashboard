@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T06:48:38+00:00",
+ "updatedAt": "2026-12-11T08:21:29+00:00",
  "researchAsOf": "2026-07-18T19:50:53+00:00",
  "methodology": "Composite 0-100 = momentum 18% + commodity-alignment 18% + deep-dive 14% + analyst 13% + fundamentals 12% + news sentiment 9% + SmartScore 8% + quality 8% (missing sub-scores redistribute). High = long candidate, low = short candidate. Each card also carries an independent Yahoo Finance (yfinance) cross-validation of price targets, ratings and margins. The cross-check is display-only and does not change the composite. Sources: IBKR, FMP, TipRanks, Bigdata.com (RavenPack), Carbon Arc, MetalMiner, TrueNorth, Yahoo Finance.",
  "macro": "Fed Funds Rate 3.88% (hawkish); CPI (YoY) 3.72% (above 2% target); 10Y\u20132Y Spread +0.38 (normal curve). [macro feed 2026-11-06]",
@@ -236,8 +236,8 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 25.04,
-     "targetMean": 51.90658,
+     "price": 24.57,
+     "targetMean": 52.167255,
      "recommendationKey": "none",
      "ebitdaMargins": 0.17534,
      "returnOnEquity": 0.02165,
@@ -356,8 +356,8 @@
      {
       "field": "priceTarget",
       "primary": 71.97,
-      "yahoo": 77.0,
-      "deltaPct": 7.0,
+      "yahoo": 76.72,
+      "deltaPct": 6.6,
       "status": "agree"
      },
      {
@@ -375,8 +375,8 @@
      }
     ],
     "yahoo": {
-     "price": 53.89,
-     "targetMean": 76.99545,
+     "price": 51.36,
+     "targetMean": 76.72273,
      "recommendationKey": "buy",
      "recommendationMean": 1.78261,
      "ebitdaMargins": 0.37664002,
@@ -512,7 +512,7 @@
      }
     ],
     "yahoo": {
-     "price": 741.49,
+     "price": 691.76,
      "targetMean": 1121.4943,
      "recommendationKey": "buy",
      "recommendationMean": 1.54054,
@@ -608,8 +608,8 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 28.85,
-     "targetMean": 49.985058,
+     "price": 27.26,
+     "targetMean": 50.238884,
      "recommendationKey": "buy",
      "recommendationMean": 1.72727,
      "ebitdaMargins": 0.3134,
@@ -750,7 +750,7 @@
      }
     ],
     "yahoo": {
-     "price": 266.22,
+     "price": 252.93,
      "targetMean": 305.5,
      "recommendationKey": "strong_buy",
      "recommendationMean": 1.47059,
@@ -779,16 +779,16 @@
    },
    "tipranksExtra": null,
    "recommendation": null,
-   "price": 2965.0,
-   "vs50": -6.7,
-   "vs200": -18.5,
-   "range52w": 23.7,
+   "price": 2827.0,
+   "vs50": -10.6,
+   "vs200": -22.2,
+   "range52w": 16.6,
    "marketCap": 37245665937,
    "tradable": false,
    "quoteSuspect": false,
-   "composite": 63.3,
+   "composite": 59.2,
    "subs": {
-    "momentum": 1.3,
+    "momentum": 0.0,
     "commodity": 9.0,
     "deep": 8.0,
     "analyst": null,
@@ -847,10 +847,10 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 2965.0,
-     "targetMean": 3688.7808,
+     "price": 2828.52,
+     "targetMean": 3703.4543,
      "recommendationKey": "hold",
-     "recommendationMean": 2.63636,
+     "recommendationMean": 2.54545,
      "ebitdaMargins": 0.58338,
      "returnOnEquity": 0.17846,
      "numberOfAnalysts": 21
@@ -968,7 +968,7 @@
      }
     ],
     "yahoo": {
-     "price": 63.48,
+     "price": 59.06,
      "targetMean": 76.75714,
      "recommendationKey": "buy",
      "recommendationMean": 2.0,
@@ -1058,7 +1058,7 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 19.02,
+     "price": 18.02,
      "targetMean": 22.17667,
      "recommendationKey": "buy",
      "recommendationMean": 2.0,
@@ -1193,7 +1193,7 @@
      }
     ],
     "yahoo": {
-     "price": 233.17,
+     "price": 222.01,
      "targetMean": 295.8095,
      "recommendationKey": "strong_buy",
      "recommendationMean": 1.36364,
@@ -1331,7 +1331,7 @@
      }
     ],
     "yahoo": {
-     "price": 77.3,
+     "price": 73.84,
      "targetMean": 76.75,
      "recommendationKey": "hold",
      "recommendationMean": 2.75,
@@ -1429,7 +1429,7 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 3042.0,
+     "price": 2912.5,
      "targetMean": 4985.8237,
      "recommendationKey": "buy",
      "recommendationMean": 1.58824,
@@ -1567,7 +1567,7 @@
      }
     ],
     "yahoo": {
-     "price": 19.72,
+     "price": 18.4,
      "targetMean": 32.25,
      "recommendationKey": "strong_buy",
      "recommendationMean": 1.45833,
@@ -1695,7 +1695,7 @@
      }
     ],
     "yahoo": {
-     "price": 10.8,
+     "price": 9.87,
      "targetMean": 13.46,
      "recommendationKey": "none",
      "ebitdaMargins": 0.28059,
@@ -1834,7 +1834,7 @@
      }
     ],
     "yahoo": {
-     "price": 22.39,
+     "price": 20.94,
      "targetMean": 40.4,
      "recommendationKey": "buy",
      "recommendationMean": 2.29412,
@@ -1938,8 +1938,8 @@
      {
       "field": "priceTarget",
       "primary": 5.63,
-      "yahoo": 5.63,
-      "deltaPct": 0.0,
+      "yahoo": 5.53,
+      "deltaPct": -1.7,
       "status": "agree"
      },
      {
@@ -1957,8 +1957,8 @@
      }
     ],
     "yahoo": {
-     "price": 4.47,
-     "targetMean": 5.6321993,
+     "price": 4.28,
+     "targetMean": 5.532989,
      "recommendationKey": "buy",
      "recommendationMean": 2.0,
      "ebitdaMargins": 0.15814,
@@ -2050,9 +2050,10 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 202.94,
-     "targetMean": 243.46228,
-     "recommendationKey": "none",
+     "price": 200.81,
+     "targetMean": 246.06935,
+     "recommendationKey": "buy",
+     "recommendationMean": 2.28571,
      "ebitdaMargins": 0.58507,
      "returnOnEquity": 0.28438,
      "numberOfAnalysts": 15
@@ -2185,7 +2186,7 @@
      }
     ],
     "yahoo": {
-     "price": 336.56,
+     "price": 319.93,
      "targetMean": 456.84616,
      "recommendationKey": "buy",
      "recommendationMean": 1.67857,
@@ -2213,16 +2214,16 @@
    },
    "tipranksExtra": null,
    "recommendation": null,
-   "price": 10.505,
-   "vs50": -13.9,
-   "vs200": -9.0,
-   "range52w": 39.2,
+   "price": 10.15,
+   "vs50": -16.3,
+   "vs200": -12.1,
+   "range52w": 35.0,
    "marketCap": 7177790974,
    "tradable": false,
    "quoteSuspect": false,
-   "composite": 51.2,
+   "composite": 49.3,
    "subs": {
-    "momentum": 1.5,
+    "momentum": 0.9,
     "commodity": 6.3,
     "deep": 7.0,
     "analyst": null,
@@ -2275,8 +2276,8 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 10.505,
-     "targetMean": 15.2257,
+     "price": 10.175,
+     "targetMean": 15.1882,
      "recommendationKey": "buy",
      "recommendationMean": 1.625,
      "ebitdaMargins": 0.00458,
@@ -2407,7 +2408,7 @@
      }
     ],
     "yahoo": {
-     "price": 210.19,
+     "price": 199.59,
      "targetMean": 251.7,
      "recommendationKey": "strong_buy",
      "recommendationMean": 1.1,
@@ -2618,7 +2619,7 @@
      }
     ],
     "yahoo": {
-     "price": 53.15,
+     "price": 50.87,
      "targetMean": 63.67857,
      "recommendationKey": "buy",
      "recommendationMean": 2.0,
@@ -2756,7 +2757,7 @@
      }
     ],
     "yahoo": {
-     "price": 225.17,
+     "price": 212.94,
      "targetMean": 270.46072,
      "recommendationKey": "buy",
      "recommendationMean": 2.0,
@@ -2851,7 +2852,7 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 14.57,
+     "price": 14.37,
      "targetMean": 16.61923,
      "recommendationKey": "buy",
      "recommendationMean": 1.84615,
@@ -2940,7 +2941,7 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 3170.0,
+     "price": 3140.0,
      "targetMean": 4860.0,
      "recommendationKey": "none",
      "ebitdaMargins": 0.34779,
@@ -2964,10 +2965,10 @@
    "analyst": null,
    "tipranksExtra": null,
    "recommendation": null,
-   "price": 160.46,
-   "vs50": -7.4,
-   "vs200": -15.2,
-   "range52w": 2.0,
+   "price": 160.78,
+   "vs50": -7.2,
+   "vs200": -15.1,
+   "range52w": 2.6,
    "marketCap": 2386845200000,
    "tradable": false,
    "quoteSuspect": false,
@@ -3026,7 +3027,7 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 162.03,
+     "price": 160.78,
      "targetMean": 204.5143,
      "recommendationKey": "buy",
      "recommendationMean": 2.22857,
@@ -3252,7 +3253,7 @@
      }
     ],
     "yahoo": {
-     "price": 208.34,
+     "price": 190.15,
      "targetMean": 264.50168,
      "recommendationKey": "none",
      "ebitdaMargins": 0.10023,
@@ -3377,6 +3378,12 @@
       "status": "agree"
      },
      {
+      "field": "recommendation",
+      "primary": "bull",
+      "yahoo": "bull",
+      "status": "agree"
+     },
+     {
       "field": "ebitdaMargin",
       "primary": 0.0419,
       "yahoo": 0.0415,
@@ -3385,9 +3392,10 @@
      }
     ],
     "yahoo": {
-     "price": 12.7,
+     "price": 12.13,
      "targetMean": 17.725,
-     "recommendationKey": "none",
+     "recommendationKey": "buy",
+     "recommendationMean": 2.2,
      "ebitdaMargins": 0.04153,
      "returnOnEquity": 0.1604,
      "numberOfAnalysts": 4
@@ -3465,7 +3473,7 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 74.88,
+     "price": 73.33,
      "targetMean": 74.05693,
      "recommendationKey": "hold",
      "recommendationMean": 3.14286,
@@ -3570,8 +3578,8 @@
      {
       "field": "priceTarget",
       "primary": 60.93,
-      "yahoo": 54.93,
-      "deltaPct": -9.9,
+      "yahoo": 54.65,
+      "deltaPct": -10.3,
       "status": "agree"
      },
      {
@@ -3589,8 +3597,8 @@
      }
     ],
     "yahoo": {
-     "price": 56.9,
-     "targetMean": 54.92733,
+     "price": 53.51,
+     "targetMean": 54.64867,
      "recommendationKey": "hold",
      "recommendationMean": 2.58824,
      "ebitdaMargins": 0.50314,
@@ -3725,8 +3733,8 @@
      }
     ],
     "yahoo": {
-     "price": 81.4,
-     "targetMean": 105.29375,
+     "price": 78.31,
+     "targetMean": 102.29375,
      "recommendationKey": "buy",
      "recommendationMean": 2.2,
      "ebitdaMargins": 0.37077,
@@ -3815,7 +3823,7 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 1.19,
+     "price": 1.16,
      "recommendationKey": "none",
      "ebitdaMargins": 0.62334,
      "returnOnEquity": 0.65071
@@ -3948,7 +3956,7 @@
      }
     ],
     "yahoo": {
-     "price": 271.67,
+     "price": 257.22,
      "targetMean": 281.47333,
      "recommendationKey": "buy",
      "recommendationMean": 1.66667,
@@ -3974,16 +3982,16 @@
    "analyst": null,
    "tipranksExtra": null,
    "recommendation": null,
-   "price": 86.65,
-   "vs50": -11.9,
-   "vs200": -9.7,
-   "range52w": 31.3,
+   "price": 84.2,
+   "vs50": -13.9,
+   "vs200": -12.3,
+   "range52w": 26.6,
    "marketCap": 24140167677,
    "tradable": true,
    "quoteSuspect": false,
-   "composite": 41.9,
+   "composite": 39.4,
    "subs": {
-    "momentum": 1.5,
+    "momentum": 0.7,
     "commodity": 5.0,
     "deep": 5.0,
     "analyst": null,
@@ -4036,7 +4044,7 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 86.65,
+     "price": 84.2,
      "targetMean": 99.25,
      "recommendationKey": "none",
      "ebitdaMargins": 0.12457,
@@ -4045,7 +4053,7 @@
     }
    },
    "discovered": false,
-   "groupRank": "3/5"
+   "groupRank": "2/5"
   },
   {
    "ticker": "NEM",
@@ -4139,8 +4147,8 @@
      {
       "field": "priceTarget",
       "primary": 140.79,
-      "yahoo": 132.52,
-      "deltaPct": -5.9,
+      "yahoo": 131.99,
+      "deltaPct": -6.3,
       "status": "agree"
      },
      {
@@ -4158,13 +4166,13 @@
      }
     ],
     "yahoo": {
-     "price": 114.58,
-     "targetMean": 132.52,
+     "price": 107.53,
+     "targetMean": 131.9857,
      "recommendationKey": "buy",
-     "recommendationMean": 1.625,
+     "recommendationMean": 1.66667,
      "ebitdaMargins": 0.66199,
      "returnOnEquity": 0.27259,
-     "numberOfAnalysts": 15
+     "numberOfAnalysts": 14
     }
    },
    "discovered": false,
@@ -4184,10 +4192,10 @@
    "analyst": null,
    "tipranksExtra": null,
    "recommendation": null,
-   "price": 21.2,
-   "vs50": -10.6,
-   "vs200": -36.6,
-   "range52w": 8.7,
+   "price": 21.13,
+   "vs50": -10.9,
+   "vs200": -36.8,
+   "range52w": 8.5,
    "marketCap": 59975994650,
    "tradable": false,
    "quoteSuspect": false,
@@ -4246,7 +4254,7 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 21.65,
+     "price": 21.13,
      "targetMean": 39.98,
      "recommendationKey": "none",
      "ebitdaMargins": 0.105500005,
@@ -4359,15 +4367,15 @@
    "crossVal": {
     "agreement": "conflict",
     "flags": [
-     "Price target: Yahoo $64 vs primary $78 (-17%)",
+     "Price target: Yahoo $64 vs primary $78 (-18%)",
      "EBITDA margin: Yahoo 12% vs primary 1% (+11pp)"
     ],
     "checks": [
      {
       "field": "priceTarget",
       "primary": 77.65,
-      "yahoo": 64.5,
-      "deltaPct": -16.9,
+      "yahoo": 64.0,
+      "deltaPct": -17.6,
       "status": "flag"
      },
      {
@@ -4385,8 +4393,8 @@
      }
     ],
     "yahoo": {
-     "price": 38.73,
-     "targetMean": 64.5,
+     "price": 36.29,
+     "targetMean": 64.0,
      "recommendationKey": "strong_buy",
      "recommendationMean": 1.27778,
      "ebitdaMargins": 0.12021,
@@ -4493,14 +4501,14 @@
    "crossVal": {
     "agreement": "mixed",
     "flags": [
-     "Price target: Yahoo $176 vs primary $152 (+16%)"
+     "Price target: Yahoo $175 vs primary $152 (+15%)"
     ],
     "checks": [
      {
       "field": "priceTarget",
       "primary": 151.58,
-      "yahoo": 175.77,
-      "deltaPct": 16.0,
+      "yahoo": 175.0,
+      "deltaPct": 15.5,
       "status": "flag"
      },
      {
@@ -4518,8 +4526,8 @@
      }
     ],
     "yahoo": {
-     "price": 151.96,
-     "targetMean": 175.77461,
+     "price": 144.25,
+     "targetMean": 175.00024,
      "recommendationKey": "underperform",
      "recommendationMean": 3.66667,
      "ebitdaMargins": 0.64155,
@@ -4612,7 +4620,7 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 1.46,
+     "price": 1.38,
      "targetMean": 2.72667,
      "recommendationKey": "strong_buy",
      "recommendationMean": 1.0,
@@ -4704,7 +4712,7 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 683.1,
+     "price": 670.0,
      "targetMean": 768.8889,
      "recommendationKey": "buy",
      "recommendationMean": 2.22222,
@@ -4729,16 +4737,16 @@
    "analyst": null,
    "tipranksExtra": null,
    "recommendation": null,
-   "price": 471.8,
-   "vs50": -5.8,
-   "vs200": -10.8,
-   "range52w": 9.7,
+   "price": 448.7,
+   "vs50": -10.2,
+   "vs200": -15.0,
+   "range52w": 0.8,
    "marketCap": 147656836080,
    "tradable": true,
    "quoteSuspect": false,
-   "composite": 53.7,
+   "composite": 49.3,
    "subs": {
-    "momentum": 1.5,
+    "momentum": 0.1,
     "commodity": 6.8,
     "deep": 7.0,
     "analyst": null,
@@ -4796,7 +4804,7 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 471.8,
+     "price": 450.0,
      "targetMean": 565.6667,
      "recommendationKey": "buy",
      "recommendationMean": 2.5,
@@ -4806,7 +4814,7 @@
     }
    },
    "discovered": false,
-   "groupRank": "2/3"
+   "groupRank": "3/3"
   },
   {
    "ticker": "SIM",
@@ -5036,7 +5044,7 @@
      }
     ],
     "yahoo": {
-     "price": 408.39,
+     "price": 394.43,
      "targetMean": 443.55557,
      "recommendationKey": "hold",
      "recommendationMean": 2.55556,
@@ -5140,17 +5148,9 @@
     "earnings_per_share": -0.0286
    },
    "crossVal": {
-    "agreement": "conflict",
-    "flags": [
-     "Rating: Yahoo bull vs primary neutral"
-    ],
+    "agreement": "agree",
+    "flags": [],
     "checks": [
-     {
-      "field": "recommendation",
-      "primary": "neutral",
-      "yahoo": "bull",
-      "status": "flag"
-     },
      {
       "field": "ebitdaMargin",
       "primary": 0.0521,
@@ -5160,10 +5160,9 @@
      }
     ],
     "yahoo": {
-     "price": 16.99,
+     "price": 16.12,
      "targetMean": 25.42,
-     "recommendationKey": "buy",
-     "recommendationMean": 2.0,
+     "recommendationKey": "none",
      "ebitdaMargins": 0.06724,
      "returnOnEquity": 0.0337,
      "numberOfAnalysts": 3
@@ -5284,8 +5283,8 @@
      {
       "field": "priceTarget",
       "primary": 18.13,
-      "yahoo": 14.04,
-      "deltaPct": -22.6,
+      "yahoo": 13.94,
+      "deltaPct": -23.1,
       "status": "flag"
      },
      {
@@ -5303,8 +5302,8 @@
      }
     ],
     "yahoo": {
-     "price": 10.26,
-     "targetMean": 14.04167,
+     "price": 9.94,
+     "targetMean": 13.9375,
      "recommendationKey": "buy",
      "recommendationMean": 2.24,
      "ebitdaMargins": 0.32456002,
@@ -5329,16 +5328,16 @@
    "analyst": null,
    "tipranksExtra": null,
    "recommendation": null,
-   "price": 53.9,
-   "vs50": 5.4,
-   "vs200": -12.3,
-   "range52w": 23.2,
+   "price": 52.15,
+   "vs50": 1.9,
+   "vs200": -15.0,
+   "range52w": 17.0,
    "marketCap": 4663402736,
    "tradable": false,
    "quoteSuspect": false,
-   "composite": 52.2,
+   "composite": 48.8,
    "subs": {
-    "momentum": 3.8,
+    "momentum": 2.7,
     "commodity": 5.9,
     "deep": 5.0,
     "analyst": null,
@@ -5395,7 +5394,7 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 53.9,
+     "price": 52.2,
      "targetMean": 71.14286,
      "recommendationKey": "strong_buy",
      "recommendationMean": 1.42857,
@@ -5513,15 +5512,15 @@
    "crossVal": {
     "agreement": "conflict",
     "flags": [
-     "Price target: Yahoo $140 vs primary $216 (-35%)",
+     "Price target: Yahoo $135 vs primary $216 (-38%)",
      "EBITDA margin: Yahoo 28% vs primary 11% (+17pp)"
     ],
     "checks": [
      {
       "field": "priceTarget",
       "primary": 216.17,
-      "yahoo": 139.79,
-      "deltaPct": -35.3,
+      "yahoo": 134.93,
+      "deltaPct": -37.6,
       "status": "flag"
      },
      {
@@ -5539,8 +5538,8 @@
      }
     ],
     "yahoo": {
-     "price": 81.84,
-     "targetMean": 139.78952,
+     "price": 78.16,
+     "targetMean": 134.93237,
      "recommendationKey": "buy",
      "recommendationMean": 1.81818,
      "ebitdaMargins": 0.27566,
@@ -5672,7 +5671,7 @@
      }
     ],
     "yahoo": {
-     "price": 20.89,
+     "price": 19.76,
      "targetMean": 18.25,
      "recommendationKey": "buy",
      "recommendationMean": 2.36364,
@@ -5701,16 +5700,16 @@
    },
    "tipranksExtra": null,
    "recommendation": null,
-   "price": 128.7,
-   "vs50": -0.7,
-   "vs200": -14.3,
-   "range52w": 21.6,
+   "price": 121.14,
+   "vs50": -6.3,
+   "vs200": -19.2,
+   "range52w": 11.5,
    "marketCap": 130114974764,
    "tradable": false,
    "quoteSuspect": false,
-   "composite": 53.9,
+   "composite": 48.3,
    "subs": {
-    "momentum": 2.6,
+    "momentum": 0.8,
     "commodity": 5.9,
     "deep": 7.0,
     "analyst": null,
@@ -5763,13 +5762,13 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 128.7,
-     "targetMean": 190.1811,
+     "price": 121.32,
+     "targetMean": 189.8175,
      "recommendationKey": "buy",
-     "recommendationMean": 1.64286,
+     "recommendationMean": 1.57143,
      "ebitdaMargins": 0.14653,
      "returnOnEquity": 0.36879003,
-     "numberOfAnalysts": 27
+     "numberOfAnalysts": 28
     }
    },
    "discovered": false
@@ -5790,16 +5789,16 @@
    },
    "tipranksExtra": null,
    "recommendation": null,
-   "price": 84.6,
-   "vs50": 3.8,
-   "vs200": 10.8,
-   "range52w": 94.8,
+   "price": 81.3,
+   "vs50": -0.2,
+   "vs200": 6.4,
+   "range52w": 83.2,
    "marketCap": 7114712444,
    "tradable": false,
    "quoteSuspect": false,
-   "composite": 69.8,
+   "composite": 65.2,
    "subs": {
-    "momentum": 8.3,
+    "momentum": 6.8,
     "commodity": 5.9,
     "deep": 6.5,
     "analyst": null,
@@ -5857,7 +5856,7 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 84.6,
+     "price": 81.4,
      "targetMean": 95.22222,
      "recommendationKey": "strong_buy",
      "recommendationMean": 1.44444,
@@ -5951,7 +5950,7 @@
      }
     ],
     "yahoo": {
-     "price": 26.63,
+     "price": 25.16,
      "targetMean": 37.0,
      "recommendationKey": "strong_buy",
      "recommendationMean": 1.28571,
@@ -6078,7 +6077,7 @@
      }
     ],
     "yahoo": {
-     "price": 13.66,
+     "price": 12.59,
      "targetMean": 21.31818,
      "recommendationKey": "buy",
      "recommendationMean": 1.72727,
@@ -6106,16 +6105,16 @@
    },
    "tipranksExtra": null,
    "recommendation": null,
-   "price": 14.51,
-   "vs50": -8.6,
-   "vs200": -6.4,
-   "range52w": 45.1,
+   "price": 13.9,
+   "vs50": -12.1,
+   "vs200": -10.4,
+   "range52w": 35.4,
    "marketCap": 3989253936,
    "tradable": true,
    "quoteSuspect": false,
-   "composite": 42.6,
+   "composite": 38.5,
    "subs": {
-    "momentum": 2.8,
+    "momentum": 1.5,
     "commodity": 5.0,
     "deep": 4.0,
     "analyst": null,
@@ -6168,8 +6167,8 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 14.51,
-     "targetMean": 19.98462,
+     "price": 13.92,
+     "targetMean": 19.95385,
      "recommendationKey": "buy",
      "recommendationMean": 1.76923,
      "ebitdaMargins": 0.083009996,
@@ -6178,7 +6177,7 @@
     }
    },
    "discovered": false,
-   "groupRank": "2/5"
+   "groupRank": "4/5"
   },
   {
    "ticker": "601168.SS",
@@ -6194,8 +6193,8 @@
    "analyst": null,
    "tipranksExtra": null,
    "recommendation": null,
-   "price": 25.67,
-   "vs50": -11.2,
+   "price": 25.68,
+   "vs50": -11.1,
    "vs200": -18.7,
    "range52w": 8.0,
    "marketCap": 72538520000,
@@ -6256,7 +6255,7 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 26.25,
+     "price": 25.68,
      "targetMean": 39.41,
      "recommendationKey": "none",
      "ebitdaMargins": 0.21248,
@@ -6282,16 +6281,16 @@
    },
    "tipranksExtra": null,
    "recommendation": null,
-   "price": 3565.0,
-   "vs50": -4.2,
-   "vs200": -4.4,
-   "range52w": 50.2,
+   "price": 3397.0,
+   "vs50": -8.5,
+   "vs200": -8.9,
+   "range52w": 39.0,
    "marketCap": 38798578561,
    "tradable": false,
    "quoteSuspect": false,
-   "composite": 54.1,
+   "composite": 49.4,
    "subs": {
-    "momentum": 3.9,
+    "momentum": 2.4,
     "commodity": 5.0,
     "deep": 6.0,
     "analyst": null,
@@ -6349,8 +6348,8 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 3565.0,
-     "targetMean": 4250.988,
+     "price": 3400.0,
+     "targetMean": 4279.546,
      "recommendationKey": "buy",
      "recommendationMean": 2.29412,
      "ebitdaMargins": 0.34886003,
@@ -6374,7 +6373,7 @@
    "analyst": null,
    "tipranksExtra": null,
    "recommendation": null,
-   "price": 33.81,
+   "price": 33.79,
    "vs50": -2.6,
    "vs200": -22.5,
    "range52w": 9.3,
@@ -6441,7 +6440,7 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 34.4,
+     "price": 33.79,
      "targetMean": 54.62667,
      "recommendationKey": "none",
      "ebitdaMargins": 0.13863,
@@ -6547,8 +6546,8 @@
      {
       "field": "priceTarget",
       "primary": 36.6,
-      "yahoo": 32.7,
-      "deltaPct": -10.7,
+      "yahoo": 32.54,
+      "deltaPct": -11.1,
       "status": "agree"
      },
      {
@@ -6560,8 +6559,8 @@
      }
     ],
     "yahoo": {
-     "price": 20.87,
-     "targetMean": 32.700153,
+     "price": 20.28,
+     "targetMean": 32.53727,
      "recommendationKey": "none",
      "ebitdaMargins": 0.11981,
      "returnOnEquity": 0.52269,
@@ -6672,10 +6671,10 @@
    "analyst": null,
    "tipranksExtra": null,
    "recommendation": null,
-   "price": 249.0,
-   "vs50": -13.7,
-   "vs200": -21.2,
-   "range52w": 14.0,
+   "price": 231.75,
+   "vs50": -19.1,
+   "vs200": -26.6,
+   "range52w": 3.5,
    "marketCap": 61790000000,
    "tradable": false,
    "quoteSuspect": false,
@@ -6739,7 +6738,7 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 249.0,
+     "price": 232.0,
      "targetMean": 299.5495,
      "recommendationKey": "underperform",
      "recommendationMean": 3.66667,
@@ -6866,7 +6865,7 @@
      }
     ],
     "yahoo": {
-     "price": 13.28,
+     "price": 12.33,
      "targetMean": 21.375,
      "recommendationKey": "buy",
      "recommendationMean": 2.3,
@@ -7000,7 +6999,7 @@
      }
     ],
     "yahoo": {
-     "price": 7.89,
+     "price": 7.3,
      "targetMean": 14.25,
      "recommendationKey": "none",
      "ebitdaMargins": 0.61481,
@@ -7136,7 +7135,7 @@
      }
     ],
     "yahoo": {
-     "price": 3.91,
+     "price": 3.79,
      "targetMean": 12.0,
      "recommendationKey": "strong_buy",
      "recommendationMean": 1.33333,
@@ -7165,10 +7164,10 @@
    },
    "tipranksExtra": null,
    "recommendation": null,
-   "price": 24.84,
-   "vs50": -10.7,
-   "vs200": -24.1,
-   "range52w": 10.1,
+   "price": 24.92,
+   "vs50": -10.4,
+   "vs200": -23.8,
+   "range52w": 10.4,
    "marketCap": 797710015740,
    "tradable": false,
    "quoteSuspect": false,
@@ -7232,8 +7231,8 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 25.58,
-     "targetMean": 47.011803,
+     "price": 24.92,
+     "targetMean": 46.408207,
      "recommendationKey": "strong_buy",
      "recommendationMean": 1.21429,
      "ebitdaMargins": 0.35983002,
@@ -7360,7 +7359,7 @@
      }
     ],
     "yahoo": {
-     "price": 59.91,
+     "price": 55.77,
      "targetMean": 76.54545,
      "recommendationKey": "buy",
      "recommendationMean": 1.91667,
@@ -7588,7 +7587,7 @@
      }
     ],
     "yahoo": {
-     "price": 11.96,
+     "price": 11.09,
      "targetMean": 16.0,
      "recommendationKey": "none",
      "ebitdaMargins": 0.083529994,
@@ -7716,7 +7715,7 @@
      }
     ],
     "yahoo": {
-     "price": 7.07,
+     "price": 6.51,
      "targetMean": 23.98571,
      "recommendationKey": "buy",
      "recommendationMean": 1.55556,
@@ -7839,7 +7838,7 @@
      }
     ],
     "yahoo": {
-     "price": 143.62,
+     "price": 132.85,
      "targetMean": 169.817,
      "recommendationKey": "strong_buy",
      "recommendationMean": 1.3125,
@@ -7970,7 +7969,7 @@
      }
     ],
     "yahoo": {
-     "price": 185.25,
+     "price": 172.47,
      "targetMean": 207.51143,
      "recommendationKey": "buy",
      "recommendationMean": 1.72727,
@@ -8097,7 +8096,7 @@
      }
     ],
     "yahoo": {
-     "price": 5.67,
+     "price": 5.24,
      "targetMean": 18.875,
      "recommendationKey": "strong_buy",
      "recommendationMean": 1.14286,
@@ -8241,7 +8240,7 @@
      }
     ],
     "yahoo": {
-     "price": 349.02,
+     "price": 347.87,
      "targetMean": 409.7393,
      "recommendationKey": "buy",
      "recommendationMean": 2.32609,
@@ -8374,7 +8373,7 @@
      }
     ],
     "yahoo": {
-     "price": 20.24,
+     "price": 18.98,
      "targetMean": 29.25,
      "recommendationKey": "buy",
      "recommendationMean": 1.89474,
@@ -8536,8 +8535,8 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 6.77,
-     "targetMean": 12.198848,
+     "price": 6.54,
+     "targetMean": 12.178744,
      "recommendationKey": "buy",
      "recommendationMean": 2.06667,
      "ebitdaMargins": 0.14715,
@@ -8563,16 +8562,16 @@
    },
    "tipranksExtra": null,
    "recommendation": null,
-   "price": 1.41,
-   "vs50": -2.2,
-   "vs200": -10.0,
-   "range52w": 9.2,
+   "price": 1.42,
+   "vs50": -1.5,
+   "vs200": -9.4,
+   "range52w": 11.5,
    "marketCap": 775335208,
    "tradable": true,
    "quoteSuspect": false,
-   "composite": 51.7,
+   "composite": 52.3,
    "subs": {
-    "momentum": 2.2,
+    "momentum": 2.4,
     "commodity": 5.7,
     "deep": 8.0,
     "analyst": null,
@@ -8620,14 +8619,14 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 1.41,
+     "price": 1.42,
      "recommendationKey": "none",
      "ebitdaMargins": 0.15053001,
      "returnOnEquity": -0.129
     }
    },
    "discovered": false,
-   "groupRank": "3/3"
+   "groupRank": "2/3"
   },
   {
    "ticker": "601958.SS",
@@ -8643,16 +8642,16 @@
    "analyst": null,
    "tipranksExtra": null,
    "recommendation": null,
-   "price": 16.07,
-   "vs50": -4.6,
-   "vs200": -21.8,
-   "range52w": 14.1,
+   "price": 15.93,
+   "vs50": -5.4,
+   "vs200": -22.5,
+   "range52w": 13.2,
    "marketCap": 72275938560,
    "tradable": false,
    "quoteSuspect": false,
-   "composite": 40.5,
+   "composite": 39.9,
    "subs": {
-    "momentum": 1.0,
+    "momentum": 0.8,
     "commodity": 5.0,
     "deep": 4.5,
     "analyst": null,
@@ -8705,7 +8704,7 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 16.52,
+     "price": 15.93,
      "targetMean": 17.77,
      "recommendationKey": "none",
      "ebitdaMargins": 0.35749,
@@ -8822,17 +8821,22 @@
    "crossVal": {
     "agreement": "conflict",
     "flags": [
-     "Price target: Yahoo $8 vs primary $22 (-62%)",
-     "EBITDA margin: Yahoo 29% vs primary -1% (+30pp)",
-     "Price: Yahoo $4.21 vs snapshot $3.78 (+12%)"
+     "Price target: Yahoo $8 vs primary $22 (-63%)",
+     "EBITDA margin: Yahoo 29% vs primary -1% (+30pp)"
     ],
     "checks": [
      {
       "field": "priceTarget",
       "primary": 21.64,
-      "yahoo": 8.23,
-      "deltaPct": -62.0,
+      "yahoo": 8.07,
+      "deltaPct": -62.7,
       "status": "flag"
+     },
+     {
+      "field": "recommendation",
+      "primary": "bull",
+      "yahoo": "bull",
+      "status": "agree"
      },
      {
       "field": "ebitdaMargin",
@@ -8840,19 +8844,13 @@
       "yahoo": 0.2918,
       "deltaPp": 30.4,
       "status": "flag"
-     },
-     {
-      "field": "price",
-      "primary": 3.78,
-      "yahoo": 4.21,
-      "deltaPct": 11.5,
-      "status": "flag"
      }
     ],
     "yahoo": {
-     "price": 4.215,
-     "targetMean": 8.23333,
-     "recommendationKey": "none",
+     "price": 3.78,
+     "targetMean": 8.06667,
+     "recommendationKey": "buy",
+     "recommendationMean": 2.25,
      "ebitdaMargins": 0.29179,
      "returnOnEquity": -0.31643,
      "numberOfAnalysts": 3
@@ -8875,16 +8873,16 @@
    "analyst": null,
    "tipranksExtra": null,
    "recommendation": null,
-   "price": 531.0,
-   "vs50": -1.6,
-   "vs200": -5.9,
-   "range52w": 22.1,
+   "price": 532.6,
+   "vs50": -1.3,
+   "vs200": -5.7,
+   "range52w": 22.8,
    "marketCap": 2268785037050,
    "tradable": false,
    "quoteSuspect": false,
-   "composite": 55.4,
+   "composite": 55.7,
    "subs": {
-    "momentum": 3.1,
+    "momentum": 3.2,
     "commodity": 7.0,
     "deep": 5.0,
     "analyst": null,
@@ -8937,7 +8935,7 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 545.5,
+     "price": 532.55,
      "targetMean": 638.7143,
      "recommendationKey": "none",
      "ebitdaMargins": 0.60804003,
@@ -9069,7 +9067,7 @@
      }
     ],
     "yahoo": {
-     "price": 48.63,
+     "price": 47.58,
      "targetMean": 75.21444,
      "recommendationKey": "buy",
      "recommendationMean": 2.0,
@@ -9258,15 +9256,15 @@
    "crossVal": {
     "agreement": "conflict",
     "flags": [
-     "Price target: Yahoo $54 vs primary $68 (-22%)",
+     "Price target: Yahoo $53 vs primary $68 (-22%)",
      "EBITDA margin: Yahoo 20% vs primary 14% (+6pp)"
     ],
     "checks": [
      {
       "field": "priceTarget",
       "primary": 68.5,
-      "yahoo": 53.67,
-      "deltaPct": -21.7,
+      "yahoo": 53.28,
+      "deltaPct": -22.2,
       "status": "flag"
      },
      {
@@ -9284,8 +9282,8 @@
      }
     ],
     "yahoo": {
-     "price": 36.49,
-     "targetMean": 53.66923,
+     "price": 34.96,
+     "targetMean": 53.28462,
      "recommendationKey": "buy",
      "recommendationMean": 1.92857,
      "ebitdaMargins": 0.19976,
@@ -9416,7 +9414,7 @@
      }
     ],
     "yahoo": {
-     "price": 36.75,
+     "price": 34.62,
      "targetMean": 54.45714,
      "recommendationKey": "buy",
      "recommendationMean": 2.25,
@@ -9753,10 +9751,10 @@
    },
    "tipranksExtra": null,
    "recommendation": null,
-   "price": 3.368,
-   "vs50": -19.0,
-   "vs200": -33.2,
-   "range52w": 6.8,
+   "price": 3.19,
+   "vs50": -22.5,
+   "vs200": -36.6,
+   "range52w": 0.7,
    "marketCap": 2429952126,
    "tradable": true,
    "quoteSuspect": false,
@@ -9815,7 +9813,7 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 3.368,
+     "price": 3.196,
      "targetMean": 4.7,
      "recommendationKey": "buy",
      "recommendationMean": 2.33333,
@@ -9825,7 +9823,7 @@
     }
    },
    "discovered": false,
-   "groupRank": "4/5"
+   "groupRank": "3/5"
   },
   {
    "ticker": "S32.AX",
@@ -9913,8 +9911,8 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 4.63,
-     "targetMean": 5.230733,
+     "price": 4.4,
+     "targetMean": 5.2924495,
      "recommendationKey": "buy",
      "recommendationMean": 2.30769,
      "ebitdaMargins": 0.20741,
@@ -10023,14 +10021,14 @@
    "crossVal": {
     "agreement": "mixed",
     "flags": [
-     "Price target: Yahoo $48 vs primary $61 (-20%)"
+     "Price target: Yahoo $47 vs primary $61 (-23%)"
     ],
     "checks": [
      {
       "field": "priceTarget",
       "primary": 60.81,
-      "yahoo": 48.39,
-      "deltaPct": -20.4,
+      "yahoo": 46.59,
+      "deltaPct": -23.4,
       "status": "flag"
      },
      {
@@ -10048,13 +10046,13 @@
      }
     ],
     "yahoo": {
-     "price": 40.14,
-     "targetMean": 48.38571,
+     "price": 37.31,
+     "targetMean": 46.5875,
      "recommendationKey": "buy",
-     "recommendationMean": 1.71429,
+     "recommendationMean": 1.875,
      "ebitdaMargins": 0.62703,
      "returnOnEquity": 0.58677,
-     "numberOfAnalysts": 7
+     "numberOfAnalysts": 8
     }
    },
    "discovered": false,
@@ -10074,16 +10072,16 @@
    "analyst": null,
    "tipranksExtra": null,
    "recommendation": null,
-   "price": 32.68,
-   "vs50": -6.4,
-   "vs200": -20.8,
-   "range52w": 9.1,
+   "price": 31.26,
+   "vs50": -9.9,
+   "vs200": -24.2,
+   "range52w": 2.4,
    "marketCap": 3255374835,
    "tradable": false,
    "quoteSuspect": false,
-   "composite": 35.7,
+   "composite": 33.9,
    "subs": {
-    "momentum": 0.6,
+    "momentum": 0.0,
     "commodity": 5.0,
     "deep": 4.0,
     "analyst": null,
@@ -10141,7 +10139,7 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 32.68,
+     "price": 31.3,
      "targetMean": 45.01917,
      "recommendationKey": "buy",
      "recommendationMean": 2.45455,
@@ -10166,16 +10164,16 @@
    "analyst": null,
    "tipranksExtra": null,
    "recommendation": null,
-   "price": 34.36,
-   "vs50": 7.6,
-   "vs200": 9.1,
-   "range52w": 79.1,
+   "price": 33.52,
+   "vs50": 4.9,
+   "vs200": 6.4,
+   "range52w": 72.0,
    "marketCap": 19216358596,
    "tradable": false,
    "quoteSuspect": false,
-   "composite": 60.7,
+   "composite": 57.6,
    "subs": {
-    "momentum": 8.2,
+    "momentum": 7.2,
     "commodity": 5.0,
     "deep": 4.0,
     "analyst": null,
@@ -10221,7 +10219,7 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 34.36,
+     "price": 33.54,
      "targetMean": 40.0,
      "recommendationKey": "buy",
      "recommendationMean": 1.6,
@@ -10425,7 +10423,7 @@
      }
     ],
     "yahoo": {
-     "price": 54.33,
+     "price": 51.86,
      "targetMean": 69.4223,
      "recommendationKey": "none",
      "ebitdaMargins": 0.08886,
@@ -10546,7 +10544,7 @@
      }
     ],
     "yahoo": {
-     "price": 13.01,
+     "price": 12.07,
      "targetMean": 23.75,
      "recommendationKey": "none",
      "ebitdaMargins": 0.58237,
@@ -10625,9 +10623,10 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 5557.0,
+     "price": 5306.0,
      "targetMean": 6575.0,
-     "recommendationKey": "none",
+     "recommendationKey": "buy",
+     "recommendationMean": 1.625,
      "ebitdaMargins": 0.16108,
      "returnOnEquity": 0.123430006,
      "numberOfAnalysts": 16
@@ -10720,7 +10719,7 @@
      }
     ],
     "yahoo": {
-     "price": 32.74,
+     "price": 31.23,
      "targetMean": 38.75,
      "recommendationKey": "buy",
      "recommendationMean": 1.81818,
@@ -10846,7 +10845,7 @@
      }
     ],
     "yahoo": {
-     "price": 36.72,
+     "price": 34.44,
      "targetMean": 46.0,
      "recommendationKey": "none",
      "ebitdaMargins": 0.049039997,
@@ -10871,16 +10870,16 @@
    "analyst": null,
    "tipranksExtra": null,
    "recommendation": null,
-   "price": 52.15,
-   "vs50": 0.2,
-   "vs200": 3.2,
-   "range52w": 73.2,
+   "price": 49.77,
+   "vs50": -4.4,
+   "vs200": -1.5,
+   "range52w": 55.7,
    "marketCap": 42113040420,
    "tradable": false,
    "quoteSuspect": false,
-   "composite": 57.6,
+   "composite": 52.0,
    "subs": {
-    "momentum": 6.2,
+    "momentum": 4.4,
     "commodity": 5.0,
     "deep": 4.5,
     "analyst": null,
@@ -10926,7 +10925,7 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 52.15,
+     "price": 49.725,
      "targetMean": 54.15789,
      "recommendationKey": "hold",
      "recommendationMean": 2.52632,
@@ -11022,10 +11021,10 @@
    },
    "tipranksExtra": null,
    "recommendation": null,
-   "price": 5.945,
+   "price": 5.95,
    "vs50": -13.6,
    "vs200": -27.5,
-   "range52w": 10.7,
+   "range52w": 10.8,
    "marketCap": 91980384499,
    "tradable": false,
    "quoteSuspect": false,
@@ -11078,8 +11077,8 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 6.055,
-     "targetMean": 11.033177,
+     "price": 5.95,
+     "targetMean": 11.034474,
      "recommendationKey": "strong_buy",
      "recommendationMean": 1.4,
      "ebitdaMargins": 0.57612,
@@ -11165,7 +11164,7 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 41.11,
+     "price": 39.48,
      "targetMean": 55.01429,
      "recommendationKey": "buy",
      "recommendationMean": 2.21429,
@@ -11295,7 +11294,7 @@
      }
     ],
     "yahoo": {
-     "price": 101.78,
+     "price": 97.53,
      "targetMean": 141.0,
      "recommendationKey": "none",
      "ebitdaMargins": 0.10255,
@@ -11405,8 +11404,8 @@
      }
     ],
     "yahoo": {
-     "price": 83.9,
-     "targetMean": 110.3,
+     "price": 77.29,
+     "targetMean": 109.3,
      "recommendationKey": "buy",
      "recommendationMean": 1.7,
      "ebitdaMargins": 0.60772,
@@ -11498,7 +11497,7 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 5.83,
+     "price": 5.68,
      "targetMean": 7.58,
      "recommendationKey": "strong_buy",
      "recommendationMean": 1.5,
@@ -11585,7 +11584,7 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 11.76
+     "price": 11.43
     }
    },
    "discovered": false
@@ -11671,7 +11670,7 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 0.13,
+     "price": 0.135,
      "targetMean": 0.234,
      "recommendationKey": "hold",
      "recommendationMean": 2.8,
@@ -11765,7 +11764,7 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 6.1,
+     "price": 6.08,
      "targetMean": 6.949,
      "recommendationKey": "buy",
      "recommendationMean": 1.81818,
@@ -11904,7 +11903,7 @@
      }
     ],
     "yahoo": {
-     "price": 271.24,
+     "price": 261.61,
      "targetMean": 313.08334,
      "recommendationKey": "buy",
      "recommendationMean": 1.83333,
@@ -11997,7 +11996,7 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 2.51,
+     "price": 2.4,
      "targetMean": 3.91389,
      "recommendationKey": "buy",
      "recommendationMean": 2.27778,
@@ -12200,7 +12199,7 @@
      }
     ],
     "yahoo": {
-     "price": 30.27,
+     "price": 28.13,
      "targetMean": 55.8,
      "recommendationKey": "none",
      "ebitdaMargins": 0.23827,
@@ -12227,10 +12226,10 @@
    },
    "tipranksExtra": null,
    "recommendation": null,
-   "price": 453000.0,
-   "vs50": -8.1,
-   "vs200": -9.5,
-   "range52w": 42.4,
+   "price": 453500.0,
+   "vs50": -8.0,
+   "vs200": -9.4,
+   "range52w": 42.5,
    "marketCap": 33528296326000,
    "tradable": false,
    "quoteSuspect": false,
@@ -12300,8 +12299,8 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 468000.0,
-     "targetMean": 738333.3,
+     "price": 453500.0,
+     "targetMean": 735666.7,
      "recommendationKey": "buy",
      "recommendationMean": 1.8,
      "ebitdaMargins": 0.133,
@@ -12325,16 +12324,16 @@
    "analyst": null,
    "tipranksExtra": null,
    "recommendation": null,
-   "price": 18.03,
-   "vs50": -2.2,
-   "vs200": -10.7,
-   "range52w": 26.8,
+   "price": 16.97,
+   "vs50": -7.6,
+   "vs200": -15.9,
+   "range52w": 17.7,
    "marketCap": 4825672216,
    "tradable": false,
    "quoteSuspect": false,
-   "composite": 45.1,
+   "composite": 39.9,
    "subs": {
-    "momentum": 2.8,
+    "momentum": 1.1,
     "commodity": 5.0,
     "deep": 4.5,
     "analyst": null,
@@ -12382,7 +12381,7 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 18.03,
+     "price": 16.97,
      "targetMean": 24.8,
      "recommendationKey": "buy",
      "recommendationMean": 1.92857,
@@ -12480,8 +12479,8 @@
      }
     ],
     "yahoo": {
-     "price": 65.91,
-     "targetMean": 113.651566,
+     "price": 62.6,
+     "targetMean": 113.07576,
      "recommendationKey": "buy",
      "recommendationMean": 1.52381,
      "ebitdaMargins": 0.22371,
@@ -12506,10 +12505,10 @@
    "analyst": null,
    "tipranksExtra": null,
    "recommendation": null,
-   "price": 961000.0,
-   "vs50": 6.3,
-   "vs200": -21.7,
-   "range52w": 17.2,
+   "price": 960000.0,
+   "vs50": 6.2,
+   "vs200": -21.8,
+   "range52w": 17.1,
    "marketCap": 21270140976000,
    "tradable": false,
    "quoteSuspect": false,
@@ -12568,9 +12567,10 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 1001000.0,
+     "price": 960000.0,
      "targetMean": 1317142.9,
-     "recommendationKey": "none",
+     "recommendationKey": "strong_buy",
+     "recommendationMean": 1.42857,
      "ebitdaMargins": 0.100080006,
      "returnOnEquity": 0.117010005,
      "numberOfAnalysts": 7
@@ -12647,8 +12647,8 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 7.46,
-     "targetMean": 15.55324,
+     "price": 7.23,
+     "targetMean": 15.474659,
      "recommendationKey": "buy",
      "recommendationMean": 1.5625,
      "ebitdaMargins": 0.0,
@@ -12751,10 +12751,8 @@
     "earnings_per_share": -1.48
    },
    "crossVal": {
-    "agreement": "mixed",
-    "flags": [
-     "Price: Yahoo $0.54 vs snapshot $0.48 (+12%)"
-    ],
+    "agreement": "agree",
+    "flags": [],
     "checks": [
      {
       "field": "ebitdaMargin",
@@ -12762,17 +12760,10 @@
       "yahoo": 0.1323,
       "deltaPp": -2.7,
       "status": "agree"
-     },
-     {
-      "field": "price",
-      "primary": 0.48,
-      "yahoo": 0.54,
-      "deltaPct": 12.5,
-      "status": "flag"
      }
     ],
     "yahoo": {
-     "price": 0.5399,
+     "price": 0.4801,
      "targetMean": 1.12,
      "recommendationKey": "underperform",
      "recommendationMean": 3.75,
@@ -12893,7 +12884,7 @@
      }
     ],
     "yahoo": {
-     "price": 23.14,
+     "price": 21.39,
      "targetMean": 32.85714,
      "recommendationKey": "hold",
      "recommendationMean": 2.71429,
@@ -12981,12 +12972,13 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 0.34,
-     "targetMean": 0.65,
-     "recommendationKey": "none",
+     "price": 0.347,
+     "targetMean": 0.66667,
+     "recommendationKey": "strong_buy",
+     "recommendationMean": 1.0,
      "ebitdaMargins": 0.0,
      "returnOnEquity": -0.08099,
-     "numberOfAnalysts": 2
+     "numberOfAnalysts": 3
     }
    },
    "discovered": false
@@ -13005,16 +12997,16 @@
    "analyst": null,
    "tipranksExtra": null,
    "recommendation": null,
-   "price": 33.8,
-   "vs50": 33.4,
-   "vs200": -0.1,
-   "range52w": 65.8,
+   "price": 32.0,
+   "vs50": 26.8,
+   "vs200": -5.4,
+   "range52w": 62.3,
    "marketCap": 267365459,
    "tradable": false,
    "quoteSuspect": false,
-   "composite": 59.6,
+   "composite": 57.8,
    "subs": {
-    "momentum": 8.1,
+    "momentum": 7.5,
     "commodity": 5.0,
     "deep": 5.0,
     "analyst": null,
@@ -13067,7 +13059,7 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 33.8,
+     "price": 32.0,
      "targetMean": 107.00001,
      "recommendationKey": "none",
      "ebitdaMargins": 0.0,
@@ -13211,7 +13203,7 @@
      }
     ],
     "yahoo": {
-     "price": 11.44,
+     "price": 10.84,
      "targetMean": 14.5,
      "recommendationKey": "hold",
      "recommendationMean": 2.53846,
@@ -13312,8 +13304,8 @@
      }
     ],
     "yahoo": {
-     "price": 1.95,
-     "targetMean": 4.2358594,
+     "price": 1.86,
+     "targetMean": 4.214311,
      "recommendationKey": "strong_buy",
      "recommendationMean": 1.375,
      "ebitdaMargins": 0.0,
@@ -13340,10 +13332,10 @@
    },
    "tipranksExtra": null,
    "recommendation": null,
-   "price": 56.3,
-   "vs50": -15.5,
-   "vs200": -34.3,
-   "range52w": 4.8,
+   "price": 56.0,
+   "vs50": -16.0,
+   "vs200": -34.6,
+   "range52w": 4.3,
    "marketCap": 771305411975,
    "tradable": false,
    "quoteSuspect": false,
@@ -13412,8 +13404,8 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 55.15,
-     "targetMean": 103.10537,
+     "price": 56.0,
+     "targetMean": 102.60572,
      "recommendationKey": "buy",
      "recommendationMean": 1.56,
      "ebitdaMargins": 0.16232,
@@ -13596,7 +13588,7 @@
      }
     ],
     "yahoo": {
-     "price": 3.23,
+     "price": 3.16,
      "recommendationKey": "none",
      "ebitdaMargins": 0.35983002,
      "returnOnEquity": 0.36134
@@ -13757,7 +13749,7 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 0.58,
+     "price": 0.55,
      "targetMean": 1.11875,
      "recommendationKey": "strong_buy",
      "recommendationMean": 1.375,
@@ -13866,7 +13858,7 @@
      }
     ],
     "yahoo": {
-     "price": 2.92,
+     "price": 2.75,
      "targetMean": 5.225,
      "recommendationKey": "hold",
      "recommendationMean": 3.44444,
@@ -13947,7 +13939,7 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 55.24
+     "price": 53.98
     }
    },
    "discovered": false,
@@ -13967,10 +13959,10 @@
    "analyst": null,
    "tipranksExtra": null,
    "recommendation": null,
-   "price": 206.58,
-   "vs50": -14.5,
+   "price": 206.34,
+   "vs50": -14.6,
    "vs200": -41.0,
-   "range52w": 2.7,
+   "range52w": 2.6,
    "marketCap": 1537456341654,
    "tradable": false,
    "quoteSuspect": false,
@@ -14034,7 +14026,7 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 201.29,
+     "price": 206.34,
      "targetMean": 389.53772,
      "recommendationKey": "strong_buy",
      "recommendationMean": 1.39286,
@@ -14125,7 +14117,7 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 0.235,
+     "price": 0.23,
      "recommendationKey": "none",
      "ebitdaMargins": -0.20849001,
      "returnOnEquity": -0.36944
@@ -14149,10 +14141,10 @@
    },
    "tipranksExtra": null,
    "recommendation": null,
-   "price": 2.74,
-   "vs50": -10.4,
-   "vs200": -27.9,
-   "range52w": 1.6,
+   "price": 2.73,
+   "vs50": -10.7,
+   "vs200": -28.1,
+   "range52w": 1.3,
    "marketCap": 26366889058,
    "tradable": false,
    "quoteSuspect": false,
@@ -14216,7 +14208,7 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 2.72,
+     "price": 2.73,
      "recommendationKey": "none",
      "ebitdaMargins": 0.0942,
      "returnOnEquity": 0.00574
@@ -14241,10 +14233,10 @@
    },
    "tipranksExtra": null,
    "recommendation": null,
-   "price": 10.63,
-   "vs50": -14.5,
-   "vs200": -34.8,
-   "range52w": 4.8,
+   "price": 10.59,
+   "vs50": -14.8,
+   "vs200": -35.1,
+   "range52w": 4.5,
    "marketCap": 319844956058,
    "tradable": false,
    "quoteSuspect": false,
@@ -14308,8 +14300,8 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 10.9,
-     "targetMean": 21.785057,
+     "price": 10.59,
+     "targetMean": 21.646072,
      "recommendationKey": "strong_buy",
      "recommendationMean": 1.14286,
      "ebitdaMargins": 0.23465,
@@ -14403,8 +14395,8 @@
      }
     ],
     "yahoo": {
-     "price": 80.04,
-     "targetMean": 171.7,
+     "price": 74.25,
+     "targetMean": 170.95,
      "recommendationKey": "buy",
      "recommendationMean": 1.71429,
      "ebitdaMargins": -0.00616,
@@ -14491,7 +14483,7 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 0.065,
+     "price": 0.06,
      "targetMean": 0.6,
      "recommendationKey": "strong_buy",
      "recommendationMean": 1.5,
@@ -14593,7 +14585,7 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 0.6665,
+     "price": 0.6808,
      "targetMean": 7.37,
      "recommendationKey": "none",
      "ebitdaMargins": 0.0,
@@ -14716,7 +14708,7 @@
      }
     ],
     "yahoo": {
-     "price": 52.36,
+     "price": 50.54,
      "targetMean": 78.0,
      "recommendationKey": "none",
      "ebitdaMargins": 0.22193001,
@@ -14821,10 +14813,9 @@
     "earnings_per_share": -0.83
    },
    "crossVal": {
-    "agreement": "conflict",
+    "agreement": "mixed",
     "flags": [
-     "Price target: Yahoo $9 vs primary $11 (-20%)",
-     "Price: Yahoo $2.17 vs snapshot $1.97 (+10%)"
+     "Price target: Yahoo $9 vs primary $11 (-20%)"
     ],
     "checks": [
      {
@@ -14839,17 +14830,10 @@
       "primary": "bull",
       "yahoo": "bull",
       "status": "agree"
-     },
-     {
-      "field": "price",
-      "primary": 1.97,
-      "yahoo": 2.17,
-      "deltaPct": 10.2,
-      "status": "flag"
      }
     ],
     "yahoo": {
-     "price": 2.17,
+     "price": 1.97,
      "targetMean": 8.75,
      "recommendationKey": "buy",
      "recommendationMean": 1.6,
@@ -14876,16 +14860,16 @@
    },
    "tipranksExtra": null,
    "recommendation": null,
-   "price": 33.51,
-   "vs50": 3.9,
+   "price": 33.52,
+   "vs50": 4.0,
    "vs200": -28.7,
    "range52w": 9.7,
    "marketCap": 78600327231,
    "tradable": false,
    "quoteSuspect": false,
-   "composite": 47.0,
+   "composite": 47.3,
    "subs": {
-    "momentum": 1.6,
+    "momentum": 1.7,
     "commodity": 5.0,
     "deep": 6.0,
     "analyst": null,
@@ -14948,8 +14932,8 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 34.09,
-     "targetMean": 59.62286,
+     "price": 33.52,
+     "targetMean": 59.33714,
      "recommendationKey": "buy",
      "recommendationMean": 1.57143,
      "ebitdaMargins": 0.18344,
@@ -15035,8 +15019,8 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 6465.0,
-     "targetMean": 11255.0,
+     "price": 6039.0,
+     "targetMean": 10980.0,
      "recommendationKey": "none",
      "ebitdaMargins": 0.146,
      "returnOnEquity": 0.10702,
@@ -15321,8 +15305,8 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 19.2,
-     "targetMean": 47.2536,
+     "price": 19.03,
+     "targetMean": 47.213543,
      "recommendationKey": "buy",
      "recommendationMean": 1.94737,
      "ebitdaMargins": 0.23911,
@@ -15408,7 +15392,7 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 0.29,
+     "price": 0.3,
      "targetMean": 2.0,
      "recommendationKey": "none",
      "ebitdaMargins": 0.0,
@@ -15484,21 +15468,11 @@
     "earnings_per_share": -1.08
    },
    "crossVal": {
-    "agreement": "mixed",
-    "flags": [
-     "Price: Yahoo $18.52 vs snapshot $16.57 (+12%)"
-    ],
-    "checks": [
-     {
-      "field": "price",
-      "primary": 16.57,
-      "yahoo": 18.52,
-      "deltaPct": 11.7,
-      "status": "flag"
-     }
-    ],
+    "agreement": "agree",
+    "flags": [],
+    "checks": [],
     "yahoo": {
-     "price": 18.52,
+     "price": 16.575,
      "targetMean": 34.75,
      "recommendationKey": "strong_buy",
      "recommendationMean": 1.33333,
@@ -15593,7 +15567,7 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 105.04,
+     "price": 100.87,
      "targetMean": 98.81818,
      "recommendationKey": "hold",
      "recommendationMean": 2.83333,
@@ -15702,14 +15676,14 @@
    "crossVal": {
     "agreement": "mixed",
     "flags": [
-     "Price target: Yahoo $4 vs primary $6 (-37%)"
+     "Price target: Yahoo $4 vs primary $6 (-41%)"
     ],
     "checks": [
      {
       "field": "priceTarget",
       "primary": 6.39,
-      "yahoo": 3.99,
-      "deltaPct": -37.5,
+      "yahoo": 3.74,
+      "deltaPct": -41.4,
       "status": "flag"
      },
      {
@@ -15720,13 +15694,13 @@
      }
     ],
     "yahoo": {
-     "price": 1.2,
-     "targetMean": 3.99444,
+     "price": 1.15,
+     "targetMean": 3.74375,
      "recommendationKey": "hold",
      "recommendationMean": 2.66667,
      "ebitdaMargins": 0.0,
      "returnOnEquity": 0.15662,
-     "numberOfAnalysts": 9
+     "numberOfAnalysts": 8
     }
    },
    "discovered": false,
@@ -15801,7 +15775,7 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 11.33
+     "price": 11.04
     }
    },
    "discovered": false
@@ -15910,16 +15884,15 @@
    "crossVal": {
     "agreement": "conflict",
     "flags": [
-     "Price target: Yahoo $13 vs primary $17 (-27%)",
-     "EBITDA margin: Yahoo 37% vs primary 15% (+22pp)",
-     "Price: Yahoo $9.01 vs snapshot $7.99 (+13%)"
+     "Price target: Yahoo $12 vs primary $17 (-28%)",
+     "EBITDA margin: Yahoo 37% vs primary 15% (+22pp)"
     ],
     "checks": [
      {
       "field": "priceTarget",
       "primary": 17.25,
-      "yahoo": 12.66,
-      "deltaPct": -26.6,
+      "yahoo": 12.35,
+      "deltaPct": -28.4,
       "status": "flag"
      },
      {
@@ -15928,18 +15901,11 @@
       "yahoo": 0.3715,
       "deltaPp": 22.2,
       "status": "flag"
-     },
-     {
-      "field": "price",
-      "primary": 7.99,
-      "yahoo": 9.01,
-      "deltaPct": 12.8,
-      "status": "flag"
      }
     ],
     "yahoo": {
-     "price": 9.01,
-     "targetMean": 12.661612,
+     "price": 7.99,
+     "targetMean": 12.350901,
      "recommendationKey": "none",
      "ebitdaMargins": 0.37145,
      "returnOnEquity": 0.34726003,
@@ -16020,7 +15986,7 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 1.68,
+     "price": 1.63,
      "recommendationKey": "none",
      "ebitdaMargins": 0.0,
      "returnOnEquity": -0.2879
@@ -16115,7 +16081,7 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 4.75,
+     "price": 4.5,
      "targetMean": 6.49327,
      "recommendationKey": "buy",
      "recommendationMean": 2.13333,
@@ -16207,7 +16173,7 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 0.195,
+     "price": 0.19,
      "recommendationKey": "none",
      "ebitdaMargins": 0.0,
      "returnOnEquity": -0.031659998
@@ -16231,10 +16197,10 @@
    },
    "tipranksExtra": null,
    "recommendation": null,
-   "price": 329500.0,
-   "vs50": -5.9,
-   "vs200": -12.2,
-   "range52w": 19.7,
+   "price": 330000.0,
+   "vs50": -5.7,
+   "vs200": -12.1,
+   "range52w": 19.9,
    "marketCap": 76284000000000,
    "tradable": false,
    "quoteSuspect": false,
@@ -16303,8 +16269,8 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 340000.0,
-     "targetMean": 474713.78,
+     "price": 330000.0,
+     "targetMean": 474368.97,
      "recommendationKey": "buy",
      "recommendationMean": 1.72414,
      "ebitdaMargins": 0.16314,
@@ -16395,9 +16361,10 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 5.29,
-     "targetMean": 6.415,
-     "recommendationKey": "none",
+     "price": 5.32,
+     "targetMean": 6.265,
+     "recommendationKey": "buy",
+     "recommendationMean": 2.4,
      "ebitdaMargins": 0.16760999,
      "returnOnEquity": 0.07124,
      "numberOfAnalysts": 4
@@ -16419,10 +16386,10 @@
    "analyst": null,
    "tipranksExtra": null,
    "recommendation": null,
-   "price": 19.88,
-   "vs50": -13.8,
-   "vs200": -47.8,
-   "range52w": 1.2,
+   "price": 19.9,
+   "vs50": -13.7,
+   "vs200": -47.7,
+   "range52w": 1.3,
    "marketCap": 55213363090,
    "tradable": false,
    "quoteSuspect": false,
@@ -16491,8 +16458,8 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 20.02,
-     "targetMean": 40.323063,
+     "price": 19.9,
+     "targetMean": 40.28525,
      "recommendationKey": "buy",
      "recommendationMean": 2.30769,
      "ebitdaMargins": 0.62161,
@@ -16585,8 +16552,8 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 24.5,
-     "targetMean": 27.34231,
+     "price": 23.66,
+     "targetMean": 26.61154,
      "recommendationKey": "buy",
      "recommendationMean": 2.38462,
      "ebitdaMargins": 0.54408,
@@ -16712,7 +16679,7 @@
      }
     ],
     "yahoo": {
-     "price": 6.73,
+     "price": 6.49,
      "targetMean": 8.28031,
      "recommendationKey": "strong_buy",
      "recommendationMean": 1.0,
@@ -16738,7 +16705,7 @@
    "analyst": null,
    "tipranksExtra": null,
    "recommendation": null,
-   "price": 181100.0,
+   "price": 181000.0,
    "vs50": 3.9,
    "vs200": -5.4,
    "range52w": 33.9,
@@ -16800,7 +16767,7 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 188600.0,
+     "price": 181000.0,
      "targetMean": 169640.0,
      "recommendationKey": "none",
      "ebitdaMargins": 0.094799995,
@@ -16824,7 +16791,7 @@
    "analyst": null,
    "tipranksExtra": null,
    "recommendation": null,
-   "price": 15.84,
+   "price": 15.83,
    "vs50": -15.6,
    "vs200": -41.2,
    "range52w": 4.9,
@@ -16881,7 +16848,7 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 15.79,
+     "price": 15.83,
      "targetMean": 26.94,
      "recommendationKey": "none",
      "ebitdaMargins": 0.06523,
@@ -16999,7 +16966,7 @@
      }
     ],
     "yahoo": {
-     "price": 1.57,
+     "price": 1.545,
      "targetMean": 6.875,
      "recommendationKey": "none",
      "ebitdaMargins": 0.0,
@@ -17024,16 +16991,16 @@
    "analyst": null,
    "tipranksExtra": null,
    "recommendation": null,
-   "price": 15205.0,
-   "vs50": 2.5,
-   "vs200": -18.6,
-   "range52w": 12.9,
+   "price": 14330.0,
+   "vs50": -3.1,
+   "vs200": -23.1,
+   "range52w": 6.4,
    "marketCap": 34954641454,
    "tradable": false,
    "quoteSuspect": false,
-   "composite": 43.7,
+   "composite": 38.7,
    "subs": {
-    "momentum": 2.4,
+    "momentum": 0.8,
     "commodity": 5.0,
     "deep": 4.0,
     "analyst": null,
@@ -17080,7 +17047,7 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 15205.0,
+     "price": 14330.0,
      "targetMean": 20600.0,
      "recommendationKey": "buy",
      "recommendationMean": 1.8,
@@ -17206,7 +17173,7 @@
      }
     ],
     "yahoo": {
-     "price": 2.03,
+     "price": 1.9,
      "targetMean": 3.90714,
      "recommendationKey": "none",
      "ebitdaMargins": 0.06374,
@@ -17306,7 +17273,7 @@
      }
     ],
     "yahoo": {
-     "price": 31.63,
+     "price": 29.34,
      "targetMean": 40.66667,
      "recommendationKey": "buy",
      "recommendationMean": 2.25,
@@ -17399,7 +17366,7 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 98600.0,
+     "price": 93300.0,
      "targetMean": 127800.625,
      "recommendationKey": "hold",
      "recommendationMean": 3.04762,
@@ -17586,7 +17553,7 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 12.07,
+     "price": 11.58,
      "targetMean": 37.0,
      "recommendationKey": "strong_buy",
      "recommendationMean": 1.0,
@@ -17786,10 +17753,10 @@
    "analyst": null,
    "tipranksExtra": null,
    "recommendation": null,
-   "price": 70200.0,
-   "vs50": -6.6,
-   "vs200": -34.5,
-   "range52w": 7.7,
+   "price": 70000.0,
+   "vs50": -6.9,
+   "vs200": -34.7,
+   "range52w": 7.6,
    "marketCap": 11618512191000,
    "tradable": false,
    "quoteSuspect": false,
@@ -17848,7 +17815,7 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 74100.0,
+     "price": 70000.0,
      "targetMean": 45000.0,
      "recommendationKey": "none",
      "numberOfAnalysts": 1
@@ -17939,8 +17906,8 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 71.45,
-     "targetMean": 92.039055,
+     "price": 67.5,
+     "targetMean": 91.999016,
      "recommendationKey": "strong_buy",
      "recommendationMean": 1.5,
      "ebitdaMargins": 0.59139,
@@ -18034,7 +18001,7 @@
      }
     ],
     "yahoo": {
-     "price": 7.42,
+     "price": 6.86,
      "targetMean": 14.41667,
      "recommendationKey": "strong_buy",
      "recommendationMean": 1.42857,
@@ -18129,7 +18096,7 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 352.71
+     "price": 338.14
     }
    },
    "discovered": false,
@@ -18151,10 +18118,10 @@
    },
    "tipranksExtra": null,
    "recommendation": null,
-   "price": 16.79,
-   "vs50": -43.8,
-   "vs200": -62.3,
-   "range52w": 0.3,
+   "price": 16.24,
+   "vs50": -44.6,
+   "vs200": -63.4,
+   "range52w": 0.0,
    "marketCap": 1256936480,
    "tradable": false,
    "quoteSuspect": false,
@@ -18213,7 +18180,7 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 16.79,
+     "price": 16.24,
      "targetMean": 29.80303,
      "recommendationKey": "buy",
      "recommendationMean": 2.5,
@@ -18310,9 +18277,10 @@
     "earnings_per_share": -0.96
    },
    "crossVal": {
-    "agreement": "mixed",
+    "agreement": "conflict",
     "flags": [
-     "Price target: Yahoo $8 vs primary $7 (+21%)"
+     "Price target: Yahoo $8 vs primary $7 (+21%)",
+     "Rating: Yahoo neutral vs primary bear"
     ],
     "checks": [
      {
@@ -18320,6 +18288,12 @@
       "primary": 7.0,
       "yahoo": 8.5,
       "deltaPct": 21.4,
+      "status": "flag"
+     },
+     {
+      "field": "recommendation",
+      "primary": "bear",
+      "yahoo": "neutral",
       "status": "flag"
      },
      {
@@ -18331,9 +18305,10 @@
      }
     ],
     "yahoo": {
-     "price": 7.38,
+     "price": 6.86,
      "targetMean": 8.5,
-     "recommendationKey": "none",
+     "recommendationKey": "hold",
+     "recommendationMean": 3.0,
      "ebitdaMargins": 0.0547,
      "returnOnEquity": -0.04733,
      "numberOfAnalysts": 2
@@ -18438,7 +18413,7 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 1.11,
+     "price": 1.04,
      "targetMean": 2.0,
      "recommendationKey": "none",
      "ebitdaMargins": 0.0,
@@ -18526,21 +18501,11 @@
     "earnings_per_share": -2.13
    },
    "crossVal": {
-    "agreement": "mixed",
-    "flags": [
-     "Price: Yahoo $0.01 vs snapshot $0.01 (-11%)"
-    ],
-    "checks": [
-     {
-      "field": "price",
-      "primary": 0.01,
-      "yahoo": 0.01,
-      "deltaPct": -11.4,
-      "status": "flag"
-     }
-    ],
+    "agreement": "agree",
+    "flags": [],
+    "checks": [],
     "yahoo": {
-     "price": 0.0062,
+     "price": 0.007,
      "recommendationKey": "none",
      "ebitdaMargins": 0.0
     }
@@ -18622,7 +18587,7 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 2.34,
+     "price": 2.31,
      "targetMean": 8.86,
      "recommendationKey": "strong_buy",
      "recommendationMean": 1.5,
@@ -18705,7 +18670,7 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 0.062,
+     "price": 0.061,
      "targetMean": 0.0698,
      "recommendationKey": "none",
      "ebitdaMargins": -1.4054401,
@@ -18802,7 +18767,7 @@
      }
     ],
     "yahoo": {
-     "price": 8.92,
+     "price": 8.44,
      "targetMean": 14.5,
      "recommendationKey": "buy",
      "recommendationMean": 2.0,
@@ -18898,7 +18863,7 @@
      }
     ],
     "yahoo": {
-     "price": 2.3,
+     "price": 2.15,
      "targetMean": 7.16667,
      "recommendationKey": "none",
      "ebitdaMargins": -0.58622,
@@ -18980,10 +18945,9 @@
     "earnings_per_share": -0.2
    },
    "crossVal": {
-    "agreement": "conflict",
+    "agreement": "mixed",
     "flags": [
-     "EBITDA margin: Yahoo 0% vs primary -126% (+126pp)",
-     "Price: Yahoo $6.00 vs snapshot $5.05 (+19%)"
+     "EBITDA margin: Yahoo 0% vs primary -126% (+126pp)"
     ],
     "checks": [
      {
@@ -18992,17 +18956,10 @@
       "yahoo": 0.0,
       "deltaPp": 126.4,
       "status": "flag"
-     },
-     {
-      "field": "price",
-      "primary": 5.05,
-      "yahoo": 6.0,
-      "deltaPct": 18.8,
-      "status": "flag"
      }
     ],
     "yahoo": {
-     "price": 6.0,
+     "price": 5.05,
      "targetMean": 15.48182,
      "recommendationKey": "buy",
      "recommendationMean": 1.72727,
@@ -19028,10 +18985,10 @@
    "analyst": null,
    "tipranksExtra": null,
    "recommendation": null,
-   "price": 7930.0,
-   "vs50": -14.9,
-   "vs200": -34.0,
-   "range52w": 6.0,
+   "price": 7970.0,
+   "vs50": -14.5,
+   "vs200": -33.7,
+   "range52w": 6.3,
    "marketCap": 384026953310,
    "tradable": false,
    "quoteSuspect": false,
@@ -19084,7 +19041,7 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 8530.0,
+     "price": 7970.0,
      "recommendationKey": "none",
      "ebitdaMargins": 0.04022,
      "returnOnEquity": -0.02913
@@ -19185,7 +19142,7 @@
      }
     ],
     "yahoo": {
-     "price": 2.86,
+     "price": 2.84,
      "recommendationKey": "none",
      "ebitdaMargins": 0.0,
      "returnOnEquity": -15.1423
@@ -19269,7 +19226,7 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 0.043,
+     "price": 0.042,
      "recommendationKey": "none",
      "ebitdaMargins": 0.0,
      "returnOnEquity": -0.26993
@@ -19352,10 +19309,9 @@
     "earnings_per_share": -0.56
    },
    "crossVal": {
-    "agreement": "conflict",
+    "agreement": "mixed",
     "flags": [
-     "EBITDA margin: Yahoo 0% vs primary -8465% (+8465pp)",
-     "Price: Yahoo $2.58 vs snapshot $2.33 (+11%)"
+     "EBITDA margin: Yahoo 0% vs primary -8465% (+8465pp)"
     ],
     "checks": [
      {
@@ -19364,17 +19320,10 @@
       "yahoo": 0.0,
       "deltaPp": 8465.1,
       "status": "flag"
-     },
-     {
-      "field": "price",
-      "primary": 2.33,
-      "yahoo": 2.58,
-      "deltaPct": 10.9,
-      "status": "flag"
      }
     ],
     "yahoo": {
-     "price": 2.585,
+     "price": 2.33,
      "targetMean": 11.95,
      "recommendationKey": "buy",
      "recommendationMean": 2.5,
@@ -19491,16 +19440,16 @@
    },
    "tipranksExtra": null,
    "recommendation": null,
-   "price": 2454.0,
-   "vs50": -0.2,
-   "vs200": -17.1,
-   "range52w": 15.9,
+   "price": 2366.729,
+   "vs50": -3.5,
+   "vs200": -19.8,
+   "range52w": 12.3,
    "marketCap": 19424515006,
    "tradable": false,
    "quoteSuspect": false,
-   "composite": 35.9,
+   "composite": 33.1,
    "subs": {
-    "momentum": 2.2,
+    "momentum": 1.3,
     "commodity": 3.0,
     "deep": 4.0,
     "analyst": null,
@@ -19553,8 +19502,8 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 2454.0,
-     "targetMean": 3139.8284,
+     "price": 2370.0,
+     "targetMean": 3134.0457,
      "recommendationKey": "hold",
      "recommendationMean": 2.92857,
      "ebitdaMargins": 0.67043,
@@ -19642,8 +19591,8 @@
      }
     ],
     "yahoo": {
-     "price": 5.87,
-     "targetMean": 13.975,
+     "price": 5.59,
+     "targetMean": 13.925,
      "recommendationKey": "buy",
      "recommendationMean": 1.75,
      "ebitdaMargins": -0.01799,
@@ -19714,7 +19663,7 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 22.8528
+     "price": 22.45
     }
    },
    "discovered": false
@@ -19803,9 +19752,10 @@
      }
     ],
     "yahoo": {
-     "price": 5.71,
+     "price": 5.4,
      "targetMean": 20.41667,
-     "recommendationKey": "none",
+     "recommendationKey": "buy",
+     "recommendationMean": 1.66667,
      "ebitdaMargins": 0.0,
      "returnOnEquity": -0.040009998,
      "numberOfAnalysts": 6
@@ -19898,8 +19848,8 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 0.7778,
-     "targetMean": 3.2722313,
+     "price": 0.7131,
+     "targetMean": 3.2556038,
      "recommendationKey": "none",
      "ebitdaMargins": 0.0,
      "returnOnEquity": 0.06455,
@@ -19928,16 +19878,16 @@
    },
    "tipranksExtra": null,
    "recommendation": null,
-   "price": 451.4,
-   "vs50": -1.8,
-   "vs200": -17.7,
-   "range52w": 18.8,
+   "price": 432.6,
+   "vs50": -5.5,
+   "vs200": -20.9,
+   "range52w": 14.6,
    "marketCap": 2347988284,
    "tradable": false,
    "quoteSuspect": false,
-   "composite": 33.6,
+   "composite": 30.2,
    "subs": {
-    "momentum": 2.0,
+    "momentum": 0.9,
     "commodity": 3.7,
     "deep": 3.0,
     "analyst": null,
@@ -19990,8 +19940,8 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 451.4,
-     "targetMean": 697.57446,
+     "price": 432.6426,
+     "targetMean": 702.3121,
      "recommendationKey": "buy",
      "recommendationMean": 1.6,
      "ebitdaMargins": 0.55694,
@@ -20072,7 +20022,7 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 0.082,
+     "price": 0.083,
      "recommendationKey": "none",
      "ebitdaMargins": 0.0,
      "returnOnEquity": -0.65643
@@ -20164,8 +20114,8 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 0.3545,
-     "targetMean": 1.6099873,
+     "price": 0.345,
+     "targetMean": 1.6018193,
      "recommendationKey": "none",
      "ebitdaMargins": 0.0,
      "returnOnEquity": -0.95774,
@@ -20261,10 +20211,9 @@
     "earnings_per_share": 0.85
    },
    "crossVal": {
-    "agreement": "conflict",
+    "agreement": "mixed",
     "flags": [
-     "EBITDA margin: Yahoo 32% vs primary 12% (+20pp)",
-     "Price: Yahoo $11.16 vs snapshot $10.01 (+11%)"
+     "EBITDA margin: Yahoo 32% vs primary 12% (+20pp)"
     ],
     "checks": [
      {
@@ -20273,18 +20222,11 @@
       "yahoo": 0.3222,
       "deltaPp": 20.5,
       "status": "flag"
-     },
-     {
-      "field": "price",
-      "primary": 10.01,
-      "yahoo": 11.16,
-      "deltaPct": 11.5,
-      "status": "flag"
      }
     ],
     "yahoo": {
-     "price": 11.16,
-     "targetMean": 14.30134,
+     "price": 10.01,
+     "targetMean": 14.59912,
      "recommendationKey": "none",
      "ebitdaMargins": 0.32224,
      "returnOnEquity": 0.29223,
@@ -20363,7 +20305,7 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 0.66,
+     "price": 0.62,
      "targetMean": 2.0,
      "recommendationKey": "none",
      "ebitdaMargins": 0.0,
@@ -20462,7 +20404,7 @@
      }
     ],
     "yahoo": {
-     "price": 5.14,
+     "price": 4.86,
      "targetMean": 6.4,
      "recommendationKey": "buy",
      "recommendationMean": 1.71429,
@@ -20544,7 +20486,7 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 0.52,
+     "price": 0.5,
      "targetMean": 2.95,
      "recommendationKey": "none",
      "ebitdaMargins": 0.0,
@@ -20633,7 +20575,7 @@
      }
     ],
     "yahoo": {
-     "price": 15.46,
+     "price": 14.15,
      "targetMean": 21.39204,
      "recommendationKey": "buy",
      "recommendationMean": 2.33333,
@@ -20715,8 +20657,8 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 1.08,
-     "targetMean": 3.7214434,
+     "price": 1.02,
+     "targetMean": 3.702331,
      "recommendationKey": "none",
      "ebitdaMargins": 0.0,
      "returnOnEquity": -0.26666,
@@ -20807,21 +20749,11 @@
     "earnings_per_share": -0.043
    },
    "crossVal": {
-    "agreement": "mixed",
-    "flags": [
-     "Price: Yahoo $0.87 vs snapshot $0.78 (+12%)"
-    ],
-    "checks": [
-     {
-      "field": "price",
-      "primary": 0.78,
-      "yahoo": 0.87,
-      "deltaPct": 12.1,
-      "status": "flag"
-     }
-    ],
+    "agreement": "agree",
+    "flags": [],
+    "checks": [],
     "yahoo": {
-     "price": 0.874,
+     "price": 0.776,
      "recommendationKey": "none",
      "ebitdaMargins": 0.0,
      "returnOnEquity": -0.03889
@@ -20895,10 +20827,9 @@
     "earnings_per_share": -0.17
    },
    "crossVal": {
-    "agreement": "conflict",
+    "agreement": "mixed",
     "flags": [
-     "EBITDA margin: Yahoo 0% vs primary -1584% (+1584pp)",
-     "Price: Yahoo $3.42 vs snapshot $3.09 (+11%)"
+     "EBITDA margin: Yahoo 0% vs primary -1584% (+1584pp)"
     ],
     "checks": [
      {
@@ -20907,17 +20838,10 @@
       "yahoo": 0.0,
       "deltaPp": 1583.9,
       "status": "flag"
-     },
-     {
-      "field": "price",
-      "primary": 3.09,
-      "yahoo": 3.42,
-      "deltaPct": 10.7,
-      "status": "flag"
      }
     ],
     "yahoo": {
-     "price": 3.42,
+     "price": 3.09,
      "targetMean": 8.62667,
      "recommendationKey": "none",
      "ebitdaMargins": 0.0,
@@ -21015,7 +20939,7 @@
      }
     ],
     "yahoo": {
-     "price": 29.98,
+     "price": 28.17,
      "targetMean": 37.33333,
      "recommendationKey": "buy",
      "recommendationMean": 1.58333,
@@ -21110,7 +21034,7 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 4.99,
+     "price": 4.62,
      "recommendationKey": "hold",
      "recommendationMean": 2.75,
      "ebitdaMargins": -0.38651,
@@ -21160,7 +21084,7 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 34.19,
+     "price": 33.5,
      "targetMean": 37.71429,
      "recommendationKey": "hold",
      "recommendationMean": 2.85714,
@@ -21212,7 +21136,7 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 29.4,
+     "price": 27.11,
      "targetMean": 55.25,
      "recommendationKey": "none",
      "ebitdaMargins": 0.13927001,
@@ -21263,7 +21187,7 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 95.47
+     "price": 91.55
     }
    },
    "discovered": false,
@@ -21309,7 +21233,7 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 58.28,
+     "price": 56.28,
      "targetMean": 70.4,
      "recommendationKey": "none",
      "ebitdaMargins": 0.10422,
@@ -21367,7 +21291,7 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 64.45
+     "price": 60.74
     }
    },
    "discovered": false,
@@ -21413,9 +21337,10 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 6.33,
-     "targetMean": 10.277432,
-     "recommendationKey": "none",
+     "price": 5.89,
+     "targetMean": 10.224363,
+     "recommendationKey": "strong_buy",
+     "recommendationMean": 1.25,
      "ebitdaMargins": 0.32013,
      "returnOnEquity": 0.107080005,
      "numberOfAnalysts": 1
@@ -21464,7 +21389,7 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 84.27
+     "price": 78.49
     }
    },
    "discovered": false,
@@ -21510,9 +21435,10 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 313.25,
+     "price": 302.23,
      "targetMean": 438.0,
-     "recommendationKey": "none",
+     "recommendationKey": "buy",
+     "recommendationMean": 1.625,
      "ebitdaMargins": 0.27343,
      "returnOnEquity": 0.27836,
      "numberOfAnalysts": 7
@@ -21561,7 +21487,7 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 137.38,
+     "price": 130.52,
      "targetMean": 231.98,
      "recommendationKey": "none",
      "ebitdaMargins": 0.16923,
@@ -21612,7 +21538,7 @@
     "flags": [],
     "checks": [],
     "yahoo": {
-     "price": 42.51
+     "price": 39.27
     }
    },
    "discovered": false,
@@ -22000,5 +21926,5 @@
   }
  ],
  "sizingNote": "NAV ~$10,107. Rules: single name \u2264 8% NAV (~$809), commodity group \u2264 20% NAV, keep gross \u2264 75%. Current book: gross ~6%, net ~6%. [book 2026-11-06]",
- "pricesRefreshedAt": "2026-12-11T06:48:38+00:00"
+ "pricesRefreshedAt": "2026-12-11T08:21:29+00:00"
 }
