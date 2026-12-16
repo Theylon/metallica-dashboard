@@ -4,7 +4,7 @@ Source dump: `historical_latest.json.gz` · as of 2026-12-16 · 169 series.
 
 Grades: **tradable** = daily, fresh, not frozen, no suspicious jumps; **level_only** = usable for direction/level, not for return signals (weekly/monthly cadence, partly frozen, or thin recent history); **rejected** = composite index, stopped, frozen list price, or unit flip. `public` = exchange-quoted (LME/COMEX), so no information edge.
 
-Counts: {"rejected": 40, "level_only": 70, "tradable": 59, "tradable_public": 21, "tradable_proprietary": 38}
+Counts: {"rejected": 40, "level_only": 69, "tradable": 60, "tradable_public": 21, "tradable_proprietary": 39}
 
 | category | series | tradable (proprietary / public) | level_only | rejected |
 |---|---|---|---|---|
@@ -12,7 +12,7 @@ Counts: {"rejected": 40, "level_only": 70, "tradable": 59, "tradable_public": 21
 | ferro alloys | 2 | 1 (1 / 0) | 1 | 0 |
 | minor metals | 8 | 7 (7 / 0) | 1 | 0 |
 | mmi index values | 10 | 0 (0 / 0) | 0 | 10 |
-| non ferrous metals | 42 | 21 (5 / 16) | 10 | 11 |
+| non ferrous metals | 42 | 22 (6 / 16) | 9 | 11 |
 | precious metals | 9 | 5 (1 / 4) | 4 | 0 |
 | rare earth metals | 35 | 22 (22 / 0) | 11 | 2 |
 | scrap | 12 | 0 (0 / 0) | 12 | 0 |
@@ -53,10 +53,10 @@ Counts: {"rejected": 40, "level_only": 70, "tradable": 59, "tradable_public": 21
 | 503 | aluminum (non ferrous metals, united states, 1100 h14 (0.08 in x 48 in | 0.4486 | 13 | 1994 | 1 |
 | 72095 | lmo hydroxide-based (battery prices, global, index, index) | 0.2641 | 92 | 2443 | 1.0 |
 | 72097 | nmc811 hydroxide-based (battery prices, global, index, index) | 0.2625 | 92 | 2447 | 1.0 |
-| 1248 | steel (steel, china, crc, metric ton) | 0.2288 | 91 | 1885 | 1.0 |
-| 393 | steel (steel, china, plate, metric ton) | 0.2032 | 91 | 2122 | 1 |
-| 258 | steel (steel, china, hrc, short ton) | 0.1961 | 91 | 2199 | 1.0 |
-| 733 | steel (steel, china, rebar, metric ton) | 0.1889 | 91 | 2277 | 1.0 |
+| 1248 | steel (steel, china, crc, metric ton) | 0.2286 | 91 | 1886 | 1 |
+| 393 | steel (steel, china, plate, metric ton) | 0.2031 | 91 | 2123 | 1.0 |
+| 258 | steel (steel, china, hrc, short ton) | 0.196 | 91 | 2200 | 1 |
+| 733 | steel (steel, china, rebar, metric ton) | 0.1888 | 91 | 2278 | 1 |
 
 ## Holes: max gap > 120d in a daily/weekly series (16)
 
@@ -65,18 +65,18 @@ Counts: {"rejected": 40, "level_only": 70, "tradable": 59, "tradable_public": 21
 | 356 | aluminum (non ferrous metals, korea, commercial 1050 sheet, kilogram) | 815 | 8.0 | 265 |
 | 581 | aluminum (non ferrous metals, korea, 5052 coil premium over 1050, kilo | 815 | 8 | 268 |
 | 1044 | aluminum (non ferrous metals, korea, 3003 coil premium over 1050, kilo | 815 | 8 | 270 |
-| 1248 | steel (steel, china, crc, metric ton) | 401 | 1.0 | 1885 |
+| 1248 | steel (steel, china, crc, metric ton) | 401 | 1 | 1886 |
 | 613 | yttria (rare earth metals, china, 99.99-99.999% avg ref price, metric  | 395 | 15.0 | 175 |
-| 94902 | ruthenium (precious metals, united states, granules min. 99.90%, kilog | 347 | 2.0 | 1539 |
+| 94902 | ruthenium (precious metals, united states, granules min. 99.90%, kilog | 347 | 2 | 1540 |
 | 414 | steel (steel, china, hdg coil, metric ton) | 316 | 4 | 466 |
 | 199342 | lanthanum-cerium mixed metal (rare earth metals, china, trem>99%;ce/tr | 316 | 7 | 230 |
 | 982 | steel (steel, china, slab, metric ton) | 314 | 2.0 | 1553 |
-| 539 | aluminum (non ferrous metals, china, aluminum billet, metric ton) | 302 | 1.0 | 1789 |
+| 539 | aluminum (non ferrous metals, china, aluminum billet, metric ton) | 302 | 1 | 1790 |
 | 1477 | rare earths mmi (mmi index values, global, na, index) | 243 | 1 | 2012 |
 | 1478 | raw steels mmi (mmi index values, global, na, index) | 125 | 1.0 | 2029 |
 | 1479 | renewables mmi (mmi index values, global, na, index) | 124 | 1 | 1994 |
 | 1472 | automotive mmi (mmi index values, global, na, index) | 122 | 1 | 2020 |
-| 199344 | neodymium metal (rare earth metals, china, trem>99%;nd/rem:99~99.9%;fe | 122 | 2 | 1188 |
+| 199344 | neodymium metal (rare earth metals, china, trem>99%;nd/rem:99~99.9%;fe | 122 | 2.0 | 1189 |
 | 1471 | aluminum mmi (mmi index values, global, na, index) | 121 | 1.0 | 1987 |
 
 ## Jumps: single-step move > 50% (14)
@@ -87,26 +87,27 @@ Counts: {"rejected": 40, "level_only": 70, "tradable": 59, "tradable_public": 21
 | 80746 | goes (grain oriented electrical steel) (steel, europe, coil (>600mm),  | 4 | 119 | 2017-01-01 | 2026-12-07 |
 | 613 | yttria (rare earth metals, china, 99.99-99.999% avg ref price, metric  | 3 | 175 | 2011-12-15 | 2026-11-27 |
 | 42605 | 430 (stainless steel, europe, cr coil, metric ton) | 3 | 154 | 2014-01-01 | 2026-12-07 |
-| 1228 | nickel (non ferrous metals, india, primary, kilogram) | 2 | 3382 | 2011-12-30 | 2026-12-15 |
-| 184 | palladium (precious metals, united states, sponge 99.95% purity, troy  | 1 | 3335 | 2012-01-03 | 2026-12-15 |
+| 1228 | nickel (non ferrous metals, india, primary, kilogram) | 2 | 3383 | 2011-12-30 | 2026-12-16 |
+| 184 | palladium (precious metals, united states, sponge 99.95% purity, troy  | 1 | 3336 | 2012-01-03 | 2026-12-16 |
 | 468 | 409 (stainless steel, united states, 2d (0.06 in x 48 in) sheet, pound | 1 | 555 | 2020-01-01 | 2026-12-16 |
 | 1189 | 430-coil (stainless surcharges, united states, nas surcharge, pound) | 1 | 160 | 2011-10-26 | 2026-11-26 |
 | 33076 | steel (steel, europe, crc, metric ton) | 1 | 156 | 2014-01-01 | 2026-12-07 |
 | 49797 | 304 (stainless steel, europe, round bar (<25mm), metric ton) | 1 | 156 | 2014-01-01 | 2026-12-07 |
 | 80747 | goes (grain oriented electrical steel) (steel, europe, coil (<600mm),  | 1 | 118 | 2017-01-01 | 2026-12-07 |
-| 82101 | aluminum (non ferrous metals, united states, aup (mw premium) future 3 | 1 | 1211 | 2019-01-01 | 2026-12-14 |
-| 82102 | aluminum (non ferrous metals, united states, aup (mw premium) spot, po | 1 | 1351 | 2019-01-01 | 2026-12-14 |
+| 82101 | aluminum (non ferrous metals, united states, aup (mw premium) future 3 | 1 | 1212 | 2019-01-01 | 2026-12-15 |
+| 82102 | aluminum (non ferrous metals, united states, aup (mw premium) spot, po | 1 | 1352 | 2019-01-01 | 2026-12-15 |
 | 229605 | yttrium (rare earth metals, northeast asia, , kilogram) | 1 | 70 | 2020-12-01 | 2026-12-01 |
 
-## Tradable, proprietary (the series worth building signals on) (38)
+## Tradable, proprietary (the series worth building signals on) (39)
 
 | id | series | obs | start | recentObs | staleDays |
 |---|---|---|---|---|---|
-| 187 | platinum (precious metals, united states, sponge 99.95% purity, troy o | 3448 | 2012-01-03 | 709 | 1 |
+| 187 | platinum (precious metals, united states, sponge 99.95% purity, troy o | 3449 | 2012-01-03 | 710 | 0 |
 | 457 | nickel (non ferrous metals, china, primary, metric ton) | 3164 | 2011-12-30 | 613 | 1 |
-| 821 | zinc (non ferrous metals, china, primary cash, metric ton) | 3079 | 2011-12-30 | 612 | 1 |
-| 1072 | aluminum (non ferrous metals, india, primary cash, kilogram) | 3486 | 2011-12-30 | 638 | 1 |
-| 1337 | zinc (non ferrous metals, india, primary cash, kilogram) | 3500 | 2011-12-31 | 643 | 1 |
+| 821 | zinc (non ferrous metals, china, primary cash, metric ton) | 3080 | 2011-12-30 | 613 | 0 |
+| 852 | aluminum (non ferrous metals, china, primary cash, metric ton) | 3072 | 2011-12-30 | 600 | 0 |
+| 1072 | aluminum (non ferrous metals, india, primary cash, kilogram) | 3487 | 2011-12-30 | 639 | 0 |
+| 1337 | zinc (non ferrous metals, india, primary cash, kilogram) | 3501 | 2011-12-31 | 644 | 0 |
 | 270581 | dysprosium oxide (rare earth metals, china, 99.5%min fob, kilogram) | 3092 | 2013-03-21 | 670 | 0 |
 | 270585 | electrical steel (stainless steel, china, grain oriented 130 0.3*980mm | 3309 | 2012-06-14 | 662 | 0 |
 | 270601 | ferro-chrome (ferro alloys, china, kazakhstan cr 68%min, c 8.5%max in  | 1990 | 2017-12-18 | 661 | 0 |
