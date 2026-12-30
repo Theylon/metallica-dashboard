@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T22:36:31+00:00",
+ "updatedAt": "2026-12-30T23:34:03+00:00",
  "gate": {
   "trustedMinPct": 80
  },
@@ -123,31 +123,7 @@
    "kind": "score",
    "source": "signal_scorecard.json (rank-IC engine)",
    "ticker": null,
-   "n": 99,
-   "medAbsErrPct": null,
-   "meanAbsErrPct": null,
-   "beatConsensusPct": null,
-   "hitRatePct": 96.0,
-   "accuracyPct": 96.0,
-   "status": "trusted",
-   "gated": true,
-   "note": null,
-   "detail": [
-    {
-     "rankIC": 0.243,
-     "IR": 1.83,
-     "tstat": 18.23,
-     "obs": 10296
-    }
-   ]
-  },
-  {
-   "id": "score.quality",
-   "label": "Quality score vs forward returns",
-   "kind": "score",
-   "source": "signal_scorecard.json (rank-IC engine)",
-   "ticker": null,
-   "n": 99,
+   "n": 100,
    "medAbsErrPct": null,
    "meanAbsErrPct": null,
    "beatConsensusPct": null,
@@ -158,10 +134,34 @@
    "note": null,
    "detail": [
     {
-     "rankIC": 0.169,
+     "rankIC": 0.241,
+     "IR": 1.78,
+     "tstat": 17.85,
+     "obs": 10400
+    }
+   ]
+  },
+  {
+   "id": "score.quality",
+   "label": "Quality score vs forward returns",
+   "kind": "score",
+   "source": "signal_scorecard.json (rank-IC engine)",
+   "ticker": null,
+   "n": 100,
+   "medAbsErrPct": null,
+   "meanAbsErrPct": null,
+   "beatConsensusPct": null,
+   "hitRatePct": 95.0,
+   "accuracyPct": 95.0,
+   "status": "trusted",
+   "gated": true,
+   "note": null,
+   "detail": [
+    {
+     "rankIC": 0.168,
      "IR": 2.08,
-     "tstat": 20.66,
-     "obs": 17523
+     "tstat": 20.79,
+     "obs": 17700
     }
    ]
   },
@@ -171,7 +171,7 @@
    "kind": "score",
    "source": "signal_scorecard.json (rank-IC engine)",
    "ticker": null,
-   "n": 99,
+   "n": 100,
    "medAbsErrPct": null,
    "meanAbsErrPct": null,
    "beatConsensusPct": null,
@@ -182,10 +182,10 @@
    "note": null,
    "detail": [
     {
-     "rankIC": 0.1,
-     "IR": 0.49,
-     "tstat": 4.88,
-     "obs": 19358
+     "rankIC": 0.102,
+     "IR": 0.5,
+     "tstat": 4.99,
+     "obs": 19556
     }
    ]
   },
@@ -195,7 +195,7 @@
    "kind": "score",
    "source": "signal_scorecard.json (rank-IC engine)",
    "ticker": null,
-   "n": 99,
+   "n": 100,
    "medAbsErrPct": null,
    "meanAbsErrPct": null,
    "beatConsensusPct": null,
@@ -206,10 +206,10 @@
    "note": null,
    "detail": [
     {
-     "rankIC": 0.082,
-     "IR": 0.53,
-     "tstat": 5.31,
-     "obs": 20546
+     "rankIC": 0.083,
+     "IR": 0.54,
+     "tstat": 5.41,
+     "obs": 20756
     }
    ]
   },
@@ -219,7 +219,7 @@
    "kind": "score",
    "source": "signal_scorecard.json (rank-IC engine)",
    "ticker": null,
-   "n": 99,
+   "n": 100,
    "medAbsErrPct": null,
    "meanAbsErrPct": null,
    "beatConsensusPct": null,
@@ -230,10 +230,10 @@
    "note": null,
    "detail": [
     {
-     "rankIC": 0.027,
-     "IR": 0.32,
-     "tstat": 3.21,
-     "obs": 19800
+     "rankIC": 0.028,
+     "IR": 0.34,
+     "tstat": 3.35,
+     "obs": 20000
     }
    ]
   },
@@ -243,21 +243,21 @@
    "kind": "score",
    "source": "signal_scorecard.json (rank-IC engine)",
    "ticker": null,
-   "n": 99,
+   "n": 100,
    "medAbsErrPct": null,
    "meanAbsErrPct": null,
    "beatConsensusPct": null,
-   "hitRatePct": 57.0,
-   "accuracyPct": 57.0,
+   "hitRatePct": 56.0,
+   "accuracyPct": 56.0,
    "status": "probation",
    "gated": true,
    "note": null,
    "detail": [
     {
-     "rankIC": 0.042,
-     "IR": 0.31,
-     "tstat": 3.05,
-     "obs": 3861
+     "rankIC": 0.041,
+     "IR": 0.3,
+     "tstat": 2.98,
+     "obs": 3900
     }
    ]
   },
@@ -267,12 +267,12 @@
    "kind": "direction",
    "source": "micro_history.jsonl biasDir vs 20-snapshot-forward return",
    "ticker": null,
-   "n": 10830,
+   "n": 10944,
    "medAbsErrPct": null,
    "meanAbsErrPct": null,
    "beatConsensusPct": null,
-   "hitRatePct": 48.2,
-   "accuracyPct": 48.2,
+   "hitRatePct": 48.4,
+   "accuracyPct": 48.4,
    "status": "probation",
    "gated": true,
    "note": null,
@@ -284,31 +284,31 @@
    "kind": "score",
    "source": "signal_scorecard.json (rank-IC engine)",
    "ticker": null,
-   "n": 99,
+   "n": 100,
    "medAbsErrPct": null,
    "meanAbsErrPct": null,
    "beatConsensusPct": null,
-   "hitRatePct": 47.0,
-   "accuracyPct": 47.0,
+   "hitRatePct": 48.0,
+   "accuracyPct": 48.0,
    "status": "probation",
    "gated": true,
    "note": null,
    "detail": [
     {
-     "rankIC": -0.017,
-     "IR": -0.1,
-     "tstat": -1.04,
-     "obs": 17424
+     "rankIC": -0.015,
+     "IR": -0.09,
+     "tstat": -0.92,
+     "obs": 17600
     }
    ]
   },
   {
-   "id": "score.smart",
-   "label": "Smart score vs forward returns",
+   "id": "score.analyst",
+   "label": "Analyst score vs forward returns",
    "kind": "score",
    "source": "signal_scorecard.json (rank-IC engine)",
    "ticker": null,
-   "n": 99,
+   "n": 100,
    "medAbsErrPct": null,
    "meanAbsErrPct": null,
    "beatConsensusPct": null,
@@ -319,34 +319,34 @@
    "note": null,
    "detail": [
     {
-     "rankIC": -0.004,
-     "IR": -0.05,
-     "tstat": -0.45,
-     "obs": 6534
+     "rankIC": -0.039,
+     "IR": -0.17,
+     "tstat": -1.71,
+     "obs": 6300
     }
    ]
   },
   {
-   "id": "score.analyst",
-   "label": "Analyst score vs forward returns",
+   "id": "score.smart",
+   "label": "Smart score vs forward returns",
    "kind": "score",
    "source": "signal_scorecard.json (rank-IC engine)",
    "ticker": null,
-   "n": 99,
+   "n": 100,
    "medAbsErrPct": null,
    "meanAbsErrPct": null,
    "beatConsensusPct": null,
-   "hitRatePct": 42.0,
-   "accuracyPct": 42.0,
+   "hitRatePct": 43.0,
+   "accuracyPct": 43.0,
    "status": "probation",
    "gated": true,
    "note": null,
    "detail": [
     {
-     "rankIC": -0.041,
-     "IR": -0.18,
-     "tstat": -1.75,
-     "obs": 6237
+     "rankIC": -0.005,
+     "IR": -0.05,
+     "tstat": -0.53,
+     "obs": 6600
     }
    ]
   },
@@ -412,15 +412,15 @@
    "meanAbsErrPct": null,
    "beatConsensusPct": null,
    "hitRatePct": null,
-   "accuracyPct": 71.1,
+   "accuracyPct": 69.5,
    "status": "info",
    "gated": false,
    "note": null,
    "detail": [
     {
-     "agree": 140,
-     "mixed": 38,
-     "conflict": 19
+     "agree": 137,
+     "mixed": 39,
+     "conflict": 21
     }
    ]
   }
